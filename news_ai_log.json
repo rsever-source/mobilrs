@@ -7144,6 +7144,14 @@
       "reported_at": "2026-11-28T07:59:54.335952+00:00",
       "resolved_at": "2026-11-28T08:00:27.115089+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/46123717988"
+    },
+    {
+      "component": "rdv-health",
+      "first_seen": "2026-11-29T13:00:54.412691+00:00",
+      "last_seen": "2026-11-29T13:00:54.412691+00:00",
+      "occurrences": 1,
+      "status": "pending_24h",
+      "details": "Saatlik site, ÖTV API ve kira/TÜFE sağlık kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/46265156732"
     }
   ]
 }
