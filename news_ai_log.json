@@ -7152,6 +7152,15 @@
       "occurrences": 1,
       "status": "pending_24h",
       "details": "Saatlik site, ÖTV API ve kira/TÜFE sağlık kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/46265156732"
+    },
+    {
+      "component": "workflow:349484409",
+      "first_seen": "2026-11-29T13:01:11.347435+00:00",
+      "last_seen": "2026-11-29T13:01:11.347435+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: main; çalışma no: 381; run ID: 46265156732; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/46265156732",
+      "reported_at": "2026-11-29T13:01:11.347435+00:00"
     }
   ]
 }
