@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-11-23T02:55:12.770702+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 6,
-          "parsed_items": 6,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 20,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 20,
-          "detail_successes": 20,
-          "parsed_items": 20,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 200,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 186,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 481,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 0,
-          "health_probe": true,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 0,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 6,
-          "keyword_eliminated": 24,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 1,
-          "in_7_day_window": 1,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Gelir İdaresi Başkanlığı Personeli Görevde Yükselme (VHKİ) Sınavı Sonucu Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Elektronik Tebligat Sistemine İlişkin Rehber, İnfografik ve Video Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Dairesi Müdür Yardımcısı Görev Yeri Seçme Programı Başkanımız Sayın Şinasi Candan'ın Teşrifleriyle Gerçekleştirild",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "31 Ekim 2026 Tarihinde Yapılan Vergi Dairesi Müdür Yardımcılığı Sınavının Yazılı Bölüm Sonucu Güncellenmiştir",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Kasım 2026 Tarihinde Yapılacak Gelir İdaresi Grup Müdürlüğü Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açıkla",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Devlet Gelir Uzmanlığı Yeterlik Sınavının Sonucu Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 597) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Uyumunda Davranışsal Kamu Politikaları Hakkında Malezya Heyeti Gelir İdaresi Başkanlığını Ziyaret Etti",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "31 Ekim 2026 Tarihinde Yapılan Vergi Dairesi Müdür Yardımcılığı Sınavının Yazılı Bölüm Sonucu Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "5520 Sayılı Kurumlar Vergisi Kanunu 74 Nolu Sirküler Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 499,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 16,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 16,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 467,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Down Erişilebilir Kafe, çalışma hayatında fırsat eşitliğine dikkati çekiyor"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Depremde ailesini ve bacaklarını kaybetti, kızının voleybol tutkusuyla hayata tutundu"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Kar yağışını mutluluğa dönüştüren başkomiser ile engelli kızı Eylül'ün yürek ısıtan hikayesi"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Kırklareli'nde tıp öğrencilerinden engelli bireylere evlerinde mini konser"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "TRT Haber",
-              "title": "ABD istihbarat kurumundaki iletişim kesintisi Orta Doğu'yu da etkiledi"
-            },
-            {
-              "source": "TRT Haber",
-              "title": "Lise öğrencileri Fransa'da altın madalya kazandı"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-11-23T15:02:01.433499+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6667,6 +6456,259 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-01T16:15:29.003420+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 9,
+          "parsed_items": 9,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 20,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 20,
+          "detail_successes": 20,
+          "parsed_items": 20,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 200,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 186,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 481,
+          "path_matches": 295,
+          "dated_from_title": 295,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 295,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 89,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 1,
+          "keyword_eliminated": 29,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkında Karar (Karar Sayısı: 12027) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 497,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 18,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 13,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 462,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "81 ilde sahte tıbbi ve zirai ürün operasyonu: 168 kişiye işlem yapıldı",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/81-ilde-sahte-tibbi-ve-zirai-urun-operasyonu-168-kisiye-islem-yapildi-965042.html",
+          "published_at": "2026-12-01T12:10:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, sahte tıbbi ve zirai ürünlere yönelik genel bir güvenlik operasyonunu konu aldığından engelli bireylere yönelik doğrudan bir etki veya içerik barındırmamaktadır.",
+          "reject_label": "Genel güvenlik",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "Türkiye'nin ilk hücresel tedavi merkezi kanser tedavisi uygulamalarına başladı",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-hucresel-tedavi-merkezi-kanser-tedavisi-uygulamalarina-basladi-965028.html",
+          "published_at": "2026-12-01T10:48:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel kanser tedavisi ve hücresel tıp alanındaki gelişmelerle ilgili olup engelli bireylerin hakları veya sosyal yardımlarıyla doğrudan bir bağlantı içermemektedir.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Türkiye'nin ilk hücresel tedavi merkezi kanser tedavisinde uygulamalara başladı",
+          "summary": "Akdeniz Üniversitesinde kurulan CAR-T ve Hücresel Tedaviler Üretim Merkezi'nde kanser tedavisi uygulamalarına başlandı.",
+          "detail_summary": "Akdeniz Üniversitesinde kurulan CAR-T ve Hücresel Tedaviler Üretim Merkezi'nde kanser tedavisi uygulamalarına başlandı. Merkez, Türkiye'de üniversite bünyesinde kurulan ilk hücresel tedavi merkezi olma özelliğini taşıyor. Çalışmalar kapsamında hastaların bağışıklık hücreleri laboratuvarda genetik mühendislikle yeniden programlanıyor. Özellikle lösemi ve lenfoma gibi kan kanseri türlerinin tedavisinde kullanılan yöntem hastalara umut vadediyor. Akdeniz Üniversitesi Rektörü Prof. Dr. Özlenen Özkan, merkezin Türkiye'nin ilk, dünyanın ise sekizinci hücresel tedavi merkezi olduğunu belirtti.",
+          "decision": "reject"
+        },
+        {
+          "title": "Türkiye, göz hastalıklarında hem tedavi hem eğitim merkezi oldu",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/turkiye-goz-hastaliklarinda-hem-tedavi-hem-egitim-merkezi-oldu-965003.html",
+          "published_at": "2026-12-01T08:18:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel sağlık turizmi ve tıp eğitimi alanındaki uluslararası gelişmeleri konu almakta olup, engelli bireylere yönelik doğrudan ve anlamlı bir içerik barındırmamaktadır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Türkiye göz hastalıklarında tedavi ve eğitim merkezi oldu",
+          "summary": "Türkiye, göz hastalıklarının tedavisi ve oftalmoloji eğitiminde uluslararası alanda önemli bir merkez haline geldi. Türk Oftalmoloji Derneği Genel Başkanı Prof. Dr. Kıvanç Güngör, dünyanın farklı bölgelerinden hem hastaların hem de hekimlerin ülkeyi tercih ettiğini belirtti. Derneğin beş farklı şehirde eğitim merkezi bulunduğu ve bu merkezlerde beceri aktarım programları ile kurslar düzenlendiği ifade edildi. Katarakt, glokom ve vitreoretinal cerrahi gibi branşlarda yabancı hekimlere deneysel ameliyat imkanları sunuluyor. Sağlık turizmi kapsamında çok sayıda hastanın tedavi için Türkiye'ye geldiği kaydedildi. Uzmanlar, ülkede eğitim alarak ülkelerine dönen yabancı hekimlerin de yeni hastaların gelmesine öncülük ettiğini vurguladı.",
+          "detail_summary": "Türk Oftalmoloji Derneği Genel Başkanı Prof. Dr. Kıvanç Güngör, sağlık kongresi için bulunduğu Antalya'da Türk oftalmolojisinin uluslararası alanda öne çıktığını açıkladı. Türkiye'nin göz tedavisinde köklü bir geçmişe sahip olduğunu belirten Güngör, Amerika, Asya, Uzak Doğu ve Avrupa'dan pek çok hastanın tedavi, hekimlerin ise eğitim için ülkeyi tercih ettiğini söyledi. Derneğin İstanbul, Ankara, İzmir, Bursa ve Adana'da olmak üzere beş eğitim merkezi bulunduğu, bu merkezlerde mikroskop altında deneysel ameliyatlar ve beceri aktarım kursları gerçekleştirildiği aktarıldı. Katarakt, refraktif, glokom ve vitreoretinal cerrahi gibi gözün her branşında yabancı hekimlere teorik ve pratik kazanımlar sağlandığı bildirildi. Sağlık turizmi kapsamında Türkiye'ye gelen hastaların yanı sıra ülkemizde eğitim alarak kendi ülkelerine dönen yabancı göz hekimlerinin de yeni hastaların yönlendirilmesinde elçi rolü üstlendiği ifade edildi. Sağlık Bakanlığı, üniversiteler ve eğitim araştırma hastanelerinin göz hastalıkları alanında son derece koordineli çalışmalar yürüttüğü kaydedildi.",
+          "decision": "reject"
+        },
+        {
+          "title": "30 Kasım 2026 Sosyal Güvenlik Denetmen Yardımcılığı Giriş Sınavı Sonuçlarına İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Denetmen-Yardimciligi-Giris-Sinavi-Sonuclarina-Iliskin-Duyuru-2026-12-01-10-46-51",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Bu duyuru Sosyal Güvenlik Denetmen Yardımcılığı giriş sınavı sonuçlarına ilişkindir ve engelli bireylere doğrudan somut bir etkisi bulunmamaktadır.",
+          "reject_label": "Genel personel",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        }
+      ]
     }
   ],
   "system_incidents": [
