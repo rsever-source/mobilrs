@@ -7496,9 +7496,11 @@
       "first_seen": "2026-12-05T07:59:36.620168+00:00",
       "last_seen": "2026-12-05T07:59:36.620168+00:00",
       "occurrences": 1,
-      "status": "reported",
+      "status": "resolved",
       "details": "5 saatten uzun süredir başarılı zamanlanmış haber çalışması yok (6.87 saat). Otomatik kurtarma tetiklemesi deneniyor. Son başarılı zamanlanmış haber çalışması: 343; tamamlanma: 2026-12-05T01:07:11Z; geçen süre: 6.87 saat; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/47459094837 Yeniden tetikleme GitHub tarafından kabul edildi; haber workflow'unun sonucunu tamamlanma raporu üzerinden izle.",
-      "reported_at": "2026-12-05T07:59:36.620168+00:00"
+      "reported_at": "2026-12-05T07:59:36.620168+00:00",
+      "resolved_at": "2026-12-05T08:00:39.177381+00:00",
+      "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/47496780267"
     },
     {
       "component": "news-source:Türkiye Belediyeler Birliği – Mevzuat Duyuruları",
