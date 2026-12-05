@@ -7501,14 +7501,6 @@
       "reported_at": "2026-12-05T07:59:36.620168+00:00",
       "resolved_at": "2026-12-05T08:00:39.177381+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/47496780267"
-    },
-    {
-      "component": "news-source:Türkiye Belediyeler Birliği – Mevzuat Duyuruları",
-      "first_seen": "2026-12-05T08:00:33.747418+00:00",
-      "last_seen": "2026-12-05T08:00:33.747418+00:00",
-      "occurrences": 1,
-      "status": "pending_24h",
-      "details": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.tbb.gov.tr', port=443): Max retries exceeded with url: /tr/mevzuat-duyurulari (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))\"))"
     }
   ]
 }
