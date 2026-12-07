@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-11-28T02:49:33.547654+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 9,
-          "parsed_items": 9,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 20,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 20,
-          "detail_successes": 20,
-          "parsed_items": 20,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 200,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 186,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 481,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 0,
-          "health_probe": true,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 0,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkında Karar (Karar Sayısı: 12027) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Yıldırım Beyazıt Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 598) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 498,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 15,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 15,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 468,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Görme ve işitme engelli izleyiciler sinemayla buluştu"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "İşitme engellilerin Kur'an öğrenme hayallerine işaret diliyle köprü oldu"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Sınıfını hayatın içine taşıyarak çocuklara öğrenmeyi sevdiriyor"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Sınıfını hayatın içine taşıyarak çocuklara öğrenmeyi sevdiriyor"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Down Erişilebilir Kafe, çalışma hayatında fırsat eşitliğine dikkati çekiyor"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Depremde ailesini ve bacaklarını kaybetti, kızının voleybol tutkusuyla hayata tutundu"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-11-28T08:00:01.799496+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6905,6 +6694,261 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-07T15:51:03.554217+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 13,
+          "parsed_items": 13,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 19,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 19,
+          "detail_successes": 19,
+          "parsed_items": 19,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 482,
+          "path_matches": 295,
+          "dated_from_title": 295,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 295,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 89,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 1,
+          "keyword_eliminated": 29,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 18,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 25,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 454,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Burdur'da evde sağlık hizmeti hastaların ayağına gidiyor",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/burdurda-evde-saglik-hizmeti-hastalarin-ayagina-gidiyor-965713.html",
+          "published_at": "2026-12-07T10:52:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Burdur'da evde sağlık hizmeti hastaların ayağına gidiyor",
+          "summary": "Sağlık Bakanlığı pilot illeri arasında yer alan Burdur'da Evde Sağlık Koordinasyon Merkezi hizmet veriyor. Ocak-kasım döneminde 3 bin 187 hasta kayıt altına alınırken 23 bin 263 ev ziyareti yapıldı. Uygulama; yatağa bağımlı, yaşlı ve kronik hastaların evlerinde sağlık hizmeti almasını amaçlıyor. İl genelindeki tüm hastanelerde evde sağlık birimleri aktif olarak görev yapıyor. Hastalar veya yakınları 444 38 33 numaralı telefon üzerinden başvuru gerçekleştirebiliyor. Uzman ekipler evde muayene, pansuman, iğne ve reçete yenileme gibi işlemleri yürütüyor.",
+          "detail_summary": "Sağlık Bakanlığınca pilot il seçilen Burdur'da Evde Sağlık Koordinasyon Merkezi uygulaması sürdürülüyor. Ocak ve kasım ayları arasındaki dönemde toplam 3 bin 187 hasta kayıt altına alındı ve 23 bin 263 ev ziyareti gerçekleştirildi. ESKOM uygulaması evde sağlık, palyatif bakım ve uzaktan sağlık hizmetleri arasında eş güdüm sağlıyor. Hizmet özellikle yatağa bağımlı, yaşlılık nedeniyle hastaneye gidemeyen ve kronik rahatsızlığı bulunan kişileri kapsıyor. Burdur Evde Sağlık Hizmetleri İl Koordinatörü Dr. Cüneyt Yıldırıcı, il genelinde 3 bin 100'e yakın kayıtlı hasta bulunduğunu açıkladı. Vatandaşlar 444 38 33 numaralı hat, aile hekimleri ya da merkez aracılığıyla başvurabiliyor. Hasta yakınları, evde sağlık ekibinin iğne, pansuman ve hastaneye nakil gibi konularda düzenli destek sağladığını belirtti. Aile Hekimliği Uzmanı Dr. Mehmet Emre Orakçı da hekim muayenesi ve tıbbi değerlendirme süreçlerinde her türlü desteğe hazır olduklarını ifade etti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-07T15:51:03.554217+00:00"
+        },
+        {
+          "title": "06.12.2026 65 Yaş Üstü Bireyler İçin Dijital Okuryazarlık Eğitim Programı Başlatılıyor Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri",
+          "url": "https://www.aile.gov.tr/eyhgm/haberler/65-yas-ustu-bireyler-icin-dijital-okuryazarlik-egitim-programi-baslatiliyor/",
+          "published_at": "2026-12-06T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "65 Yaş Üstü Bireyler İçin Dijital Okuryazarlık Eğitim Programı Başlatıldı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı, Keçiören Belediyesi ve Yaşlılık Platformu iş birliğinde 65 yaş üstü bireyler için dijital okuryazarlık eğitim programı hayata geçirildi. Dört hafta sürecek programla yaşlı bireylerin dijital dünyayı güvenli kullanması ve dijital eşitsizliklerin azaltılması hedefleniyor. Eğitimlerde siber güvenlik, sosyal medya ve e-Devlet gibi kamu hizmetlerinin kullanımı anlatılıyor. Program kapsamında gönüllü öğrenciler yaşlı katılımcılara birebir rehberlik ediyor. Bu sayede kuşaklar arası etkileşimin artırılması ve dayanışmanın güçlendirilmesi amaçlanıyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı, Keçiören Belediyesi ve Yaşlılık Platformu iş birliğinde \"65 Yaş Üstü Bireyler İçin Dijital Okuryazarlık Eğitim Programı\" başlatıldı. Proje, yaşlı bireylerin dijital teknolojileri güvenli ve bilinçli kullanmalarını sağlamak ve dijital eşitsizlikleri azaltmak amacıyla tasarlandı. TÜİK verilerine göre 65-74 yaş grubunda internet kullanımı artmasına rağmen e-Devlet kullanım oranının düşük kalması bu çalışmanın önemini artırdı. 4-25 Aralık 2026 tarihleri arasında dört hafta sürecek program, katılımcıların seviyesini belirleyen ön test uygulamasıyla başladı. Eğitimler dört oturum halinde düzenleniyor ve siber güvenlik, dijital farkındalık, güvenilir bilgiye erişim konularını kapsıyor. Programda ayrıca sosyal medya kullanımı ile e-Devlet ve e-Nabız gibi dijital kamu hizmetlerinin pratik kullanımına yer veriliyor. Her dersin sonunda İyilik Var Gönüllülük Platformu üyesi gönüllü öğrenciler yaşlı bireylere birebir rehberlik ediyor. Gençlerin bilgi ve deneyimlerini aktardığı bu süreçle kuşaklar arası etkileşimin ve dayanışmanın güçlendirilmesi hedefleniyor. Eğitim sürecinin sonunda katılımcıların gelişimini ölçmek amacıyla son test uygulanarak programın etkisi değerlendiriliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-07T15:51:03.554217+00:00"
+        },
+        {
+          "title": "07.12.2026 Bakanımız Göktaş, \"Koruyucu Aile Sisteminin Güçlendirilmesi Projesi\"nin kapanış töreninde konuştu: Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/bakanimiz-goktas-koruyucu-aile-sisteminin-guclendirilmesi-projesinin-kapanis-toreninde-konustu/",
+          "published_at": "2026-12-07T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, koruyucu aile sistemine ve genel çocuk koruma hizmetlerine ilişkin olup engelli bireylerin hakları, bakımı veya yaşamıyla doğrudan ilgili değildir.",
+          "reject_label": "Koruyucu aile",
+          "generated_title": "Bakan Göktaş, Koruyucu Aile Sisteminin Güçlendirilmesi Projesi'nin Kapanışında Konuştu",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "06.12.2026 65 Yaş Üstü Bireyler İçin Dijital Okuryazarlık Eğitim Programı Başlatılıyor Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/65-yas-ustu-bireyler-icin-dijital-okuryazarlik-egitim-programi-baslatiliyor/",
+          "published_at": "2026-12-06T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": true,
+          "duplicate": true,
+          "duplicate_reason": "Bu haber daha önce 65 Yaş Üstü Bireyler İçin Dijital Okuryazarlık Eğitim Programı Başlatıldı başlığıyla sistemde yer almıştır.",
+          "duplicate_label": "Aynı program",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "duplicate"
+        }
+      ]
     }
   ],
   "system_incidents": [
