@@ -2,206 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-11-28T21:48:53.525518+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 11,
-          "parsed_items": 11,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 20,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 20,
-          "detail_successes": 20,
-          "parsed_items": 20,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 200,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 186,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 481,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 0,
-          "health_probe": true,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 0,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkında Karar (Karar Sayısı: 12027) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Yıldırım Beyazıt Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 598) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 500,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 17,
-          "duplicate_in_this_run": 1,
-          "url_seen_within_7_days": 14,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 467,
-          "accepted_as_candidate": 1
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Gaziantep'te işitme cihazıyla duymaya başlayan çocuklar sahne aldı",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gaziantepte-isitme-cihaziyla-duymaya-baslayan-cocuklar-sahne-aldi/1833161",
-          "published_at": "2026-11-28T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Gaziantep'te işitme cihazıyla duymaya başlayan çocuklar sahne aldı",
-          "summary": "Gaziantep Şehir Hastanesinde işitme kaybı yaşayan çocuklara yönelik İşitme Farkındalığı Aile Günleri etkinliği düzenlendi. Koklear implant ameliyatı ile yeniden duymaya başlayan çocuklar etkinlikte sahneye çıktı. Çocuklar şiir okuyarak ve koro eşliğinde şarkı söyleyerek performans sergiledi. Kulak Burun Boğaz Kliniği Sorumlusu Prof. Dr. Secaattin Gülşen, erken tanı ve rehabilitasyonun önemini vurguladı. Programda ailelere işitme ve dil gelişimi konusunda rehberlik sağlandı. Etkinlik çocukların seslendirdiği şarkılarla sona erdi.",
-          "detail_summary": "Gaziantep'te koklear implant ameliyatı sayesinde yeniden duymaya başlayan çocuklar düzenlenen özel etkinlikte sahne aldı. Gaziantep Şehir Hastanesi Konferans Salonu'nda gerçekleştirilen İşitme Farkındalığı Aile Günleri programında aileler bir araya geldi. Kulak Burun Boğaz Kliniği Sorumlusu Prof. Dr. Secaattin Gülşen, işitme kaybının erken dönemde tedavi edilmesinin ve ameliyat sonrası rehabilitasyonun kritik önem taşıdığını belirtti. Ameliyattan birkaç hafta sonra sesleri duymaya başlayan çocukların yaşadığı ilk tepkilerin ve ailelerin duyduğu mutluluğun tarif edilemez olduğu ifade edildi. Etkinlikte bebeklik döneminde işitme kaybı yaşayan minikler şiirler okudu ve koro performansı sergiledi. Büyükşehir Belediye Başkanı Fatma Şahin ile Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörü Prof. Dr. Şehmus Demir de programda konuşma yaparak konunun toplumsal boyutuna dikkat çekti. Şehir Hastanesi Başhekim Yardımcısı Op. Dr. Onur Bayrakçı, tıbbi müdahalelerin yanı sıra aile desteğinin de tedavi sürecinde büyük rol oynadığını kaydetti. Program, çocukların sahnede başarıyla seslendirdiği şarkıların ardından sona erdi.",
-          "decision": "publish",
-          "site_published_at": "2026-11-28T21:48:53.525518+00:00"
-        }
-      ]
-    },
-    {
       "run_at": "2026-11-29T03:07:28.202946+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6941,6 +6741,278 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-08T11:00:12.336845+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 13,
+          "parsed_items": 13,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 19,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 19,
+          "detail_successes": 19,
+          "parsed_items": 19,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 482,
+          "path_matches": 295,
+          "dated_from_title": 295,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 295,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 89,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 1,
+          "keyword_eliminated": 29,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 18,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 26,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 452,
+          "accepted_as_candidate": 5
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Türk bilim insanları ağır yanıklara umut olacak yapay deri yaması geliştiriyor",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/turk-bilim-insanlari-agir-yaniklara-umut-olacak-yapay-deri-yamasi-gelistiriyor-965840.html",
+          "published_at": "2026-12-08T10:27:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, genel tıbbi araştırmalar ve biyoteknolojik yenilikler kapsamında olup engelli bireylerin hakları, bakımı veya özel gereksinimleriyle doğrudan anlamlı bir ilişki barındırmama",
+          "reject_label": "Genel sağlık",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "Kanseri atlatan kadına bacak kemiğinden çene yapıldı",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/kanseri-atlatan-kadina-bacak-kemiginden-cene-yapildi-965819.html",
+          "published_at": "2026-12-08T08:30:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Genel sağlık ve tedavi haberi olup engellilik alanıyla doğrudan anlamlı bir ilişkisi bulunmamaktadır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Kanseri atlatan kadına bacak kemiğinden çene yapıldı",
+          "summary": "Afyonkarahisar'da kemik kanseri tedavisi gören 48 yaşındaki Ayşe Sultan Akgün'ün çenesinde çürümeler oluştu.",
+          "detail_summary": "Afyonkarahisar'da yaşayan 48 yaşındaki Ayşe Sultan Akgün, yedi yıl önce kemik kanserine yakalandı. Tedavi sürecinde kullandığı ilaçların yan etkisi nedeniyle sol alt çene kemiğinde çürümeler meydana geldi. Artan ağrı ve akıntı şikayetleriyle AFSÜ Plastik Rekonstrüktif ve Estetik Cerrahi Polikliniği'ne başvurdu. Doktorlar, hastanın sağ bacağındaki fibula kemiğinden alınan parçayı şekillendirerek çenesine nakletti. Operasyon öncesinde üç boyutlu tomografi ve yazıcı yardımıyla detaylı bir planlama yapıldı. Başarılı geçen ameliyatın ardından sağlığına kavuşan hasta, yaklaşık bir ay önce taburcu edildi.",
+          "decision": "reject"
+        },
+        {
+          "title": "Dünya belini doğrultamıyor: Bel ağrısı şikayetleri yüzde 64 arttı",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/dunya-belini-dogrultamiyor-bel-agrisi-sikayetleri-yuzde-64-artti-965815.html",
+          "published_at": "2026-12-08T08:18:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel sağlık araştırması niteliğinde olup engelli hakları veya hizmetleriyle doğrudan ilgili değildir.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Dünya genelinde bel ağrısı şikayetleri 30 yılda yüzde 64 arttı",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "Sağlık harcamaları 2025'te 3,4 trilyon lirayı geçti",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/saglik-harcamalari-2025te-34-trilyon-lirayi-gecti-965807.html",
+          "published_at": "2026-12-08T07:30:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Genel sağlık harcamaları istatistiklerini konu almaktadır ve engelli bireyler üzerinde doğrudan veya anlamlı bir etkisi bulunmamaktadır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Türkiye'nin 2025 yılı sağlık harcamaları 3,4 trilyon lirayı aştı",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "08.12.2026 Aile ve Sosyal Hizmetler Bakanımız Göktaş, Kabine Toplantısı sonrası gazetecilerin sorularını yanıtladı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanimiz-goktas-kabine-toplantisi-sonrasi-gazetecilerin-sorularini-yanitladi-1/",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Bakan Göktaş'tan özel gereksinimli çocuğun ölümüne ilişkin açıklama",
+          "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Konya'daki bir bakım merkezinde 16 yaşındaki özel gereksinimli bir çocuğun hayatını kaybetmesiyle ilgili açıklamalarda bulundu. Bakan Göktaş, olayın ardından bakanlık olarak sürece müdahil olacaklarını ve sorumluların en ağır cezayı alması için davanın takipçisi olacaklarını belirtti. Olayla ilgili olarak gözaltına alınan 7 kişiden 4'ünün tutuklandığını, 3'ü hakkında ise adli kontrol kararı verildiğini ifade etti. Bakanlık tarafından müfettiş görevlendirildiğini ve suç duyurusunda bulunulduğunu aktaran Göktaş, konunun titizlikle araştırıldığını kaydetti. Özel bakım ve rehabilitasyon merkezlerinde denetimlerin yanı sıra vicdani sorumluluğun da çok önemli olduğunu vurguladı. Benzer olayların tekrar yaşanmaması için yapay zeka destekli kamera sistemleri başta olmak üzere tüm tedbirlerin güçlendirileceğini bildirdi.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Kabine Toplantısı sonrasında gazetecilerin sorularını yanıtlayarak Konya'nın Akşehir ilçesindeki özel bir bakım merkezinde yaşamını yitiren özel gereksinimli çocuğun ölümüne değindi. Hayatını kaybeden 16 yaşındaki çocuğun babası Maksut Erol ile görüşerek taziyelerini ilettiğini belirten Göktaş, bakanlık olarak ailenin bu zor sürecinde her zaman yanında olacaklarını söyledi. Olayın yaşandığı ilk andan itibaren süreci yakından takip ettiklerini kaydeden Göktaş, konuyla ilgili gözaltına alınan 7 kişiden 4'ünün tutuklandığını, 3 kişi hakkında ise adli kontrol kararı uygulandığını açıkladı. Yaşanan vahim durumun tüm yönleriyle araştırılması amacıyla bakanlık müfettişlerinin görevlendirildiğini ve resmi olarak suç duyurusunda bulunulduğunu ifade etti. Toplum vicdanını yaralayan insan dışı muamelelerin asla kabul edilemeyeceğini vurgulayan Bakan Göktaş, bu tür kurumlarda teknik denetimlerin yanı sıra vicdanlı personelin çalışmasının da hayati önem taşıdığını dile getirdi. Özel bakım ve rehabilitasyon merkezlerine yönelik mevcut düzenlemelerin gözden geçirildiğini hatırlatan Göktaş, yapay zeka destekli kamera sistemleri dahil olmak üzere tüm tedbirlerin daha da artırılacağını kaydetti. İhmali bulunanların ve olaya tanık olduğu halde müdahale etmeyenlerin hukuk önünde en ağır cezayı alması için davanın bizzat takipçisi olacaklarını yineledi.",
+          "decision": "publish",
+          "site_published_at": "2026-12-08T11:00:12.336845+00:00"
+        }
+      ]
     }
   ],
   "system_incidents": [
