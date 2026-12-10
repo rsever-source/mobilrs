@@ -2,260 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-11-30T15:52:03.891431+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 9,
-          "parsed_items": 9,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 20,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 20,
-          "detail_successes": 20,
-          "parsed_items": 20,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 200,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 186,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 481,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 0,
-          "health_probe": true,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 0,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 1,
-          "keyword_eliminated": 29,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkında Karar (Karar Sayısı: 12027) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 497,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 18,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 14,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 461,
-          "accepted_as_candidate": 4
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Bakan Memişoğlu: 1,5 milyon kayıtlı hastamıza evde sağlık hizmeti sunuyoruz",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/bakan-memisoglu-15-milyon-kayitli-hastamiza-evde-saglik-hizmeti-sunuyoruz-964905.html",
-          "published_at": "2026-11-30T11:41:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Bakan Memişoğlu: 1,5 milyon kayıtlı hastamıza evde sağlık hizmeti sunuyoruz",
-          "summary": "Sağlık Bakanı Kemal Memişoğlu, 1,5 milyon kayıtlı hastaya evde sağlık hizmeti sunulduğunu açıkladı. Bakan Memişoğlu, 2026 yılının ilk 10 ayında 3 milyon 270 bin izlem gerçekleştirildiğini belirtti. e-Rapor uygulamasıyla 995 bin vatandaşın sağlık raporu hastaneye gitmeden yenilendi. Evde Sağlık Hizmetleri Koordinasyon Merkezi (ESKOM) pilot uygulaması 27 ilde başlatıldı. Yeni sistemin yıl sonuna kadar ülke genelinde yaygınlaştırılması hedefleniyor. Bakım veren ailelerin bilimsel eğitimlerle destekleneceği ifade edildi.",
-          "detail_summary": "Sağlık Bakanı Kemal Memişoğlu, sosyal medya hesabından evde sağlık hizmetlerine ilişkin önemli veriler paylaştı. Hazihazırda 1,5 milyon kayıtlı hastaya evde düzenli sağlık hizmeti sunulduğu, 2026 yılının ilk 10 ayında ise 3 milyon 270 bin izlem gerçekleştirildiği açıklandı. Hayata geçirilen e-Rapor uygulaması sayesinde 995 bin vatandaşın sağlık raporu, hastaneye gitme zorunluluğu olmadan yenilendi. 81 ildeki Sağlık Koordinasyon Merkezleri (ESKOM) aracılığıyla aile hekimleri ve hastaneler arasındaki evde sağlık koordinasyonunun güçlendirildiği belirtildi. Yeni sistemin pilot uygulamasının 27 ilde başlatıldığı ve yıl sonuna kadar tüm ülke genelinde yaygınlaştırılmasının hedeflendiği vurgulandı. Bakım veren ailelerin bilimsel eğitimlerle desteklenerek sürecin her aşamasında yalnız bırakılmayacağı ifade edildi.",
-          "decision": "publish",
-          "site_published_at": "2026-11-30T15:52:03.891431+00:00"
-        },
-        {
-          "title": "27.11.2026 Aile ve Sosyal Hizmetler Bakanımız Göktaş, AK Parti Tekirdağ İl Danışma Meclisi Toplantısı'nda konuştu Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanimiz-goktas-ak-parti-tekirdag-il-danisma-meclisi-toplantisinda-konustu/",
-          "published_at": "2026-11-27T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber genel siyasi parti toplantısı ve faaliyetlerini konu aldığından engelli alanıyla doğrudan bir ilgisi bulunmamaktadır.",
-          "reject_label": "Genel siyaset",
-          "generated_title": "Bakan Göktaş Tekirdağ İl Danışma Meclisi Toplantısı'na katıldı",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        },
-        {
-          "title": "25.11.2026 Bakanımız Göktaş, \"Medya, Kadın ve Toplumsal Sorumluluk Paneli\"nde konuştu Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/bakanimiz-goktas-medya-kadin-ve-toplumsal-sorumluluk-panelinde-konustu/",
-          "published_at": "2026-11-25T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, genel kadın politikaları, medya sorumluluğu ve kadına yönelik şiddetle mücadele odaklı olup engelli bireylerin hakları, bakımı veya hizmetleriyle doğrudan ilgili değildir.",
-          "reject_label": "Genel siyaset",
-          "generated_title": "Bakan Göktaş, Medya, Kadın ve Toplumsal Sorumluluk Paneli'nde konuştu",
-          "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Medya, Kadın ve Toplumsal Sorumluluk Paneli'ne katıldı. Bakan Göktaş, sorumlu haberciliğin kadına yönelik şiddete karşı ortak bilincin güçlenmesinde önemli rol oynadığını belirtti. Medyanın şiddeti normalleştirmeyen, mahremiyeti ve toplumsal duyarlılığı esas alan bir yayıncılık anlayışı benimsemesi gerektiği vurgulandı. Kadınların ekranlarda güçlü rollerle yer almasının ve başarı hikayelerinin paylaşılmasının önemi dile getirildi. Bakanlık tarafından dijital dünyada güvenliği artıran projelerin ve yapay zeka programlarının yürütüldüğü ifade edildi. Programda, 2026-2030 yıllarını kapsayan Kadına Yönelik Şiddetle Mücadele V. Ulusal Eylem Planı'na değinildi.",
-          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Radyo ve Televizyon Üst Kurulu ile Girişimci Anadolu Kadınları Derneği işbirliğinde düzenlenen panele katıldı. Konuşmasında Eskişehir'deki eğitim uçuşu sırasında kaza kırıma uğrayan helikopterde şehit olan askerlere rahmet diledi. Şiddetin önlenmesi için ayrımcılığı besleyen düşünce kalıplarının dönüşmesi gerektiğine ve medyanın bu süreçteki sorumluluğuna dikkat çekti. Televizyon dizilerinden dijital platformlara kadar geniş bir iletişim ağının toplumun hafızasında iz bıraktığını ifade etti. Kadınların bilimden sanata her alandaki başarılarının yansıtılmasının genç kızlara ilham kaynağı olacağını söyledi. Turkcell ve KADEM işbirliğinde yürütülen Kadınlar için Yapay Zeka ve Dijital Güçlenme programı ile kadınların dijital becerilerinin geliştirildiği açıklandı. 2026-2035 Aile ve Nüfus On Yılı vizyonu çerçevesinde şiddetsiz yaşam kültürünün geleceğe taşınmasının hedeflendiği belirtildi.",
-          "decision": "reject"
-        },
-        {
-          "title": "30 Kasım 2026 Sosyal Güvenlik Denetmen Yardımcılığı Giriş Sınavı Sonuçlarına İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Denetmen-Yardimciligi-Giris-Sinavi-Sonuclarina-Iliskin-Duyuru-2026-11-30-05-05-52",
-          "published_at": "2026-11-30T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Bu duyuru Sosyal Güvenlik Denetmen Yardımcılığı giriş sınavı sonuçlarına ilişkindir ve engelli bireylere doğrudan bir etkisi bulunmamaktadır.",
-          "reject_label": "Personel alımı",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        }
-      ]
-    },
-    {
       "run_at": "2026-11-30T23:27:44.470472+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -7082,6 +6828,243 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-10T08:53:15.063914+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 11,
+          "parsed_items": 11,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 89,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 1,
+          "keyword_eliminated": 29,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 499,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 17,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 19,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 460,
+          "accepted_as_candidate": 3
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Down sendromlu yüzücü Alperen Menç'in yeni hedefi Avrupa ve dünya şampiyonluğu",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/down-sendromlu-yuzucu-alperen-mencin-yeni-hedefi-avrupa-ve-dunya-sampiyonlugu/1833250",
+          "published_at": "2026-12-10T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Down sendromlu yüzücü Alperen Menç'in hedefi Avrupa ve dünya şampiyonluğu",
+          "summary": "Antalya Down Sendromlular Dünya Yüzme Şampiyonası'nda üçüncü olan milli sporcu Alperen Menç çalışmalarını sürdürüyor. On yaşında yüzmeye başlayan yirmi dört yaşındaki sporcu, kariyerinde yüz elliden fazla altın madalya kazandı. Antrenörü Semra Karayılanoğlu eşliğinde çalışmalarına devam eden Menç, Portekiz'deki şampiyonada madalya elde etti. Başarılı yüzücü günde iki saat antrenman yaparak gelecekteki büyük organizasyonlara hazırlanıyor. Sporcunun temel hedefi önümüzdeki yarışmalarda altın madalya kazanarak İstiklal Marşı'nı okutmak. Antrenör Karayılanoğlu özel bireylerin fırsat verildiğinde önemli başarılara imza atabileceğini vurguladı.",
+          "detail_summary": "Antalya Down Sendromlular Dünya Yüzme Şampiyonası'nda üçüncülük elde eden milli yüzücü Alperen Menç, kariyerini dünya ve Avrupa şampiyonluklarıyla taçlandırmak istiyor. Türkiye Özel Sporcular Spor Federasyonu Yüzme Milli Takımı ve Kepez Belediyesi antrenörü Semra Karayılanoğlu ile on yaşında yüzmeye başlayan Menç, kısa sürede farklı stilleri öğrendi. Son olarak Portekiz'in Albufeira kentinde düzenlenen 12. Down Sendromlular Dünya Yüzme Şampiyonası'nda elli metre kelebek kategorisinde üçüncü olan sporcu dikkat çekti. Kariyeri boyunca yüz elliden fazla altın madalyanın yanı sıra çok sayıda gümüş ve bronz madalya kazanan yirmi dört yaşındaki milli sporcu, çalışmalarına aralıksız devam ediyor. Günde iki saat havuzda antrenman yapan Alperen Menç, öncelikli olarak gelecek yıl Bulgaristan'da düzenlenmesi planlanan Avrupa Şampiyonası'na odaklandı. Antrenörü Semra Karayılanoğlu, Alperen'in azmiyle büyük gurur duyduklarını ve iki bin yirmi sekizde Meksika'da yapılacak Trisome Oyunları'nı hedeflediklerini belirtti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-10T08:53:15.063914+00:00"
+        },
+        {
+          "title": "Doğuştan işitme engelli 1 yaşındaki Aybars biyonik kulakla ilk kez seslerle tanıştı",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/dogustan-isitme-engelli-1-yasindaki-aybars-biyonik-kulakla-ilk-kez-seslerle-tanisti/1833248",
+          "published_at": "2026-12-10T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Doğuştan işitme engelli 1 yaşındaki Aybars biyonik kulakla seslerle tanıştı",
+          "summary": "Doğuştan ileri derecede işitme kaybı bulunan 1 yaşındaki Aybars Latifoğlu, biyonik kulak olarak bilinen koklear implantın aktive edilmesiyle ilk kez seslerle tanıştı. Rize'de yaşayan bebeğe doğumunun ardından yapılan testlerde işitme kaybı tanısı konuldu ve yüzde 100'e yakın işitme kaybı olduğu kesinleşti. İstanbul'da gerçekleştirilen başarılı ameliyatla her iki kulağına koklear implant yerleştirilen Aybars'ın cihazları hastanede düzenlenen programla aktive edildi. Ameliyatı gerçekleştiren Prof. Dr. Mahmut Tayyar Kalcıoğlu, koklear implantın tüysü hücreleri baypas ederek doğrudan işitme sinirine ses ilettiğini belirtti. Uzmanlar işitme ve konuşma gelişiminde erken müdahalenin ve işitsel sözel rehabilitasyonun önemine dikkati çekerek ameliyatın en geç 4 yaşına kadar yapılması gerektiğini vurguladı. Annesi Merve Latifoğlu, oğlunun cihazın açılmasıyla seslere yoğun tepki verdiğini ve artık kendileriyle iletişim kurabildiğini ifade ederek büyük mutluluk yaşadıklarını söyledi.",
+          "detail_summary": "Doğuştan ileri derecede işitme kaybı bulunan 1 yaşındaki Aybars Latifoğlu, biyonik kulak olarak bilinen koklear implantın aktive edilmesiyle ilk kez seslerle tanıştı. Rize'nin Pazar ilçesinde yaşayan aileye bebeklerinin doğumunun ardından yapılan tarama testlerinde işitme kaybı şüphesi belirlendi ve ileri aşamadaki testlerle oran yüzde 100'e yakın olarak kesinleşti. Bebek 5 aylıkken işitme cihazı kullanmaya başlasa da yeterli fayda sağlanamaması üzerine İstanbul'a getirilerek Göztepe Prof. Dr. Süleyman Yalçın Şehir Hastanesinde ameliyat edildi. Prof. Dr. Mahmut Tayyar Kalcıoğlu tarafından iki kulağına birden koklear implant yerleştirilen bebeğin iyileşme sürecinin ardından cihazları hastanedeki programla aktive edildi. Kalcıoğlu, işitme cihazının sesi yükselttiğini, koklear implantın ise işlev görmeyen iç kulak hücrelerini baypas ederek doğrudan işitme sinirine elektriksel uyarılar aktardığını açıkladı. Odyoloji uzmanı Emel Aslantaş, 4 yaşına kadar olan bebeklerde nöral plastisitenin aktif çalıştığını belirterek erken müdahalenin ve cihaz sonrası işitsel sözel rehabilitasyonun kritik önem taşıdığını kaydetti. Annesi Merve Latifoğlu, tanı sürecinde zorlandıklarını ancak tedavinin kesinleşmesiyle rahatladıklarını belirterek oğlunun seslere tepki vermesinden ve kendileriyle iletişim kurmasından duydukları mutluluğu paylaştı.",
+          "decision": "publish",
+          "site_published_at": "2026-12-10T08:53:15.063914+00:00"
+        },
+        {
+          "title": "İdeal uyku herkes için aynı mı?",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/ideal-uyku-herkes-icin-ayni-mi-965939.html",
+          "published_at": "2026-12-09T07:57:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel sağlık ve uyku düzenine ilişkin ipuçları içerdiği, engelli bireylere özel bir politika veya hak durumu barındırmadığı için kapsam dışıdır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "İdeal uyku herkes için aynı mı?",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        }
+      ]
     }
   ],
   "system_incidents": [
