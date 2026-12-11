@@ -2,355 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-02T16:15:26.792070+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 8,
-          "parsed_items": 8,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 20,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 20,
-          "detail_successes": 20,
-          "parsed_items": 20,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 482,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 0,
-          "health_probe": true,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 0,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 1,
-          "keyword_eliminated": 29,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkında Karar (Karar Sayısı: 12027) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 496,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 18,
-          "duplicate_in_this_run": 1,
-          "url_seen_within_7_days": 15,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 453,
-          "accepted_as_candidate": 9
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Hatay'da engelliler mutfak atölyesinde buluştu",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/hatayda-engelliler-mutfak-atolyesinde-bulustu/1833181",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Hatay'da özel öğrencilerden oluşan mutfak atölyesi",
-          "summary": "Hatay'da 3 Aralık Dünya Engelliler Günü dolayısıyla özel öğrencilerin katılımıyla bir mutfak atölyesi düzenlendi. Antakya ilçesinde bulunan Ekinci Özel Eğitim Meslek Okulu öğrencileri etkinlikte yer aldı. Öğrenciler Hatay Büyükşehir Belediyesine ait Defne Gastronomievi'nde ağırlandı. Etkinlik sırasında kentin yöresel lezzetlerinden biri olan kaytaz böreği yapıldı. Katılımcı öğrenciler görevliler eşliğinde börek tarifini öğrenerek uygulama yaptı. Okul öğretmenlerinden Turna Gizem Ergen ev sahipliğinden ötürü belediyeye teşekkür etti.",
-          "detail_summary": "Hatay'da 3 Aralık Dünya Engelliler Günü kapsamında özel gereksinimli öğrencilerin katılımıyla keyifli bir mutfak atölyesi hayata geçirildi. Antakya ilçesinde eğitim veren Ekinci Özel Eğitim Meslek Okulu öğrencileri bu anlamlı etkinliğin katılımcıları arasında yer aldı. Öğrenciler Hatay Büyükşehir Belediyesine ait olan Defne Gastronomievi'nde misafir edildi. Atölye çalışmasında kentin tanınan yöresel lezzetlerinden kaytaz böreğinin yapımı ele alındı. Öğrenciler görevlilerin rehberliğinde börek tarifini öğrenip bizzat hazırlama deneyimi yaşadı. Etkinliğin sonunda okul öğretmenlerinden Turna Gizem Ergen organizasyona ev sahipliği yapan Hatay Büyükşehir Belediyesine teşekkürlerini iletti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-02T16:15:26.792070+00:00"
-        },
-        {
-          "title": "Türkiye'nin ilk engelli okulunda öğrenciler eğitim, spor ve sanatla geleceğe hazırlanıyor",
-          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/turkiyenin-ilk-engelli-okulunda-ogrenciler-egitim-spor-ve-sanatla-gelecege-hazirlaniyor/1833192",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Türkiye'nin ilk engelli okulunda öğrenciler eğitim, spor ve sanatla geleceğe hazırlanıyor",
-          "summary": "Türkiye'nin sadece bedensel engelli öğrencilere eğitim veren ilk kurumu olan Doğan Çağlar Özel Eğitim Meslek Lisesi faaliyetlerini sürdürüyor. Ankara Altındağ'da yer alan okul, ilkokuldan meslek lisesine kadar farklı kademelerde 140 öğrenciye hizmet veriyor. Kurum bünyesinde bilişim, el sanatları ve muhasebe alanlarında eğitimler verilirken öğrenciler spor ve müzik atölyelerinden faydalanıyor. Okulda liftli araçlar ve asansörlü sistemler sayesinde öğrenciler ulaşım ve bina içi hareket özgürlüğü yaşıyor. Pansiyon imkanı sunan okulda öğrenciler paralimpik kayak eğitimi almaya da hazırlanıyor. Uzmanlar bu tür özel eğitim ortamlarının çocukların özgüvenini artırdığını belirtiyor.",
-          "detail_summary": "Türkiye'de yalnızca bedensel engelli öğrencilere eğitim veren ilk okul olma özelliğini taşıyan Doğan Çağlar Özel Eğitim Meslek Lisesi, öğrencilerin bağımsız yaşam becerileri kazanmasını destekliyor. Ankara'nın Altındağ ilçesinde 1974 yılında açılan kampüs, ilkokul, ortaokul ve lise kademelerini bir arada bulundurarak 140 öğrenciye eğitim imkanı sunuyor. Okulda yaklaşık 60 öğretmen ve 60 personel görev yaparken, bilişim teknolojileri, el sanatları ile muhasebe ve finansman alanlarında mesleki eğitimler veriliyor. Öğrencilerin okula erişimi devlet tarafından sağlanan liftli ve asansörlü araçlarla gerçekleştiriliyor, bina içinde merdivensiz ve tekerlekli sandalye kullanımına uygun alanlar bulunuyor. 10 bin metrekarelik alanda yer alan 22 derslikli okulda özel spor salonları ve müzik atölyelerinin yanı sıra özelleştirilmiş oyun parkı da yer alıyor. Okul Müdürü Kökhan Alpay, masa tenisi gibi branşlarda olimpiyatlara hazırlanan öğrencilerin Kayak Federasyonu ile yapılan görüşmeler neticesinde paralimpik kayak eğitimi alacağını belirtti. Okul bünyesinde yer alan kız ve erkek pansiyonları, evine uzak olan ve bağımsız yaşamayı öğrenmek isteyen öğrencilerin barınma ve beslenme ihtiyaçlarını karşılıyor. Rehber öğretmen Günay Meral Çulcuoğlu Bayrak, özel eğitim ortamının ve benzer süreçleri yaşayan ailelerin bir arada olmasının çocuklara ciddi bir özgüven kazandırdığını ifade ediyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-02T16:15:26.792070+00:00"
-        },
-        {
-          "title": "Dünya şampiyonluğu yaşayan Down sendromlu milli yüzücü, yeni madalyalar için kulaç atıyor",
-          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/dunya-sampiyonlugu-yasayan-down-sendromlu-milli-yuzucu-yeni-madalyalar-icin-kulac-atiyor/1833191",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Dünya şampiyonu Down sendromlu milli yüzücü Yusuf Kerem yeni madalyalar için havuzda",
-          "summary": "Kahramanmaraşlı Down sendromlu milli yüzücü Yusuf Kerem Yerhan, uluslararası alanda elde ettiği önemli başarıların ardından çalışmalarına devam ediyor. Altı yaşında yüzmeye başlayan ve bugüne kadar yaklaşık 40 madalya kazanan genç sporcu, 2024 Trisome Games'te dünya gençler şampiyonu oldu. Son olarak Portekiz'deki Dünya Down Sendromlular Yüzme Şampiyonası'nda büyükler kategorisinde dünya üçüncülüğü elde etti. Eğitim hayatını sürdüren ve aynı zamanda halkla ilişkiler personeli olarak çalışan Yusuf Kerem, antrenmanlarını hiç aksatmıyor. Milli yüzücü, 2027 yılında Bulgaristan'ın başkenti Sofya'da düzenlenecek Avrupa Şampiyonası'nda altın madalya kazanmayı hedefliyor. Antrenörü Miray Sevim, Yusuf Kerem'in azmiyle takımındaki diğer sporculara da büyük bir ilham kaynağı olduğunu belirtti.",
-          "detail_summary": "Kahramanmaraş'ta yaşayan 19 yaşındaki Down sendromlu milli yüzücü Yusuf Kerem Yerhan, kariyerindeki yeni hedeflerine ulaşmak için yoğun bir şekilde çalışıyor. Altı yaşında ailesinin yönlendirmesiyle yüzme sporuna adım atan sporcu, katıldığı ilk yarışma olan Antalya'da madalya kazanarak yeteneğini gösterdi. Bugüne kadar ulusal ve uluslararası organizasyonlarda yaklaşık 40 madalya elde eden başarılı sporcu, adını dünyaya duyurmayı başardı. Antalya'da 2024 yılında gerçekleştirilen Trisome Games organizasyonunda 50 ve 100 metre serbest ile 100 metre kelebek dallarında dünya gençler şampiyonluğunu kazandı. Son olarak 30 Ekim-7 Kasım tarihlerinde Portekiz'in Albufeira şehrinde yapılan Dünya Down Sendromlular Yüzme Şampiyonası'nda büyüklerde dünya üçüncülüğüne ulaştı. Eğitimini Kahramanmaraş'ta tamamlayan milli sporcu, bir pastanede halkla ilişkiler personeli olarak çalışırken bir yandan da üniversite sınavına hazırlanıyor. Yoğun temposuna rağmen antrenmanlarını sürdüren Yusuf Kerem, 2027'de Sofya'da düzenlenecek 9. Avrupa Down Sendromlular Yüzme Şampiyonası'nda birinci olmayı amaçlıyor. Antrenörü Miray Sevim, Yusuf Kerem'in takımın en iyilerinden biri olduğunu ve yeni başlayan diğer özel sporculara örnek teşkil ettiğini vurguladı.",
-          "decision": "publish",
-          "site_published_at": "2026-12-02T16:15:26.792070+00:00"
-        },
-        {
-          "title": "Görme engelli üç genç müzik ve mizahı sahnede buluşturuyor",
-          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/gorme-engelli-uc-genc-muzik-ve-mizahi-sahnede-bulusturuyor/1833190",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Görme engelli üç genç müzik ve mizahı sahnede buluşturuyor",
-          "summary": "Tekirdağ'da yaşayan görme engelli üç genç, müzik ve mizahı bir araya getirdikleri gösterileriyle sanatseverlerle buluşuyor. Yaklaşık 3 yıldır aynı sahneyi paylaşan ekip, etkinliklerinden elde edecekleri gelirle tandem bisiklet almayı hedefliyor. Sezer ve Seher Mert kardeşler ile Reyhan Balcı'dan oluşan grup, engelli bireylerin sosyal yaşamda aktif rol alabileceğini gösteriyor. Gösterilerde bağlama çalan, şarkı söyleyen ve stand-up yapan gençler izleyicilerden olumlu tepkiler alıyor. Ekip, 26 Aralık'ta gerçekleştirecekleri yeni gösterinin hazırlıklarını sürdürüyor.",
-          "detail_summary": "Tekirdağ'da görme engelli üç genç, müzik ve mizahı harmanladıkları \"Körü Körüne Hikayeler\" adlı gösteriyle sanatseverlerin karşısına çıkıyor. Abi kardeş Sezer ve Seher Mert ile Reyhan Balcı, yaklaşık 3 yıldır ortak bir sahneyi paylaşarak müzik ve stand-up performansları sergiliyor. 20 yıl önce babasının tavsiyesiyle bağlama çalmaya başlayan Sezer Mert, gösterilere bağlamasıyla eşlik ediyor. Küçük yaşlardan beri müzikle iç içe olan 26 yaşındaki Seher Mert ise grupta solist olarak yer alıyor. 24 yaşında şeker hastalığı nedeniyle görme yetisini kaybeden Reyhan Balcı, günlük yaşamdaki deneyimlerini ve Trakyalı hikayelerini mizahi bir dille stand-up gösterisine dönüştürüyor. Üç genç, engelli bireylerin hayatın her alanında ve sosyal yaşamda aktif olabileceğine dikkat çekmeyi amaçlıyor. Ekip, 26 Aralık'ta yapacakları yeni gösteride toplanacak bağışlarla tandem bisiklet sahibi olmayı hedefliyor. İşaret dili eğitmeni Tuna Akgün de ailelerin çocuklarını yüreklendirmesi gerektiğini belirterek toplumsal duyarlılığa dikkat çekiyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-02T16:15:26.792070+00:00"
-        },
-        {
-          "title": "\"Konuşamaz\" denilen otizmli Tarhan, atletizmde iki kez Türkiye şampiyonu oldu",
-          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/konusamaz-denilen-otizmli-tarhan-atletizmde-iki-kez-turkiye-sampiyonu-oldu/1833189",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Atipik otizm tanılı Tarhan, atletizmde üst üste iki yıl Türkiye şampiyonu oldu",
-          "summary": "Bingöl'de yaşayan 19 yaşındaki atipik otizmli Tarhan Buttanrı, annesinin yönlendirmesiyle başladığı atletizmde iki yıl üst üste Türkiye şampiyonluğu elde etti. Doktorların konuşamayacağını söylediği genç sporcu, antrenörü Murat Çağatay'ın çalıştırıcılığında katıldığı yarışmalarda 17 madalya kazandı. Konya'da düzenlenen SOBE Spor Oyunları'nda 800 ve 1500 metre koşularında birinci olan Tarhan, memleketine 4 altın madalya getirdi. Spor sayesinde öfke nöbetleri azalan ve sosyal ilişkileri gelişen genç sporcu, uluslararası müsabakalarda ay-yıldızlı formayı giymeyi hedefliyor. Anne Gülçin Bulut, oğlunun başarısı için yıllarca mücadele ederek özel eğitim ve spor süreçlerinde hep yanında yer aldı. Antrenör Murat Çağatay, Tarhan'ın otizmli sporcular arasında uluslararası lisanslamaya en büyük aday olduğunu belirtti.",
-          "detail_summary": "Bingöl'de yaşayan 19 yaşındaki atipik otizmli Tarhan Buttanrı, annesinin çabaları ve aldığı özel eğitimler sayesinde atletizmde büyük başarılara imza attı. Henüz bebeklik döneminde gelişim farklılıkları fark edilen Tarhan'a 7 yaşına kadar konuşamayacağı söylenmesine rağmen annesi Gülçin Bulut umudunu kaybetmedi. Oğlunun enerjisini doğru yönlendirmek isteyen anne, resim ve satranç gibi alanların ardından Tarhan'ı 2020 yılında atletizme yönlendirdi. Bingöl Özel Eğitim Meslek Okulunda eğitim gören genç sporcu, antrenörü Murat Çağatay eşliğinde altı yılda 4'ü altın olmak üzere toplam 17 madalya kazandı. Konya'da gerçekleştirilen SOBE Spor Oyunları Atletizm Türkiye Şampiyonası'nda 800 ve 1500 metrede üst üste iki yıl birinci olan Tarhan, 4 altın madalyayla memleketine döndü. Antrenmanlara ulaşmak için her gün iki otobüs değiştiren sporcu, uluslararası yarışmalarda milli formayı giymeyi ve Avrupa'da yarışmayı amaçlıyor. Antrenör Murat Çağatay, Tarhan'ın otizmli sporcular arasında uluslararası lisans alacak en güçlü aday konumunda bulunduğunu vurguladı.",
-          "decision": "publish",
-          "site_published_at": "2026-12-02T16:15:26.792070+00:00"
-        },
-        {
-          "title": "BM: İsrail'in Lübnan saldırılarında savaş suçu şüphesi var",
-          "source": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/guncel/bm-israilin-lubnan-saldirilarinda-savas-sucu-suphesi-var-965038.html",
-          "published_at": "2026-12-01T11:56:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, uluslararası çatışmalar ve savaş suçları iddialarını konu almakta olup engelli bireylerin hakları, sosyal yardımları veya yaşam koşullarıyla doğrudan ilgili değildir.",
-          "reject_label": "Genel siyaset",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        },
-        {
-          "title": "112 acil sağlık ekipleri son bir yılda 7 milyondan fazla vakaya müdahale etti",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/112-acil-saglik-ekipleri-son-bir-yilda-7-milyondan-fazla-vakaya-mudahale-etti-965171.html",
-          "published_at": "2026-12-02T08:50:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber genel sağlık hizmetleri ve acil yardım istatistikleri ile ilgili olup engelli bireylerin hakları, bakımı veya özel gereksinimleriyle doğrudan anlamlı bir bağ taşımamaktadır.",
-          "reject_label": "Genel sağlık",
-          "generated_title": "112 acil sağlık ekipleri son bir yılda 7 milyondan fazla vakaya müdahale etti",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        },
-        {
-          "title": "01.12.2026 Bakanımız Göktaş, \"İyilikle Yeşeren Hayaller: Çocuk Kalbinden İzler Sergisi\" programında konuştu Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/bakanimiz-goktas-iyilikle-yeseren-hayaller-cocuk-kalbinden-izler-sergisi-programinda-konustu/",
-          "published_at": "2026-12-01T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, genel olarak koruma altındaki çocukların sergi programını ve uluslararası iş birliği mutabakatını konu aldığından engellilik alanıyla doğrudan bir ilgisi bulunmamaktadır.",
-          "reject_label": "Kapsam dışı",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        },
-        {
-          "title": "2 Aralık 2026 Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2026/47 GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202647-2026-12-02-05-00-18",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "SGK'dan Bedeli Ödenecek İlaçlar Listesi'nde Yeni Düzenleme",
-          "summary": "Sosyal Güvenlik Kurumu, Bedeli Ödenecek İlaçlar Listesi'nde yapılan son değişiklikleri duyurdu. 2 Aralık 2026 tarihli yeni düzenleme Genel Sağlık Sigortası Genel Müdürlüğü tarafından yayımlandı. İlaç geri ödeme listesindeki güncellemeler resmi internet sitesi üzerinden paylaşıldı. Hak sahipleri ve hastalar güncel listelere kurumun duyurular alanından ulaşabiliyor. Yapılan bu değişiklikler ilaç temin süreçlerinde yakından takip ediliyor.",
-          "detail_summary": "Sosyal Güvenlik Kurumu, Bedeli Ödenecek İlaçlar Listesi'nde yapılan son değişiklikleri resmi olarak duyurdu. Yapılan yeni düzenleme 2 Aralık 2026 tarihinde Genel Sağlık Sigortası Genel Müdürlüğü tarafından yayımlandı. İlaç geri ödeme listesindeki güncellemeler kurumun resmi internet sitesi üzerinden vatandaşların erişimine sunuldu. Hak sahipleri ve hastalar, listeyle ilgili detaylara duyurular alanından ulaşabiliyor. Söz konusu değişiklikler, ilaç temin süreçleri ve sağlık hizmetleri bakımından önem taşıyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-02T16:15:26.792070+00:00"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-03T07:55:26.218168+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -7061,6 +6712,217 @@
           "decision": "reject"
         }
       ]
+    },
+    {
+      "run_at": "2026-12-11T23:46:25.289470+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 11,
+          "parsed_items": 11,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 89,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 1,
+          "keyword_eliminated": 29,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 499,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 15,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 23,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 461,
+          "accepted_as_candidate": 0
+        },
+        "examples": {
+          "already_published": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Cumhurbaşkanı Erdoğan'dan görme engelli Meryem ve Elif'e hediye"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Türk Kızılay, 200 engelli bireye akülü sandalye dağıttı"
+            }
+          ],
+          "url_seen_within_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Engelleri kulaçlarıyla aşarak 18 kez Türkiye şampiyonu oldu"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Görme engelli besteci Ahmet Çağlar Arsu, müzik ve resimle sanat hayatını sürdürüyor"
+            }
+          ],
+          "older_than_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Hatay'da engelliler mutfak atölyesinde buluştu"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Gaziantep'te işitme cihazıyla duymaya başlayan çocuklar sahne aldı"
+            }
+          ]
+        },
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": []
     }
   ],
   "system_incidents": [
