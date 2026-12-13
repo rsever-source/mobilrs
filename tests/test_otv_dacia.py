@@ -430,7 +430,7 @@ class DaciaRefreshIntegrationTest(unittest.TestCase):
             data = otv.refresh_otv_data(force=True)
 
         dacia = [v for v in data["vehicles"] if v["brand"] == "Dacia"]
-        self.assertEqual(3, len(dacia))
+        self.assertEqual(2, len(dacia))
         by_trim = {v["trim"]: v for v in dacia}
 
         mild = by_trim["Journey Mild Hybrid-G 140"]
@@ -441,15 +441,8 @@ class DaciaRefreshIntegrationTest(unittest.TestCase):
         self.assertEqual(0.80, mild["otv_rate"])
         self.assertTrue(mild["tax_verified"])
 
-        full = by_trim["Journey Full Hybrid 155"]
-        self.assertEqual(2249000, full["price"])
-        self.assertEqual(1789, full["engine_cc"])
-        self.assertEqual("Full Hybrid", full["hybrid_type"])
-        self.assertAlmostEqual(44.06, full["locality"], places=2)
-        self.assertIsNone(full["otv_rate"])
-        self.assertFalse(full["tax_verified"])
-        self.assertIn("50 kW", full["tax_note"])
-
+        # Muaf fiyatı doğrulanamayan Full Hybrid uygun araç listesine eklenmez.
+        self.assertNotIn("Journey Full Hybrid 155", by_trim)
         self.assertIn("Expression Mild Hybrid-G 140", by_trim)
 
 
