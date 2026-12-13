@@ -25,11 +25,13 @@ jobs:
       - name: Syntax check security modules
         run: python -m py_compile security_utils.py admin_dashboard.py
       - name: Install test dependencies
-        run: pip install fastapi requests beautifulsoup4
+        run: pip install fastapi requests beautifulsoup4 pdfplumber google-cloud-storage
       - name: Security and admin session tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
       - name: Check OTV HTML escaping
         run: node tests/otv_escape_check.js
+      - name: Check OTV prices and tax classes
+        run: node tests/otv_price_check.js
       - name: Test Araç-1
         run: python -m unittest discover -s ek2-balthazard/arac1 -p "test_*.py" -v
       - name: Test Araç-2
