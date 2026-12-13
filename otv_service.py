@@ -1301,6 +1301,13 @@ def refresh_otv_data(force=False):
                 unresolved.append(label)
                 continue
             price, source_url = info
+            if (
+                _norm(item["brand"]) == "DACIA"
+                and (not item.get("tax_verified") or item.get("otv_rate") is None)
+            ):
+                # Muaf fiyatı hesaplanamayan Dacia sürümü uygun araç listesine eklenmez.
+                unresolved.append(label)
+                continue
             if not _price_within_limit(price):
                 over_limit.append(label)
                 continue
