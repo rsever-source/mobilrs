@@ -171,6 +171,29 @@ class DaciaCandidateTest(unittest.TestCase):
         self.assertEqual([], otv._dacia_candidates_from_ministry(rows))
 
 
+class DaciaFuelTypeFallbackTest(unittest.TestCase):
+    def test_official_lpg_petrol_text_matches_even_if_energy_code_changes(self):
+        self.assertTrue(
+            otv._dacia_fuel_ok(
+                "BENZİN/LPG", "HYBRID48", "LPG Benzinli", "mild hybrid-G 140 auto"
+            )
+        )
+
+    def test_full_hybrid_ministry_row_does_not_match_mild_hybrid_lpg(self):
+        self.assertFalse(
+            otv._dacia_fuel_ok(
+                "HİBRİT", "HEV", "LPG Benzinli", "mild hybrid-G 140 auto"
+            )
+        )
+
+    def test_full_hybrid_row_matches_explicit_full_hybrid(self):
+        self.assertTrue(
+            otv._dacia_fuel_ok(
+                "HİBRİT", "HEV", "Full Hybrid", "hybrid 155"
+            )
+        )
+
+
 class DaciaOfficialPriceTest(unittest.TestCase):
     @staticmethod
     def cache_for(entries):
