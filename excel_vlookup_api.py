@@ -743,7 +743,7 @@ for _alias, _n in (("favicon.ico", "favicon.png"), ("apple-touch-icon-precompose
     app.add_api_route("/" + _alias, _icon_route(_n), methods=["GET", "HEAD"], include_in_schema=False)
 
 BRAND_LOGO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "brand-logos")
-BRAND_LOGO_FILES = {"fiat.svg", "renault.svg", "togg.svg", "toyota.svg", "hyundai.svg"}
+BRAND_LOGO_FILES = {"fiat.svg", "renault.svg", "togg.svg", "toyota.svg", "hyundai.svg", "dacia.svg"}
 
 
 @app.get("/brand-logos/{filename}", include_in_schema=False)
@@ -3743,7 +3743,7 @@ async function loadNews(){try{let r=await fetch('/api/news?ts='+Date.now(),{cach
 function tl(v){return Number(v||0).toLocaleString('tr-TR')+' ₺'}
 function otvRateFor(v){let p=Number(v.price||0),b=(v.brand||'').toUpperCase(),m=(v.model||'').toUpperCase();if(!p)return null;let solve=(rules)=>{for(let [r,min,max] of rules){let base=p/1.20/(1+r);if(base>min&&(max==null||base<=max))return r}return null};if(b==='TOGG')return solve([[.25,0,1650000],[.55,1650000,null]]);if(b==='TOYOTA'&&m.includes('C-HR'))return solve([[.70,0,1250000],[.80,1250000,null]]);if(b==='TOYOTA'&&m.includes('COROLLA'))return solve([[.75,0,850000],[.80,850000,1100000],[.90,1100000,1650000],[1.00,1650000,null]]);if(b==='FIAT'&&m.includes('ULYSSE'))return solve([[1.50,0,1650000],[1.70,1650000,null]]);if(b==='FIAT'&&m.includes('EGEA'))return solve([[.75,0,850000],[.80,850000,1100000],[.90,1100000,1650000],[1.00,1650000,null]])||solve([[.70,0,650000],[.75,650000,900000],[.80,900000,1100000],[.90,1100000,null]]);return solve([[.70,0,650000],[.75,650000,900000],[.80,900000,1100000],[.90,1100000,null]])}
 function exemptPrice(v){let r=otvRateFor(v);return r==null?null:Math.round(Number(v.price)/(1+r))}
-const BRAND_LOGOS={fiat:'fiat.svg',renault:'renault.svg',togg:'togg.svg',toyota:'toyota.svg',hyundai:'hyundai.svg'};
+const BRAND_LOGOS={fiat:'fiat.svg',renault:'renault.svg',togg:'togg.svg',toyota:'toyota.svg',hyundai:'hyundai.svg',dacia:'dacia.svg'};
 function eligibleVehicles(){return (otvData.vehicles||[]).filter(v=>Number(v.price)>0)}
 function filteredVehicles(){return eligibleVehicles().filter(v=>!activeBrand||v.brand===activeBrand)}
 function allBrands(){return [...new Set(eligibleVehicles().map(v=>v.brand).filter(Boolean))]}
