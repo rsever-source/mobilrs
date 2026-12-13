@@ -715,7 +715,7 @@ async def ek2_hesapla(request: Request):
 async def index(request: Request):
     if request.headers.get("host", "").split(":")[0].lower() == "chat.engelli.me":
         return HTMLResponse(CHAT_HTML.replace("<style>", f'<style nonce="{request.state.csp_nonce}">'))
-    initial = load_otv_cache() or {}
+    initial = await asyncio.to_thread(get_otv_data)
     initial_json = __import__("json").dumps(initial, ensure_ascii=False).replace("</", "<\\/")
     initial_news = await asyncio.to_thread(_load_news_data)
     initial_news_json = json.dumps(initial_news, ensure_ascii=False).replace("</", "<\\/")
