@@ -142,11 +142,30 @@ def _parse_official_otv_limit(html, target_year):
     """GİB sayfasından ilgili yılın resmî ÖTV muafiyet üst limitini okur."""
     soup = BeautifulSoup(html, "html.parser")
     text = _clean(soup.get_text(" ", strip=True))
+    # GİB sayfasının metin yapısı değişebildiği için önce bilinen paragraf
+    # biçimini, ardından hedef yıl + 87.03 bağlamındaki TL tutarını dene.
     pattern = rf"87\.03\s*\(\s*{int(target_year)}\s*yılı\s+için[^)]*?bedeli\s*([\d.]+)\s*TL"
     match = re.search(pattern, text, re.IGNORECASE)
-    if not match:
+    amount_text = match.group(1) if match else None
+
+    if amount_text is None:
+        year_positions = [m.start() for m in re.finditer(rf"\b{int(target_year)}\s*yılı\b", text, re.IGNORECASE)]
+        for year_pos in year_positions:
+            context = text[max(0, year_pos - 500):min(len(text), year_pos + 1200)]
+            if not re.search(r"87\.03", context):
+                continue
+            amounts = re.findall(
+                r"(?<!\d)(\d{1,2}(?:[. ]\d{3}){1,2})\s*(?:TL|₺)",
+                context,
+                re.IGNORECASE,
+            )
+            if amounts:
+                amount_text = amounts[0]
+                break
+
+    if amount_text is None:
         raise RuntimeError(f"GİB sayfasında {target_year} yılı ÖTV üst limiti bulunamadı")
-    amount = _money(match.group(1))
+    amount = _money(amount_text)
     if amount is None or not 1_000_000 <= amount <= 20_000_000:
         raise RuntimeError(f"GİB sayfasındaki {target_year} yılı ÖTV limiti geçersiz")
     return amount

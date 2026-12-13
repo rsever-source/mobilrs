@@ -15,6 +15,13 @@ class OfficialOtvLimitTest(unittest.TestCase):
         )
         self.assertEqual(3_673_700, otv._parse_official_otv_limit(html, 2027))
 
+    def test_parses_target_year_limit_when_gib_wording_changes(self):
+        html = (
+            "<html><body><p>87.03 kapsamında taşıtlar için 2026 yılı uygulamasında "
+            "vergiler dahil üst sınır 2.873.900 TL’yi aşanlar hariçtir.</p></body></html>"
+        )
+        self.assertEqual(2_873_900, otv._parse_official_otv_limit(html, 2026))
+
     def test_does_not_reuse_previous_year_limit(self):
         html = "<p>87.03 (2026 yılı için; vergiler dahil bedeli 2.873.900 TL’yi aşanlar hariç)</p>"
         with self.assertRaises(RuntimeError):
