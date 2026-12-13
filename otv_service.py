@@ -91,7 +91,13 @@ DACIA_FUEL_ENERGY = {
 # 4760 sayılı Kanun (II) sayılı liste 1.87: 1400 cm³'ü geçmeyen sınıfta oran
 # hibrit türüne göre ayrılmaz, yalnızca ÖTV matrahına bağlıdır.
 # 1600-2000 cm³ hibrit sınıfı ise elektrik motoru gücünün 50 kW'ı geçmesine
-# bağlıdır; Dacia resmî kaynakları bu gücü yayımlamadığı için doğrulanamaz.
+# bağlıdır. Dacia Türkiye sayfası Hybrid 155 elektrik motorunu 68 HP olarak tanıtır
+# (yaklaşık 50,7 kW); Dacia'nın Avrupa teknik föyü aynı sürüm için 36 kW verir.
+# Bu çelişki ve Türkiye tip onay belgesi eksikliği nedeniyle eşik doğrulanmış sayılmaz.
+DACIA_HYBRID_POWER_SOURCES = (
+    "https://www.dacia.com.tr/hybrid-araclar/striker/guc-aktarma-sistemleri.html",
+    "https://cdn.group.renault.com/dac/de/vehicles/broschueren-download/striker/Preisliste_Dacia_Striker.pdf.asset.pdf/1795515947796.pdf",
+)
 DACIA_OTV_BANDS_1400 = (
     (650_000, 0.70),
     (900_000, 0.75),
@@ -1086,8 +1092,11 @@ def _dacia_tax_class(price, engine_cc, hybrid_type):
     if engine_cc <= 1800 and hybrid_type == "Full Hybrid":
         return None, False, (
             "1600-2000 cm³ hibrit diliminde oran, elektrik motoru gücünün 50 kW'ı geçmesine "
-            "bağlıdır. Dacia resmî kaynakları elektrik motoru gücünü yayımlamıyor; sınıf "
-            "teknik tip onay belgesi olmadan doğrulanamadı."
+            "bağlıdır. Dacia Türkiye sayfası Hybrid 155 için elektrik motorunu 68 HP "
+            "(yaklaşık 50,7 kW) olarak tanıtırken Dacia Avrupa teknik föyü aynı sürüm için "
+            "36 kW yayımlıyor. Bu çelişki nedeniyle 50 kW eşiği Türkiye tip onay belgesiyle "
+            "doğrulanamadı; oran ve muaf fiyat gösterilmez. Kaynaklar: "
+            + " | ".join(DACIA_HYBRID_POWER_SOURCES)
         )
     return None, False, "Bu motor hacmi için ÖTV sınıfı doğrulanamadı."
 
