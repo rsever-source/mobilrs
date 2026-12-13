@@ -188,24 +188,27 @@ def _page(url):
     return soup, text, raw
 
 
-def _find_ministry_pdf():
+def _find_ministry_pdf(target_year=None):
+    target_year = int(target_year or datetime.now(TZ).year)
+    direct_url = f"https://www.sanayi.gov.tr/assets/pdf/birimler/{target_year}YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf"
     try:
-        r = _get(MINISTRY_PDF)
+        r = _get(direct_url)
         if r.content[:4] == b"%PDF":
-            return MINISTRY_PDF, r.content
+            return direct_url, r.content
     except Exception:
         pass
 
     soup = BeautifulSoup(_get(MINISTRY_PAGE).text, "html.parser")
     for a in soup.find_all("a", href=True):
         label = _norm(a.get_text(" ", strip=True))
-        if "2026" not in label or "MOTORLU" not in label or "YERLI" not in label:
-            continue
         href = urljoin(MINISTRY_PAGE, a["href"])
+        candidate = _norm(label + " " + href)
+        if str(target_year) not in candidate or "MOTORLU" not in candidate or "YERLI" not in candidate:
+            continue
         rr = _get(href)
         if rr.content[:4] == b"%PDF":
             return href, rr.content
-    raise RuntimeError("Bakanlığın 2026 yerli katkı PDF'i indirilemedi")
+    raise RuntimeError(f"Bakanlık {target_year} yılı yerli katkı PDF dosyasını indirmedi")
 
 
 def _ministry_rows_from_tables(tables):
@@ -1306,7 +1309,7 @@ def refresh_otv_data(force=False):
     try:
         # ÖTV üst limiti, araç fiyatlarından bağımsız olarak GİB'nin resmî sayfasından okunur.
         limit = _fetch_official_otv_limit(now.year)
-        ministry_url, pdf_bytes = _find_ministry_pdf()
+        ministry_url, pdf_bytes = _find_ministry_pdf(now.year)
         parsed_rows = _parse_ministry_pdf(pdf_bytes)
 
         # Tüm markalarda yerlilik oranı yalnız Bakanlığın resmi PDF'sinden gelir.
