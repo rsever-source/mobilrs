@@ -1326,9 +1326,37 @@ def _load():
         return None
 
 
+def _load_previous_cache():
+    """Yalnızca yenileme başarısızlığında kullanılmak üzere eski sürümün doğrulanmış listesini oku."""
+    candidates = [gcs_load_json(CACHE_FILE)]
+    try:
+        with open(CACHE_FILE, encoding="utf-8") as f:
+            candidates.append(json.load(f))
+    except Exception:
+        pass
+
+    current_year = datetime.now(TZ).year
+    for data in candidates:
+        if not isinstance(data, dict):
+            continue
+        try:
+            version = int(data.get("cache_version", 0))
+        except (TypeError, ValueError):
+            continue
+        if version >= CACHE_VERSION:
+            continue
+        vehicles = data.get("vehicles")
+        if not isinstance(vehicles, list) or not vehicles:
+            continue
+        if not data.get("limit") or _cached_limit_year(data) != current_year:
+            continue
+        return data
+    return None
+
+
 def refresh_otv_data(force=False):
     now = datetime.now(TZ)
-    old = _load()
+    old = _load() or _load_previous_cache()
     if not force and old and old.get("vehicles") and _cached_limit_year(old) == now.year:
         try:
             stamp=datetime.strptime(str(old.get("updated_at","")), "%d.%m.%Y %H:%M").replace(tzinfo=TZ)
