@@ -88,6 +88,26 @@ DACIA_FUEL_ENERGY = {
     "DIZEL": {"ICEDIESEL"},
     "ELEKTRIK": {"EV"},
 }
+# 4760 sayılı Kanun (II) sayılı liste 1.87: 1400 cm³'ü geçmeyen sınıfta oran
+# hibrit türüne göre ayrılmaz, yalnızca ÖTV matrahına bağlıdır.
+# 1600-2000 cm³ hibrit sınıfı ise elektrik motoru gücünün 50 kW'ı geçmesine
+# bağlıdır; Dacia resmî kaynakları bu gücü yayımlamadığı için doğrulanamaz.
+DACIA_OTV_BANDS_1400 = (
+    (650_000, 0.70),
+    (900_000, 0.75),
+    (1_100_000, 0.80),
+    (None, 0.90),
+)
+# Doğrulanmış Dacia sürümünden araca kopyalanan vergi/motor alanları.
+DACIA_VEHICLE_FIELDS = (
+    "engine_cc",
+    "electric_motor_kw",
+    "hsg_kw",
+    "hybrid_type",
+    "otv_rate",
+    "tax_verified",
+    "tax_note",
+)
 
 
 def _clean(v):
@@ -179,12 +199,14 @@ def _ministry_rows_from_tables(tables):
                     c[0], c[1], c[2], c[6], _ratio(c[7])
                 )
                 fuel, transmission = c[4], c[5]
+                motor = c[3]
             elif len(c) >= 11:
                 # Mevcut diğer marka tablolarının 11+ sütunlu düzeni:
                 # Sıra, Firma, Marka, Model, Kategori, Motor, Yakıt, Şanzıman,
                 # Donanım, Yerli Katkı, Geçerlilik.
                 brand, model, category, trim = c[2], c[3], c[4], c[8]
                 fuel, transmission = c[6], c[7]
+                motor = c[5]
                 locality = _ratio(c[-2])
             else:
                 continue
@@ -202,6 +224,7 @@ def _ministry_rows_from_tables(tables):
                 "locality": locality,
                 "fuel": fuel,
                 "transmission": transmission,
+                "motor": motor,
             })
     return rows
 
@@ -955,9 +978,16 @@ def _dacia_versions(page_url, cache):
                 continue
             versions.append({
                 "grade": grade_label,
+                "label": _clean(version.get("label")),
                 "price": price,
                 "energy": _norm(version.get("energyCategory")),
                 "gearbox": _norm(version.get("gearboxTypeCode")),
+                "fuel_type": _clean(version.get("fuelType")),
+                "engine_size": version.get("engineSize"),
+                # Dacia resmî fiyat/sürüm verisinde elektrik motoru ve HSG gücü
+                # yayımlanmıyor; bu alanlar uydurulmaz, boş bırakılır.
+                "electric_motor_kw": None,
+                "hsg_kw": None,
             })
     return versions, version_url
 
@@ -976,22 +1006,133 @@ def _dacia_gearbox_ok(transmission, gearbox):
     return True
 
 
+def _engine_cc(*values):
+    """Motor hacmini cm³ olarak döndürür.
+
+    Önce resmî Dacia `engineSize` değeri, yoksa Bakanlık PDF'sindeki
+    "1.789 cm3" biçimli motor metni kullanılır.
+    """
+    for value in values:
+        if isinstance(value, bool):
+            continue
+        if isinstance(value, (int, float)):
+            if value > 0:
+                return int(round(value))
+            continue
+        text = _clean(value)
+        match = re.search(r"(\d{1,2}[.]\d{3}|\d{3,5})\s*(?:cm|cc)", text, re.I)
+        if match:
+            return int(match.group(1).replace(".", ""))
+        if text.isdigit() and int(text) > 0:
+            return int(text)
+    return None
+
+
+def _dacia_hybrid_type(version_label, energy, fuel_type):
+    """Resmî sürüm etiketinden hibrit türünü ayırır (Mild / Full Hybrid)."""
+    text = _norm(" ".join(filter(None, [version_label, fuel_type])))
+    if "MILD HYBRID" in text:
+        return "Mild Hybrid"
+    if "HYBRID" in text or _norm(energy) == "HEV":
+        return "Full Hybrid"
+    return None
+
+
+def _dacia_display_label(grade_label, version_label):
+    """Resmî sürüm etiketinden motor seçeneğini gösteren paket adı üretir.
+
+    "journey mild hybrid-G 140 auto" -> "Journey Mild Hybrid-G 140"
+    "journey hybrid 155"            -> "Journey Full Hybrid 155"
+    Böylece aynı paketin iki motoru tekilleştirmede birbirine karışmaz.
+    """
+    raw = _clean(version_label) or _clean(grade_label)
+    words = [w for w in raw.split() if _norm(w) != "AUTO"]
+    text = " ".join(words)
+    if "HYBRID" in _norm(text) and "MILD HYBRID" not in _norm(text):
+        text = re.sub(r"(?i)hybrid", "Full Hybrid", text)
+    return text.title() if text else _clean(grade_label).title()
+
+
+def _otv_rate_from_bands(price, bands):
+    """Liste fiyatından (KDV ve ÖTV dahil) matrahı çözerek tarife oranını bulur."""
+    try:
+        price = float(price)
+    except (TypeError, ValueError):
+        return None
+    if price <= 0:
+        return None
+    for limit, rate in bands:
+        matrah = price / 1.20 / (1 + rate)
+        if limit is None or matrah <= limit:
+            return rate
+    return None
+
+
+def _dacia_tax_class(price, engine_cc, hybrid_type):
+    """Dacia satırı için ÖTV oranını ve doğrulama durumunu belirler.
+
+    Dönen üçlü: (oran, doğrulandı mı, kısa açıklama). Oran None ise muaf fiyat
+    hesaplanmaz; arayüz "doğrulanamadı" gösterir.
+    """
+    if not engine_cc:
+        return None, False, "Motor hacmi doğrulanamadığı için ÖTV sınıfı belirlenemedi."
+    if engine_cc <= 1400:
+        rate = _otv_rate_from_bands(price, DACIA_OTV_BANDS_1400)
+        if rate is None:
+            return None, False, "ÖTV matrahı çözülemediği için sınıf doğrulanamadı."
+        return rate, True, (
+            "1400 cm³ ve altı tarife dilimi (1.87); oran ÖTV matrahına göre doğrulandı."
+        )
+    if engine_cc <= 1800 and hybrid_type == "Full Hybrid":
+        return None, False, (
+            "1600-2000 cm³ hibrit diliminde oran, elektrik motoru gücünün 50 kW'ı geçmesine "
+            "bağlıdır. Dacia resmî kaynakları elektrik motoru gücünü yayımlamıyor; sınıf "
+            "teknik tip onay belgesi olmadan doğrulanamadı."
+        )
+    return None, False, "Bu motor hacmi için ÖTV sınıfı doğrulanamadı."
+
+
 def _dacia_price(item, cache):
-    """Bakanlık satırını resmî Dacia sürümüyle eşleştirip liste fiyatını döndürür."""
+    """Bakanlık satırını resmî Dacia sürümüyle eşleştirip liste fiyatını döndürür.
+
+    Eşleşen sürümün motor hacmi, hibrit türü ve ÖTV sınıfı ayrı alanlar olarak
+    item üzerine yazılır; refresh_otv_data bu alanları araca kopyalar.
+    """
     model_key = _norm(item.get("model"))
     trim_key = _norm(item.get("trim"))
     for page_url in _dacia_page_candidates(model_key, cache):
         versions, version_url = _dacia_versions(page_url, cache)
-        prices = [
-            v["price"]
+        matches = [
+            v
             for v in versions
             if _norm(v["grade"]) == trim_key
             and _dacia_fuel_ok(item.get("fuel"), v["energy"])
             and _dacia_gearbox_ok(item.get("transmission"), v["gearbox"])
         ]
-        if prices:
-            print("OTV Dacia verified:", item.get("model"), trim_key, min(prices), version_url)
-            return min(prices), version_url
+        if matches:
+            best = min(matches, key=lambda v: v["price"])
+            price = best["price"]
+            engine_cc = _engine_cc(best.get("engine_size"), item.get("motor"))
+            hybrid_type = _dacia_hybrid_type(
+                best.get("label"), best.get("energy"), best.get("fuel_type")
+            )
+            rate, verified, note = _dacia_tax_class(price, engine_cc, hybrid_type)
+            item.update({
+                "display_trim": _dacia_display_label(best.get("grade"), best.get("label")),
+                "engine_cc": engine_cc,
+                "electric_motor_kw": best.get("electric_motor_kw"),
+                "hsg_kw": best.get("hsg_kw"),
+                "hybrid_type": hybrid_type,
+                "otv_rate": rate,
+                "tax_verified": verified,
+                "tax_note": note,
+            })
+            print(
+                "OTV Dacia verified:", item.get("model"), trim_key, price,
+                "motor:", engine_cc, "hibrit:", hybrid_type,
+                "otv:", rate, "dogrulandi:", verified, version_url,
+            )
+            return price, version_url
     print(
         "OTV Dacia version not matched:",
         item.get("brand"), item.get("model"), trim_key,
@@ -1067,7 +1208,7 @@ def _display_trim(item):
         base = _toyota_base_package(item)
         return _pretty_package(base) if base else t
     if _norm(item["brand"]) == "DACIA":
-        return t.title()
+        return _clean(item.get("display_trim")) or t.title()
     if _norm(t) == "SYTLE":
         return "STYLE"
     return t
@@ -1167,6 +1308,10 @@ def refresh_otv_data(force=False):
                 vehicle["locality"] = round(float(item["locality"]), 2)
                 vehicle["locality_source_name"] = "T.C. Sanayi ve Teknoloji Bakanlığı"
                 vehicle["locality_source_url"] = ministry_url
+            if _norm(item["brand"]) == "DACIA":
+                # Motor hacmi, hibrit türü ve ÖTV sınıfı ayrı alanlarda tutulur.
+                for field in DACIA_VEHICLE_FIELDS:
+                    vehicle[field] = item.get(field)
             vehicles.append(vehicle)
 
         # Aynı marka/model/paket farklı motor satırlarından gelirse kullanıcı yalnız paket

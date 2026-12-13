@@ -48,13 +48,18 @@ def model_state(label, grades):
     return {"page": {"data": {"modelParams": {"data": {"label": label, "grades": grades}}}}}
 
 
-def version(label, energy, gearbox, price):
-    return {
+def version(label, energy, gearbox, price, engine_size=None, fuel_type=None):
+    data = {
         "label": label,
         "energyCategory": energy,
         "gearboxTypeCode": gearbox,
         "startingPrice": price,
     }
+    if engine_size is not None:
+        data["engineSize"] = engine_size
+    if fuel_type is not None:
+        data["fuelType"] = fuel_type
+    return data
 
 
 def state_html(state):
@@ -72,14 +77,18 @@ STEPWAY_URL = "https://www.dacia.com.tr/modeller/yeni-sandero-stepway-bi1-ph2.ht
 
 STRIKER_STATE = model_state("Striker", [
     {"label": "Expression", "versions": [
-        version("expression mild hybrid-G 140 auto", "icebifuellpg", "6ATGB", 1998999.99),
+        version("expression mild hybrid-G 140 auto", "icebifuellpg", "6ATGB", 1998999.99,
+                engine_size=1199, fuel_type="LPG Benzinli"),
     ]},
     {"label": "Journey", "versions": [
-        version("journey mild hybrid-G 140 auto", "icebifuellpg", "6ATGB", 2099000),
-        version("journey hybrid 155", "hev", "BVH4", 2248999.99),
+        version("journey mild hybrid-G 140 auto", "icebifuellpg", "6ATGB", 2099000,
+                engine_size=1199, fuel_type="LPG Benzinli"),
+        version("journey hybrid 155", "hev", "BVH4", 2248999.99,
+                engine_size=1789, fuel_type="Full Hybrid"),
     ]},
     {"label": "Extreme", "versions": [
-        version("extreme 4x4 TCe 110", "icemonofuel", "BVM6", 2400000),
+        version("extreme 4x4 TCe 110", "icemonofuel", "BVM6", 2400000,
+                engine_size=1199, fuel_type="Benzinli"),
     ]},
 ])
 
@@ -309,6 +318,135 @@ class DaciaAssetWiringTest(unittest.TestCase):
         source = (root / "excel_vlookup_api.py").read_text(encoding="utf-8")
         self.assertIn('"dacia.svg"', source)
         self.assertIn("dacia:'dacia.svg'", source)
+
+
+class DaciaEngineAndTaxClassTest(unittest.TestCase):
+    @staticmethod
+    def cache():
+        cache = {"DACIA_MODEL_PAGES": [("STRIKER", STRIKER_URL)]}
+        cache[otv._dacia_version_url(STRIKER_URL)] = (None, "", state_html(STRIKER_STATE))
+        return cache
+
+    @staticmethod
+    def item(**overrides):
+        base = {
+            "brand": "Dacia",
+            "brand_key": "DACIA",
+            "model": "STRIKER",
+            "model_key": "STRIKER",
+            "trim": "JOURNEY",
+            "locality": 41.89,
+        }
+        base.update(overrides)
+        return base
+
+    def resolve(self, fuel, **overrides):
+        item = self.item(fuel=fuel, transmission="OTOMATİK", **overrides)
+        info = otv._dacia_price(item, self.cache())
+        self.assertIsNotNone(info, "resmî sürüm eşleşmedi: %s" % fuel)
+        return item, info[0]
+
+    def test_mild_hybrid_fields_are_separate_and_verified(self):
+        item, price = self.resolve("BENZİN/LPG")
+        self.assertEqual(2099000, price)
+        self.assertEqual(1199, item["engine_cc"])
+        self.assertEqual("Mild Hybrid", item["hybrid_type"])
+        # Resmî kaynakta yayımlanmayan güçler uydurulmaz, boş kalır.
+        self.assertIsNone(item["electric_motor_kw"])
+        self.assertIsNone(item["hsg_kw"])
+        self.assertEqual(0.80, item["otv_rate"])
+        self.assertTrue(item["tax_verified"])
+        self.assertEqual("Journey Mild Hybrid-G 140", otv._display_trim(item))
+
+    def test_full_hybrid_tax_class_is_not_verified(self):
+        item, price = self.resolve("HİBRİT")
+        self.assertEqual(2249000, price)
+        self.assertEqual(1789, item["engine_cc"])
+        self.assertEqual("Full Hybrid", item["hybrid_type"])
+        self.assertIsNone(item["electric_motor_kw"])
+        self.assertIsNone(item["hsg_kw"])
+        self.assertIsNone(item["otv_rate"])
+        self.assertFalse(item["tax_verified"])
+        self.assertIn("50 kW", item["tax_note"])
+        self.assertEqual("Journey Full Hybrid 155", otv._display_trim(item))
+
+    def test_journey_mild_and_full_hybrid_stay_separate(self):
+        rows = otv._ministry_rows_from_tables([DACIA_TABLE])
+        candidates = [
+            c for c in otv._dacia_candidates_from_ministry(rows) if c["trim"] == "JOURNEY"
+        ]
+        resolved = {}
+        for candidate in candidates:
+            info = otv._dacia_price(candidate, self.cache())
+            if info:
+                resolved[candidate["fuel"]] = candidate
+        self.assertEqual({"BENZİN/LPG", "HİBRİT"}, set(resolved))
+        mild, full = resolved["BENZİN/LPG"], resolved["HİBRİT"]
+        self.assertAlmostEqual(41.89, mild["locality"], places=2)
+        self.assertAlmostEqual(44.06, full["locality"], places=2)
+        self.assertNotEqual(otv._display_trim(mild), otv._display_trim(full))
+
+    def test_rate_bands_use_official_matrah_thresholds(self):
+        bands = otv.DACIA_OTV_BANDS_1400
+        self.assertEqual(0.70, otv._otv_rate_from_bands(1_000_000, bands))
+        self.assertEqual(0.75, otv._otv_rate_from_bands(1_600_000, bands))
+        self.assertEqual(0.80, otv._otv_rate_from_bands(1_999_000, bands))
+        self.assertEqual(0.90, otv._otv_rate_from_bands(2_500_000, bands))
+
+    def test_engine_cc_reads_official_and_ministry_formats(self):
+        self.assertEqual(1199, otv._engine_cc(1199))
+        self.assertEqual(1789, otv._engine_cc("1789"))
+        self.assertEqual(1789, otv._engine_cc(None, "1.789 cm3"))
+        self.assertEqual(1199, otv._engine_cc(None, "1.199 cm3"))
+        self.assertEqual(999, otv._engine_cc(None, "999 cm3"))
+        self.assertIsNone(otv._engine_cc(None, ""))
+
+
+class DaciaRefreshIntegrationTest(unittest.TestCase):
+    def test_refresh_exposes_engine_and_tax_fields(self):
+        rows = otv._ministry_rows_from_tables([DACIA_TABLE])
+        state_cache = {
+            otv._dacia_version_url(STRIKER_URL): (None, "", state_html(STRIKER_STATE))
+        }
+        real_versions = otv._dacia_versions
+
+        def fake_versions(page_url, cache):
+            return real_versions(page_url, state_cache)
+
+        with mock.patch.object(otv, "_load", return_value=None), \
+                mock.patch.object(otv, "_save", side_effect=lambda data: data), \
+                mock.patch.object(
+                    otv, "_find_ministry_pdf",
+                    return_value=("https://example.test/yerli.pdf", b"pdf"),
+                ), \
+                mock.patch.object(otv, "_parse_ministry_pdf", return_value=rows), \
+                mock.patch.object(otv, "_togg_candidates_from_ministry", return_value=[]), \
+                mock.patch.object(otv, "_dacia_page_candidates", return_value=[STRIKER_URL]), \
+                mock.patch.object(otv, "_dacia_versions", side_effect=fake_versions):
+            data = otv.refresh_otv_data(force=True)
+
+        dacia = [v for v in data["vehicles"] if v["brand"] == "Dacia"]
+        self.assertEqual(3, len(dacia))
+        by_trim = {v["trim"]: v for v in dacia}
+
+        mild = by_trim["Journey Mild Hybrid-G 140"]
+        self.assertEqual(2099000, mild["price"])
+        self.assertEqual(1199, mild["engine_cc"])
+        self.assertEqual("Mild Hybrid", mild["hybrid_type"])
+        self.assertAlmostEqual(41.89, mild["locality"], places=2)
+        self.assertEqual(0.80, mild["otv_rate"])
+        self.assertTrue(mild["tax_verified"])
+
+        full = by_trim["Journey Full Hybrid 155"]
+        self.assertEqual(2249000, full["price"])
+        self.assertEqual(1789, full["engine_cc"])
+        self.assertEqual("Full Hybrid", full["hybrid_type"])
+        self.assertAlmostEqual(44.06, full["locality"], places=2)
+        self.assertIsNone(full["otv_rate"])
+        self.assertFalse(full["tax_verified"])
+        self.assertIn("50 kW", full["tax_note"])
+
+        self.assertIn("Expression Mild Hybrid-G 140", by_trim)
 
 
 if __name__ == "__main__":
