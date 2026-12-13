@@ -65,6 +65,30 @@ TOGG_FALLBACK_TRIMS = {
     "T10F": ("V1 SR", "V2 LR", "V2 LR AWD"),
 }
 
+# ---------- Dacia ----------
+# Dacia Türkiye sitesi React tabanlı; sürüm, motor ve fiyat verisi sayfa HTML'ine
+# sunucu tarafında gömülü geliyor (window.APP_STATE). Bu yüzden fiyatlar sonradan
+# JavaScript ile yüklenmiyor ve tarayıcı çalıştırmadan okunabiliyor.
+# Kaynak sayfa: <model>/modeller-versiyonlar.html
+DACIA_MODELS_PAGE = "https://www.dacia.com.tr/modeller.html"
+DACIA_VERSION_SUFFIX = "/modeller-versiyonlar.html"
+# /modeller.html keşfi çalışmazsa kullanılacak doğrulanmış model sayfaları.
+DACIA_MODEL_PAGES = (
+    ("STRIKER", "https://www.dacia.com.tr/hybrid-araclar/striker.html"),
+    ("LOGAN", "https://www.dacia.com.tr/modeller/yeni-logan.html"),
+    ("SANDERO", "https://www.dacia.com.tr/modeller/yeni-sandero-bi1-ph2.html"),
+    ("SANDERO STEPWAY", "https://www.dacia.com.tr/modeller/yeni-sandero-stepway-bi1-ph2.html"),
+    ("JOGGER", "https://www.dacia.com.tr/modeller/yeni-jogger.html"),
+)
+# Bakanlık yakıt tanımı -> Dacia resmî energyCategory değerleri.
+DACIA_FUEL_ENERGY = {
+    "HIBRIT": {"HEV"},
+    "BENZIN LPG": {"ICEBIFUELLPG"},
+    "BENZIN": {"ICEMONOFUEL"},
+    "DIZEL": {"ICEDIESEL"},
+    "ELEKTRIK": {"EV"},
+}
+
 
 def _clean(v):
     return re.sub(r"\s+", " ", str(v or "").replace("\n", " ")).strip()
@@ -84,6 +108,11 @@ def _ratio(v):
 def _money(v):
     d = re.sub(r"\D", "", str(v or ""))
     return int(d) if d else None
+
+
+def _price_within_limit(price):
+    """ÖTV muafiyetli araç üst fiyat sınırı (mevcut sistem kuralı)."""
+    return price is not None and price <= LIMIT_2026
 
 
 def _get(url, timeout=35):
@@ -123,48 +152,66 @@ def _find_ministry_pdf():
     raise RuntimeError("Bakanlığın 2026 yerli katkı PDF'i indirilemedi")
 
 
-def _parse_ministry_pdf(pdf_bytes):
-    rows = []
-    known_brands = {"TOGG", "RENAULT", "TOYOTA", "HYUNDAI", "FIAT", "KARSAN"}
+def _ministry_rows_from_tables(tables):
+    """Bakanlık tablolarını marka/model/paket satırlarına çevirir.
 
+    PDF okuma işleminden ayrı tutulur; böylece ayrıştırma kuralları gerçek PDF
+    olmadan sabit tablo verileriyle test edilebilir.
+    """
+    rows = []
+    known_brands = {"TOGG", "RENAULT", "TOYOTA", "HYUNDAI", "FIAT", "KARSAN", "DACIA"}
+
+    for table in tables or []:
+        for row in table or []:
+            if not row:
+                continue
+            c = [_clean(x) for x in row]
+
+            # Togg'un güncel Bakanlık tablosu 9 sütunlu düzende geliyor:
+            # Marka, Model, Gövde, Motor, Yakıt, Şanzıman, Donanım,
+            # Yerli Katkı, Dönem.
+            if (
+                len(c) >= 8
+                and _norm(c[0]) in known_brands
+                and _norm(c[2]) == "M1"
+            ):
+                brand, model, category, trim, locality = (
+                    c[0], c[1], c[2], c[6], _ratio(c[7])
+                )
+                fuel, transmission = c[4], c[5]
+            elif len(c) >= 11:
+                # Mevcut diğer marka tablolarının 11+ sütunlu düzeni:
+                # Sıra, Firma, Marka, Model, Kategori, Motor, Yakıt, Şanzıman,
+                # Donanım, Yerli Katkı, Geçerlilik.
+                brand, model, category, trim = c[2], c[3], c[4], c[8]
+                fuel, transmission = c[6], c[7]
+                locality = _ratio(c[-2])
+            else:
+                continue
+
+            if locality is None or not brand or not model or not trim:
+                continue
+            if not re.search(r"(?:^|\s)M1(?:\s|$|[-–])", category.upper()):
+                continue
+            rows.append({
+                "brand": "Togg" if _norm(brand) == "TOGG" else brand.title(),
+                "brand_key": _norm(brand),
+                "model": model,
+                "model_key": _norm(model),
+                "trim": trim,
+                "locality": locality,
+                "fuel": fuel,
+                "transmission": transmission,
+            })
+    return rows
+
+
+def _parse_ministry_pdf(pdf_bytes):
+    tables = []
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
         for page in pdf.pages:
-            for table in page.extract_tables() or []:
-                for row in table or []:
-                    if not row:
-                        continue
-                    c = [_clean(x) for x in row]
-
-                    # Togg'un güncel Bakanlık tablosu 9 sütunlu düzende geliyor:
-                    # Marka, Model, Gövde, Motor, Yakıt, Şanzıman, Donanım,
-                    # Yerli Katkı, Dönem.
-                    if (
-                        len(c) >= 8
-                        and _norm(c[0]) in known_brands
-                        and _norm(c[2]) == "M1"
-                    ):
-                        brand, model, category, trim, locality = (
-                            c[0], c[1], c[2], c[6], _ratio(c[7])
-                        )
-                    elif len(c) >= 11:
-                        # Mevcut diğer marka tablolarının 11+ sütunlu düzeni.
-                        brand, model, category, trim = c[2], c[3], c[4], c[8]
-                        locality = _ratio(c[-2])
-                    else:
-                        continue
-
-                    if locality is None or not brand or not model or not trim:
-                        continue
-                    if not re.search(r"(?:^|\s)M1(?:\s|$|[-–])", category.upper()):
-                        continue
-                    rows.append({
-                        "brand": "Togg" if _norm(brand) == "TOGG" else brand.title(),
-                        "brand_key": _norm(brand),
-                        "model": model,
-                        "model_key": _norm(model),
-                        "trim": trim,
-                        "locality": locality,
-                    })
+            tables.extend(page.extract_tables() or [])
+    rows = _ministry_rows_from_tables(tables)
     if not rows:
         raise RuntimeError("Bakanlık PDF'inden M1 araç kayıtları okunamadı")
     return rows
@@ -818,6 +865,168 @@ def _fiat_price(item, cache):
     vals = _prices(section, 1_000_000, 6_000_000)
     return (min(v for _, v in vals), url) if vals else None
 
+# ---------- Dacia ----------
+
+def _dacia_version_url(page_url):
+    return page_url[: -len(".html")] + DACIA_VERSION_SUFFIX
+
+
+def _dacia_model_pages(cache):
+    """Model adı -> resmî model sayfası eşlemesi (keşif + doğrulanmış yedek)."""
+    if "DACIA_MODEL_PAGES" in cache:
+        return cache["DACIA_MODEL_PAGES"]
+    pages = list(DACIA_MODEL_PAGES)
+    try:
+        html = _get(DACIA_MODELS_PAGE).text
+        known = {url for _, url in pages}
+        for href in set(re.findall(r'href="(/(?:modeller|hybrid-araclar)/[a-z0-9-]+\.html)"', html)):
+            url = urljoin(DACIA_MODELS_PAGE, href)
+            if url in known:
+                continue
+            # Keşfedilen sayfanın adı dosya adından türetilir (ör. yeni-logan.html).
+            slug = href.rsplit("/", 1)[-1][: -len(".html")].replace("-", " ")
+            pages.append((slug.upper(), url))
+            known.add(url)
+    except Exception as e:
+        print("OTV Dacia model index read failed:", repr(e))
+    cache["DACIA_MODEL_PAGES"] = pages
+    return pages
+
+
+def _dacia_page_candidates(model_key, cache):
+    """Bakanlık model adına uyan resmî model sayfalarını döndürür.
+
+    Sayfa adı ve dosya adı birlikte değerlendirilir; "SANDERO" ile
+    "SANDERO STEPWAY" birbirine karışmasın diye stepway uyuşmazlığı cezalandırılır.
+    """
+    tokens = [t for t in _norm(model_key).split() if t]
+    if not tokens:
+        return []
+    scored, seen = [], set()
+    for name, url in _dacia_model_pages(cache):
+        if url in seen:
+            continue
+        text = " " + " ".join(_norm(name).split()) + " "
+        if not all((" " + t + " ") in text for t in tokens):
+            continue
+        seen.add(url)
+        penalty = 0
+        if ("STEPWAY" in text) != ("STEPWAY" in tokens):
+            penalty += 5
+        scored.append((penalty, url))
+    scored.sort()
+    return [url for _, url in scored]
+
+
+def _dacia_state(raw):
+    match = re.search(r'window\.APP_STATE\s*=\s*JSON\.parse\("((?:[^"\\]|\\.)*)"\);', raw)
+    if not match:
+        return None
+    try:
+        return json.loads(json.loads('"' + match.group(1) + '"'))
+    except Exception:
+        return None
+
+
+def _dacia_versions(page_url, cache):
+    """Resmî sürüm sayfasındaki gömülü APP_STATE'ten sürüm/fiyat listesi."""
+    version_url = _dacia_version_url(page_url)
+    if version_url not in cache:
+        cache[version_url] = _page(version_url)
+    _soup, _text, raw = cache[version_url]
+    state = _dacia_state(raw) or {}
+    params = ((state.get("page") or {}).get("data") or {}).get("modelParams") or {}
+    versions = []
+    for grade in ((params.get("data") or {}).get("grades") or []):
+        if not isinstance(grade, dict):
+            continue
+        grade_label = _clean(grade.get("label"))
+        for version in grade.get("versions") or []:
+            if not isinstance(version, dict):
+                continue
+            price = version.get("startingPrice")
+            if price is None:
+                price = version.get("minPrice")
+            try:
+                price = int(round(float(price)))
+            except Exception:
+                continue
+            if not 1_000_000 <= price <= 15_000_000:
+                continue
+            versions.append({
+                "grade": grade_label,
+                "price": price,
+                "energy": _norm(version.get("energyCategory")),
+                "gearbox": _norm(version.get("gearboxTypeCode")),
+            })
+    return versions, version_url
+
+
+def _dacia_fuel_ok(fuel, energy):
+    allowed = DACIA_FUEL_ENERGY.get(_norm(fuel))
+    return bool(allowed) and energy in allowed
+
+
+def _dacia_gearbox_ok(transmission, gearbox):
+    text = _norm(transmission)
+    if "OTOMATIK" in text:
+        return "BVM" not in gearbox
+    if "MANUEL" in text:
+        return gearbox.startswith("BVM")
+    return True
+
+
+def _dacia_price(item, cache):
+    """Bakanlık satırını resmî Dacia sürümüyle eşleştirip liste fiyatını döndürür."""
+    model_key = _norm(item.get("model"))
+    trim_key = _norm(item.get("trim"))
+    for page_url in _dacia_page_candidates(model_key, cache):
+        versions, version_url = _dacia_versions(page_url, cache)
+        prices = [
+            v["price"]
+            for v in versions
+            if _norm(v["grade"]) == trim_key
+            and _dacia_fuel_ok(item.get("fuel"), v["energy"])
+            and _dacia_gearbox_ok(item.get("transmission"), v["gearbox"])
+        ]
+        if prices:
+            print("OTV Dacia verified:", item.get("model"), trim_key, min(prices), version_url)
+            return min(prices), version_url
+    print(
+        "OTV Dacia version not matched:",
+        item.get("brand"), item.get("model"), trim_key,
+        item.get("fuel"), item.get("transmission"),
+    )
+    return None
+
+
+def _dacia_candidates_from_ministry(rows):
+    """Dacia adaylarını yakıt/şanzıman bazında korur.
+
+    Bakanlık satırları model+paket düzeyinde tekilleştirilirse aynı paketin
+    farklı motorları (ör. Striker Journey mild hybrid / full hybrid) birbirine
+    karışır. Bu yüzden her satır motor bilgisiyle ayrı tutulur; nihai tekilleştirme
+    marka+model+paket düzeyinde en düşük doğrulanmış fiyatla yapılır.
+    """
+    unique = {}
+    for row in rows:
+        if row.get("brand_key") != "DACIA":
+            continue
+        locality = row.get("locality")
+        if locality is None or locality < MIN_LOCALITY:
+            continue
+        key = (
+            row["model_key"],
+            _norm(row.get("trim")),
+            _norm(row.get("fuel")),
+            _norm(row.get("transmission")),
+        )
+        old = unique.get(key)
+        if old is None or locality > (old.get("locality") or 0):
+            unique[key] = dict(row)
+    return list(unique.values())
+
+
 # ---------- Ortak ----------
 
 def _resolve_price(item, cache):
@@ -832,6 +1041,8 @@ def _resolve_price(item, cache):
         return _hyundai_price(item, cache)
     if brand == "FIAT":
         return _fiat_price(item, cache)
+    if brand == "DACIA":
+        return _dacia_price(item, cache)
     return None
 
 
@@ -855,6 +1066,8 @@ def _display_trim(item):
     if _norm(item["brand"]) == "TOYOTA":
         base = _toyota_base_package(item)
         return _pretty_package(base) if base else t
+    if _norm(item["brand"]) == "DACIA":
+        return t.title()
     if _norm(t) == "SYTLE":
         return "STYLE"
     return t
@@ -867,6 +1080,8 @@ def _source_name(brand, url):
         return "Hyundai Yetkili Satıcı"
     if "tanoto.com.tr" in url:
         return "Fiat Yetkili Satıcı"
+    if "dacia.com.tr" in url:
+        return "Dacia Türkiye"
     return f"{brand} Türkiye"
 
 
@@ -915,8 +1130,14 @@ def refresh_otv_data(force=False):
         # Arama motoru / Gemini / üçüncü taraf web keşfi kullanılmaz.
         web_locality_source = {}
 
-        non_togg_rows = [r for r in parsed_rows if r.get("brand_key") != "TOGG"]
-        candidates = _eligible_packages(non_togg_rows) + _togg_candidates_from_ministry(parsed_rows)
+        # Dacia ve Togg satırları motor/yakıt/şanzıman bilgisiyle ayrı tutulur;
+        # böylece resmî sürüm eşleşmesi motor seçeneklerini karıştırmaz.
+        generic_rows = [r for r in parsed_rows if r.get("brand_key") not in {"TOGG", "DACIA"}]
+        candidates = (
+            _eligible_packages(generic_rows)
+            + _togg_candidates_from_ministry(parsed_rows)
+            + _dacia_candidates_from_ministry(parsed_rows)
+        )
         cache, vehicles, unresolved, over_limit = {}, [], [], []
 
         for item in candidates:
@@ -930,7 +1151,7 @@ def refresh_otv_data(force=False):
                 unresolved.append(label)
                 continue
             price, source_url = info
-            if price > LIMIT_2026:
+            if not _price_within_limit(price):
                 over_limit.append(label)
                 continue
             vehicle = {
