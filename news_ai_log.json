@@ -7611,6 +7611,15 @@
       "reported_at": "2026-12-12T14:54:10.386382+00:00",
       "resolved_at": "2026-12-12T14:55:32.394523+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/48988128405"
+    },
+    {
+      "component": "news-workflow-stale",
+      "first_seen": "2026-12-13T05:59:24.236202+00:00",
+      "last_seen": "2026-12-13T05:59:24.236202+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "5 saatten uzun süredir başarılı zamanlanmış haber çalışması yok (15.04 saat). Otomatik kurtarma tetiklemesi deneniyor. Son başarılı zamanlanmış haber çalışması: 369; tamamlanma: 2026-12-12T14:56:58Z; geçen süre: 15.04 saat; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/48988337884 Yeniden tetikleme GitHub tarafından kabul edildi; haber workflow'unun sonucunu tamamlanma raporu üzerinden izle.",
+      "reported_at": "2026-12-13T05:59:24.236202+00:00"
     }
   ]
 }
