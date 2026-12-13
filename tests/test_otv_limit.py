@@ -1,6 +1,8 @@
 """GİB resmî ÖTV muafiyet üst limiti ayrıştırma testleri."""
 
 import unittest
+from unittest import mock
+from types import SimpleNamespace
 
 import otv_service as otv
 
@@ -26,6 +28,18 @@ class OfficialOtvLimitTest(unittest.TestCase):
     def test_price_comparison_uses_supplied_official_limit(self):
         self.assertTrue(otv._price_within_limit(3_600_000, 3_673_700))
         self.assertFalse(otv._price_within_limit(3_673_701, 3_673_700))
+
+
+    def test_ministry_pdf_url_tracks_target_year(self):
+        fake_response = SimpleNamespace(content=b"%PDF-1.7")
+        with mock.patch.object(otv, "_get", return_value=fake_response) as get:
+            url, content = otv._find_ministry_pdf(2027)
+        self.assertEqual(
+            "https://www.sanayi.gov.tr/assets/pdf/birimler/2027YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf",
+            url,
+        )
+        self.assertEqual(b"%PDF-1.7", content)
+        get.assert_called_once_with(url)
 
     def test_legacy_cache_year_is_inferred_only_for_2026_limit(self):
         self.assertEqual(2026, otv._cached_limit_year({"limit": 2_873_900}))
