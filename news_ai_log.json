@@ -7629,6 +7629,15 @@
       "occurrences": 1,
       "status": "pending_24h",
       "details": "Günlük ÖTV yenileme ve doğrulama kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49155613970"
+    },
+    {
+      "component": "workflow:349468309",
+      "first_seen": "2026-12-13T19:49:47.180697+00:00",
+      "last_seen": "2026-12-13T19:49:47.180697+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "Workflow: RDV OTV Daily Update; sonuç: failure; dal: main; çalışma no: 169; run ID: 49155613970; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49155613970",
+      "reported_at": "2026-12-13T19:49:47.180697+00:00"
     }
   ]
 }
