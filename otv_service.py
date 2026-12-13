@@ -136,9 +136,39 @@ def _money(v):
     return int(d) if d else None
 
 
-def _price_within_limit(price):
-    """ÖTV muafiyetli araç üst fiyat sınırı (mevcut sistem kuralı)."""
-    return price is not None and price <= LIMIT_2026
+OTV_LIMIT_SOURCE_URL = "https://gib.gov.tr/vergi-konulari/1/8_engelliler_icin_vergi_avantajlari/8/53/185"
+
+def _parse_official_otv_limit(html, target_year):
+    """GİB sayfasından ilgili yılın resmî ÖTV muafiyet üst limitini okur."""
+    soup = BeautifulSoup(html, "html.parser")
+    text = _clean(soup.get_text(" ", strip=True))
+    pattern = rf"87\.03\s*\(\s*{int(target_year)}\s*yılı\s+için[^)]*?bedeli\s*([\d.]+)\s*TL"
+    match = re.search(pattern, text, re.IGNORECASE)
+    if not match:
+        raise RuntimeError(f"GİB sayfasında {target_year} yılı ÖTV üst limiti bulunamadı")
+    amount = _money(match.group(1))
+    if amount is None or not 1_000_000 <= amount <= 20_000_000:
+        raise RuntimeError(f"GİB sayfasındaki {target_year} yılı ÖTV limiti geçersiz")
+    return amount
+
+def _fetch_official_otv_limit(target_year):
+    response = _get(OTV_LIMIT_SOURCE_URL, timeout=25)
+    return _parse_official_otv_limit(response.text, target_year)
+
+def _cached_limit_year(data):
+    try:
+        if data.get("limit_year") is not None:
+            return int(data["limit_year"])
+        # Eski önbellek sürümlerinde yıl alanı yoktu.
+        if int(data.get("limit") or 0) == LIMIT_2026:
+            return 2026
+    except (TypeError, ValueError):
+        pass
+    return 0
+
+def _price_within_limit(price, limit=LIMIT_2026):
+    """Araç fiyatını doğrulanmış resmî üst limit ile karşılaştır."""
+    return price is not None and limit is not None and price <= limit
 
 
 def _get(url, timeout=35):
@@ -1263,7 +1293,7 @@ def _load():
 def refresh_otv_data(force=False):
     now = datetime.now(TZ)
     old = _load()
-    if not force and old and old.get("vehicles"):
+    if not force and old and old.get("vehicles") and _cached_limit_year(old) == now.year:
         try:
             stamp=datetime.strptime(str(old.get("updated_at","")), "%d.%m.%Y %H:%M").replace(tzinfo=TZ)
             if (now-stamp).total_seconds() < 12*60*60:
@@ -1272,7 +1302,10 @@ def refresh_otv_data(force=False):
             pass
     if not OTV_REFRESH_LOCK.acquire(blocking=False):
         return old or {}
+    limit = None
     try:
+        # ÖTV üst limiti, araç fiyatlarından bağımsız olarak GİB'nin resmî sayfasından okunur.
+        limit = _fetch_official_otv_limit(now.year)
         ministry_url, pdf_bytes = _find_ministry_pdf()
         parsed_rows = _parse_ministry_pdf(pdf_bytes)
 
@@ -1308,7 +1341,7 @@ def refresh_otv_data(force=False):
                 # Muaf fiyatı hesaplanamayan Dacia sürümü uygun araç listesine eklenmez.
                 unresolved.append(label)
                 continue
-            if not _price_within_limit(price):
+            if not _price_within_limit(price, limit):
                 over_limit.append(label)
                 continue
             vehicle = {
@@ -1357,7 +1390,10 @@ def refresh_otv_data(force=False):
 
         return _save({
             "cache_version": CACHE_VERSION,
-            "limit": LIMIT_2026,
+            "limit": limit,
+            "limit_year": now.year,
+            "limit_source": OTV_LIMIT_SOURCE_URL,
+            "limit_checked_at": now.strftime("%d.%m.%Y %H:%M"),
             "min_locality": MIN_LOCALITY,
             "updated_at": now.strftime("%d.%m.%Y %H:%M"),
             "updated_time": now.strftime("%H:%M"),
@@ -1371,8 +1407,20 @@ def refresh_otv_data(force=False):
     except Exception as e:
         if old and old.get("vehicles"):
             old = dict(old)
-            old["refresh_error"] = str(e)
-            old["refresh_failed_at"] = now.strftime("%d.%m.%Y %H:%M")
+            # Aynı yıl ve aynı doğrulanmış limitte eski liste güvenle korunabilir.
+            if _cached_limit_year(old) == now.year and (limit is None or old.get("limit") == limit):
+                old["refresh_error"] = str(e)
+                old["refresh_failed_at"] = now.strftime("%d.%m.%Y %H:%M")
+                return old
+            # Yeni yılın limiti doğrulanamadıysa eski yılın araçlarını uygun diye sunma.
+            old.update({
+                "limit": None,
+                "limit_year": now.year,
+                "limit_status": "official_source_unverified",
+                "vehicles": [],
+                "refresh_error": str(e),
+                "refresh_failed_at": now.strftime("%d.%m.%Y %H:%M"),
+            })
             return old
         raise
     finally:
@@ -1380,11 +1428,10 @@ def refresh_otv_data(force=False):
 
 
 def get_otv_data():
-    # Site açılışını canlı veri güncellemesine bağlama.
-    # Cache varsa anında döndür; 12 saatlik arka plan yenilemesini istemci tetikler.
+    # Yeni takvim yılında eski yılın limitini kullanma; GİB kaynağını hemen doğrula.
     data = _load()
-    if not data:
-        return refresh_otv_data()
+    if not data or _cached_limit_year(data) != datetime.now(TZ).year:
+        return refresh_otv_data(force=True)
     return data
 
 
