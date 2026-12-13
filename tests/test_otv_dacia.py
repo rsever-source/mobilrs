@@ -368,6 +368,10 @@ class DaciaEngineAndTaxClassTest(unittest.TestCase):
         self.assertIsNone(item["otv_rate"])
         self.assertFalse(item["tax_verified"])
         self.assertIn("50 kW", item["tax_note"])
+        self.assertIn("68 HP", item["tax_note"])
+        self.assertIn("36 kW", item["tax_note"])
+        self.assertIn("dacia.com.tr", item["tax_note"])
+        self.assertIn("cdn.group.renault.com", item["tax_note"])
         self.assertEqual("Journey Full Hybrid 155", otv._display_trim(item))
 
     def test_journey_mild_and_full_hybrid_stay_separate(self):
