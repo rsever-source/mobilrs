@@ -3459,7 +3459,7 @@ body.dark-mode .result { background: var(--accent-soft); }
 
     <div class="otv-intro">
       <p>
-        2026 ÖTV muafiyeti üst limiti <strong id="otvLimit">—</strong>. Listede yerli katkı oranı
+        <span id="otvLimitYear">2026</span> ÖTV muafiyeti üst limiti <strong id="otvLimit">—</strong>. Listede yerli katkı oranı
         en az <strong>%40</strong> olan M1 araçlar ve güncel uygun paketleri yer alıyor.
         Her paket için liste fiyatı ile mevcut sistemdeki yöntemle hesaplanan ÖTV muaf fiyatı
         birlikte gösterilir.
@@ -3474,7 +3474,7 @@ body.dark-mode .result { background: var(--accent-soft); }
       <p><strong id="homeOtvCount">—</strong> uygun paket</p>
       <p><strong id="homeOtvBrands">—</strong> marka</p>
       <p><strong>%40</strong> asgari yerlilik</p>
-      <p><strong id="homeOtvLimit">—</strong> 2026 üst limiti</p>
+      <p><strong id="homeOtvLimit">—</strong> <span id="homeOtvLimitYear">2026</span> üst limiti</p>
     </div>
 
     <div class="brand-filter">
@@ -3512,7 +3512,7 @@ body.dark-mode .result { background: var(--accent-soft); }
     <p class="otv-note">
       Kaynak: T.C. Sanayi ve Teknoloji Bakanlığı 2026 yerli katkı oranı beyanları ve marka
       fiyat listeleri. Yerlilik verisi bulunmayan markalarda “—” gösterilir. Fiyatı
-      doğrulanamayan veya 2026 limitini aşan adaylar listeye alınmaz. Bu bölümde araç fotoğrafı
+      doğrulanamayan veya <span id="otvLimitYearNote">2026</span> limitini aşan adaylar listeye alınmaz. Bu bölümde araç fotoğrafı
       kullanılmaz; yalnızca marka logoları yer alır.
     </p>
   </section>
@@ -3573,7 +3573,7 @@ body.dark-mode .result { background: var(--accent-soft); }
       <p class="page-note" id="otvSummaryText">Yükleniyor…</p>
     </div>
     <div class="summary-strip">
-      <span>2026 üst limiti: <strong id="otvPageLimit">—</strong></span>
+      <span><span id="otvPageLimitYear">2026</span> üst limiti: <strong id="otvPageLimit">—</strong></span>
       <span>Asgari yerlilik: <strong>%40</strong></span>
     </div>
     <div class="brand-filter">
@@ -3706,7 +3706,7 @@ body.dark-mode .result { background: var(--accent-soft); }
 
 <script>
 let otvData=/*INITIAL_OTV_DATA*/{},activeBrand=null;
-if(!otvData||!otvData.vehicles)otvData={vehicles:[],limit:2873900};
+if(!otvData||!otvData.vehicles)otvData={vehicles:[],limit:2873900,limit_year:2026};
 let newsData=/*INITIAL_NEWS_DATA*/{};if(!newsData||!newsData.items)newsData={items:[],updated_at:null};
 
 /* ---- Erişilebilirlik ---------------------------------------------------- */
@@ -3781,10 +3781,10 @@ function flatRowHTML(v){let u=safeUrl(v.source_url),source=esc(v.source_name||v.
 function chipsHTML(){let rows=eligibleVehicles(),brands=allBrands(),out=('<button type="button" class="brand-chip" aria-pressed="'+(activeBrand?'false':'true')+'" data-brand="__all">Tümü <span class="chip-count">'+rows.length+'</span></button>');out+=brands.map(b=>'<button type="button" class="brand-chip" aria-pressed="'+(b===activeBrand?'true':'false')+'" data-brand="'+esc(b)+'">'+esc(b)+' <span class="chip-count">'+rows.filter(v=>v.brand===b).length+'</span></button>').join('');return out}
 function bindChips(){document.querySelectorAll('#homeBrandChips .brand-chip, #otvChips .brand-chip').forEach(btn=>{btn.onclick=()=>setBrand(btn.dataset.brand)})}
 function setBrand(b){activeBrand=(b==='__all'||activeBrand===b)?null:b;renderOTV()}
-function renderOTV(){let all=eligibleVehicles(),limit=document.getElementById('otvLimit'),homeLimit=document.getElementById('homeOtvLimit'),pageLimit=document.getElementById('otvPageLimit');if(limit)limit.textContent=tl(otvData.limit);if(homeLimit)homeLimit.textContent=tl(otvData.limit);if(pageLimit)pageLimit.textContent=tl(otvData.limit);let count=document.getElementById('homeOtvCount');if(count)count.textContent=all.length;let brands=document.getElementById('homeOtvBrands');if(brands)brands.textContent=allBrands().length;let updated=document.getElementById('homeOtvUpdate');if(updated)updated.textContent=otvData.updated_at||'—';['homeBrandChips','otvChips'].forEach(id=>{let el=document.getElementById(id);if(el)el.innerHTML=chipsHTML()});let rows=filteredVehicles(),list=document.getElementById('homeBrandList');if(list){let groups=brandGroups(rows);list.innerHTML=groups.length?groups.map(brandGroupHTML).join(''):'<p class="news-empty">Bu markada uygun ve fiyatı doğrulanmış paket bulunamadı.</p>'}let flat=document.getElementById('otvList');if(flat)flat.innerHTML=rows.length?rows.map(flatRowHTML).join(''):'<p class="news-empty">Bu markada uygun ve fiyatı doğrulanmış paket bulunamadı.</p>';let summary=document.getElementById('otvSummaryText');if(summary)summary.textContent=rows.length+' uygun paket · Son fiyat kontrolü '+(otvData.updated_at||'—');let status=document.getElementById('vehicleFilterStatus');if(status)status.textContent=activeBrand?(activeBrand+' araçları gösteriliyor. '+rows.length+' paket.'):('Tüm markalar gösteriliyor. '+rows.length+' paket.');bindChips()}
+function renderOTV(){let all=eligibleVehicles(),year=Number(otvData.limit_year)||2026;['otvLimitYear','homeOtvLimitYear','otvPageLimitYear','otvLimitYearNote'].forEach(id=>{let el=document.getElementById(id);if(el)el.textContent=year});let limit=document.getElementById('otvLimit'),homeLimit=document.getElementById('homeOtvLimit'),pageLimit=document.getElementById('otvPageLimit');if(limit)limit.textContent=tl(otvData.limit);if(homeLimit)homeLimit.textContent=tl(otvData.limit);if(pageLimit)pageLimit.textContent=tl(otvData.limit);let count=document.getElementById('homeOtvCount');if(count)count.textContent=all.length;let brands=document.getElementById('homeOtvBrands');if(brands)brands.textContent=allBrands().length;let updated=document.getElementById('homeOtvUpdate');if(updated)updated.textContent=otvData.updated_at||'—';['homeBrandChips','otvChips'].forEach(id=>{let el=document.getElementById(id);if(el)el.innerHTML=chipsHTML()});let rows=filteredVehicles(),list=document.getElementById('homeBrandList');if(list){let groups=brandGroups(rows);list.innerHTML=groups.length?groups.map(brandGroupHTML).join(''):'<p class="news-empty">Bu markada uygun ve fiyatı doğrulanmış paket bulunamadı.</p>'}let flat=document.getElementById('otvList');if(flat)flat.innerHTML=rows.length?rows.map(flatRowHTML).join(''):'<p class="news-empty">Bu markada uygun ve fiyatı doğrulanmış paket bulunamadı.</p>';let summary=document.getElementById('otvSummaryText');if(summary)summary.textContent=rows.length+' uygun paket · Son fiyat kontrolü '+(otvData.updated_at||'—');let status=document.getElementById('vehicleFilterStatus');if(status)status.textContent=activeBrand?(activeBrand+' araçları gösteriliyor. '+rows.length+' paket.'):('Tüm markalar gösteriliyor. '+rows.length+' paket.');bindChips()}
 function renderHome(){renderOTV()}
 async function loadOTV(){try{let r=await fetch('/api/otv',{cache:'no-store'});if(!r.ok)throw Error('otv');otvData=await r.json();renderOTV()}catch(e){}}
-function otvNeedsRefresh(){try{let s=String(otvData.updated_at||'').trim(),m=s.match(/^(\d{2})\.(\d{2})\.(\d{4}) (\d{2}):(\d{2})$/);if(!m)return true;let dt=new Date(Number(m[3]),Number(m[2])-1,Number(m[1]),Number(m[4]),Number(m[5]));return Date.now()-dt.getTime()>=43200000}catch(e){return true}}
+function otvNeedsRefresh(){try{if(Number(otvData.limit_year||2026)!==new Date().getFullYear())return true;let s=String(otvData.updated_at||'').trim(),m=s.match(/^(\d{2})\.(\d{2})\.(\d{4}) (\d{2}):(\d{2})$/);if(!m)return true;let dt=new Date(Number(m[3]),Number(m[2])-1,Number(m[1]),Number(m[4]),Number(m[5]));return Date.now()-dt.getTime()>=43200000}catch(e){return true}}
 async function triggerOTVBackgroundRefresh(){if(!otvNeedsRefresh())return;try{await fetch('/api/otv/yenile',{method:'POST',keepalive:true});let r=await fetch('/api/otv?ts='+Date.now(),{cache:'no-store'});if(r.ok){otvData=await r.json();renderOTV()}}catch(e){}}
 document.addEventListener('error',e=>{let img=e.target;if(img&&img.tagName==='IMG'&&img.closest('.brand-mark'))img.style.visibility='hidden'},true);
 /* ---- Kira, Excel, PDF işlemleri ---------------------------------------- */
