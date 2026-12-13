@@ -1827,6 +1827,17 @@ main {
   text-transform: uppercase;
 }
 
+.vehicle-spec {
+  font-variant-numeric: tabular-nums;
+}
+
+.vehicle-tax-note {
+  flex-basis: 100%;
+  color: var(--accent-ink);
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+
 .vehicle-price {
   text-align: right;
   white-space: nowrap;
@@ -1856,6 +1867,13 @@ main {
   color: var(--muted);
   font-size: 0.7rem;
   font-variant-numeric: tabular-nums;
+}
+
+.price-value.price-unverified {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
 .vehicle-source {
@@ -2127,6 +2145,10 @@ body.dark-mode .a11y-panel {
 
 body.dark-mode .vehicle-price .price-value {
   color: var(--ink);
+}
+
+body.dark-mode .vehicle-price .price-value.price-unverified {
+  color: var(--muted);
 }
 
 /* Yüksek kontrast --------------------------------------------------------- */
@@ -3742,7 +3764,10 @@ async function loadNews(){try{let r=await fetch('/api/news?ts='+Date.now(),{cach
 /* ---- ÖTV muafiyetli araçlar -------------------------------------------- */
 function tl(v){return Number(v||0).toLocaleString('tr-TR')+' ₺'}
 function otvRateFor(v){let p=Number(v.price||0),b=(v.brand||'').toUpperCase(),m=(v.model||'').toUpperCase();if(!p)return null;let solve=(rules)=>{for(let [r,min,max] of rules){let base=p/1.20/(1+r);if(base>min&&(max==null||base<=max))return r}return null};if(b==='TOGG')return solve([[.25,0,1650000],[.55,1650000,null]]);if(b==='TOYOTA'&&m.includes('C-HR'))return solve([[.70,0,1250000],[.80,1250000,null]]);if(b==='TOYOTA'&&m.includes('COROLLA'))return solve([[.75,0,850000],[.80,850000,1100000],[.90,1100000,1650000],[1.00,1650000,null]]);if(b==='FIAT'&&m.includes('ULYSSE'))return solve([[1.50,0,1650000],[1.70,1650000,null]]);if(b==='FIAT'&&m.includes('EGEA'))return solve([[.75,0,850000],[.80,850000,1100000],[.90,1100000,1650000],[1.00,1650000,null]])||solve([[.70,0,650000],[.75,650000,900000],[.80,900000,1100000],[.90,1100000,null]]);return solve([[.70,0,650000],[.75,650000,900000],[.80,900000,1100000],[.90,1100000,null]])}
-function exemptPrice(v){let r=otvRateFor(v);return r==null?null:Math.round(Number(v.price)/(1+r))}
+function exemptPrice(v){if(v&&v.tax_verified===false)return null;let r=(v&&v.otv_rate!=null)?Number(v.otv_rate):otvRateFor(v);return r==null?null:Math.round(Number(v.price)/(1+r))}
+function vehicleSpecsHTML(v){let bits=[];if(v.engine_cc)bits.push(esc(v.engine_cc)+' cm³');if(v.electric_motor_kw)bits.push('Elektrik motoru '+esc(v.electric_motor_kw)+' kW');if(v.hsg_kw)bits.push('HSG '+esc(v.hsg_kw)+' kW');if(v.hybrid_type)bits.push(esc(v.hybrid_type));if(v.otv_rate!=null)bits.push('ÖTV %'+Math.round(Number(v.otv_rate)*100));return bits.length?'<span class="vehicle-spec">'+bits.join(' · ')+'</span>':''}
+function vehicleTaxHTML(v){if(!v||v.tax_verified!==false)return '';return '<span class="vehicle-tax-note">Muaf fiyat doğrulanamadı: '+esc(v.tax_note||'ÖTV sınıfı belirlenemedi.')+'</span>'}
+function vehiclePriceHTML(v){let ep=exemptPrice(v);if(ep)return '<span class="price-value">'+tl(ep)+'</span>';if(v&&v.tax_verified===false)return '<span class="price-value price-unverified">Doğrulanamadı</span>';return '<span class="price-value">—</span>'}
 const BRAND_LOGOS={fiat:'fiat.svg',renault:'renault.svg',togg:'togg.svg',toyota:'toyota.svg',hyundai:'hyundai.svg',dacia:'dacia.svg'};
 function eligibleVehicles(){return (otvData.vehicles||[]).filter(v=>Number(v.price)>0)}
 function filteredVehicles(){return eligibleVehicles().filter(v=>!activeBrand||v.brand===activeBrand)}
@@ -3750,9 +3775,9 @@ function allBrands(){return [...new Set(eligibleVehicles().map(v=>v.brand).filte
 function brandLogo(brand,cls){let file=BRAND_LOGOS[String(brand||'').trim().toLowerCase()];return file?'<span class="'+(cls||'vehicle-logo')+'"><img src="/brand-logos/'+file+'" alt="" width="34" height="34" loading="lazy" decoding="async"></span>':''}
 function brandGroups(rows){let order=[],map={};rows.forEach(v=>{let b=String(v.brand||'').trim()||'Diğer';if(!map[b]){map[b]={brand:b,rows:[]};order.push(b)}map[b].rows.push(v)});return order.map(b=>map[b])}
 function localityText(rows){let nums=rows.map(v=>parseFloat(String(v.locality||'').replace(',','.'))).filter(n=>!isNaN(n));if(!nums.length)return 'Yerlilik verisi yok';let min=Math.min.apply(null,nums),max=Math.max.apply(null,nums),f=n=>String(n).replace('.',',');return 'Yerlilik %'+(min===max?f(min):f(min)+'–%'+f(max))}
-function vehicleRowHTML(v){let ep=exemptPrice(v),u=safeUrl(v.source_url),source=esc(v.source_name||v.brand||''),checked=esc(v.checked_at||'—');return '<li class="vehicle-row"><div class="vehicle-main"><span class="vehicle-name">'+esc(v.model)+'</span><span class="vehicle-trim">'+esc(v.trim||'')+'</span><span class="vehicle-meta"><span class="vehicle-ok">Uygun</span> Yerlilik %'+esc(v.locality||'—')+'</span></div><div class="vehicle-price"><span class="price-label">Muaf fiyat</span><span class="price-value">'+(ep?tl(ep):'—')+'</span><span class="price-list">Liste '+tl(v.price)+'</span></div><p class="vehicle-source">'+(u?'Kaynak: <a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+source+' ↗</a>':'Kaynak: '+source)+' · Son kontrol: '+checked+'</p></li>'}
+function vehicleRowHTML(v){let u=safeUrl(v.source_url),source=esc(v.source_name||v.brand||''),checked=esc(v.checked_at||'—');return '<li class="vehicle-row"><div class="vehicle-main"><span class="vehicle-name">'+esc(v.model)+'</span><span class="vehicle-trim">'+esc(v.trim||'')+'</span><span class="vehicle-meta"><span class="vehicle-ok">Uygun</span> Yerlilik %'+esc(v.locality||'—')+vehicleSpecsHTML(v)+vehicleTaxHTML(v)+'</span></div><div class="vehicle-price"><span class="price-label">Muaf fiyat</span>'+vehiclePriceHTML(v)+'<span class="price-list">Liste '+tl(v.price)+'</span></div><p class="vehicle-source">'+(u?'Kaynak: <a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+source+' ↗</a>':'Kaynak: '+source)+' · Son kontrol: '+checked+'</p></li>'}
 function brandGroupHTML(g){return '<section class="brand-group"><div class="brand-head">'+brandLogo(g.brand,'brand-mark')+'<div class="brand-title"><h3>'+esc(g.brand)+'</h3><p>'+g.rows.length+' paket · '+esc(localityText(g.rows))+'</p></div></div><ul class="vehicle-list">'+g.rows.map(vehicleRowHTML).join('')+'</ul></section>'}
-function flatRowHTML(v){let ep=exemptPrice(v),u=safeUrl(v.source_url),source=esc(v.source_name||v.brand||'');return '<div class="flat-row"><div class="vehicle-main"><span class="vehicle-name">'+esc(v.brand||'')+' '+esc(v.model)+'</span><span class="vehicle-trim">'+esc(v.trim||'')+'</span><span class="vehicle-meta"><span class="vehicle-ok">Uygun</span> Yerlilik %'+esc(v.locality||'—')+'</span></div><div class="flat-price"><span class="price-label">Hesaplanmış ÖTV muaf fiyat</span><span class="price-value">'+(ep?tl(ep):'—')+'</span><span class="price-list">Liste '+tl(v.price)+'</span></div><p class="vehicle-source">'+(u?'Kaynak: <a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+source+' ↗</a>':'Kaynak: '+source)+' · Son kontrol: '+esc(v.checked_at||'—')+'</p></div>'}
+function flatRowHTML(v){let u=safeUrl(v.source_url),source=esc(v.source_name||v.brand||'');return '<div class="flat-row"><div class="vehicle-main"><span class="vehicle-name">'+esc(v.brand||'')+' '+esc(v.model)+'</span><span class="vehicle-trim">'+esc(v.trim||'')+'</span><span class="vehicle-meta"><span class="vehicle-ok">Uygun</span> Yerlilik %'+esc(v.locality||'—')+vehicleSpecsHTML(v)+vehicleTaxHTML(v)+'</span></div><div class="flat-price"><span class="price-label">Hesaplanmış ÖTV muaf fiyat</span>'+vehiclePriceHTML(v)+'<span class="price-list">Liste '+tl(v.price)+'</span></div><p class="vehicle-source">'+(u?'Kaynak: <a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+source+' ↗</a>':'Kaynak: '+source)+' · Son kontrol: '+esc(v.checked_at||'—')+'</p></div>'}
 function chipsHTML(){let rows=eligibleVehicles(),brands=allBrands(),out=('<button type="button" class="brand-chip" aria-pressed="'+(activeBrand?'false':'true')+'" data-brand="__all">Tümü <span class="chip-count">'+rows.length+'</span></button>');out+=brands.map(b=>'<button type="button" class="brand-chip" aria-pressed="'+(b===activeBrand?'true':'false')+'" data-brand="'+esc(b)+'">'+esc(b)+' <span class="chip-count">'+rows.filter(v=>v.brand===b).length+'</span></button>').join('');return out}
 function bindChips(){document.querySelectorAll('#homeBrandChips .brand-chip, #otvChips .brand-chip').forEach(btn=>{btn.onclick=()=>setBrand(btn.dataset.brand)})}
 function setBrand(b){activeBrand=(b==='__all'||activeBrand===b)?null:b;renderOTV()}
