@@ -1031,8 +1031,39 @@ def _dacia_versions(page_url, cache):
     return versions, version_url
 
 
-def _dacia_fuel_ok(fuel, energy):
-    allowed = DACIA_FUEL_ENERGY.get(_norm(fuel))
+def _dacia_fuel_ok(fuel, energy, fuel_type=None, version_label=None):
+    """Bakanlık yakıtını Dacia'nın resmî enerji/yakıt alanlarıyla eşleştir.
+
+    Dacia'nın enerji kategorisi bazı pazarlarda/versiyonlarda değişebildiği için
+    açıkça yayımlanan fuelType bilgisini öncelikli doğrulama olarak kullan.
+    Mild hybrid-G 140'ın LPG+benzinli olduğu resmî teknik sayfada belirtilir;
+    bu bilgi onu yalnızca enerji kodu farklı diye elememelidir.
+    """
+    ministry_fuel = _norm(fuel)
+    official_fuel = _norm(fuel_type)
+    official_label = _norm(version_label)
+    allowed = DACIA_FUEL_ENERGY.get(ministry_fuel)
+
+    if ministry_fuel == "BENZIN LPG":
+        if "LPG" in official_fuel and "BENZIN" in official_fuel:
+            return True
+        return bool(allowed) and energy in allowed
+
+    if ministry_fuel == "HIBRIT":
+        # Full-hybrid Bakanlık satırı mild-hybrid LPG sürümüyle eşleşmemeli.
+        if "MILD HYBRID" in official_label or "MILD HYBRID" in official_fuel:
+            return False
+        if "FULL HYBRID" in official_fuel or "HYBRID 155" in official_label:
+            return True
+        return bool(allowed) and energy in allowed
+
+    if ministry_fuel == "BENZIN":
+        if "LPG" in official_fuel:
+            return False
+        if "BENZIN" in official_fuel:
+            return True
+        return bool(allowed) and energy in allowed
+
     return bool(allowed) and energy in allowed
 
 
@@ -1148,7 +1179,9 @@ def _dacia_price(item, cache):
             v
             for v in versions
             if _norm(v["grade"]) == trim_key
-            and _dacia_fuel_ok(item.get("fuel"), v["energy"])
+            and _dacia_fuel_ok(
+                item.get("fuel"), v["energy"], v.get("fuel_type"), v.get("label")
+            )
             and _dacia_gearbox_ok(item.get("transmission"), v["gearbox"])
         ]
         if matches:
