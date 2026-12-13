@@ -419,6 +419,7 @@ class DaciaRefreshIntegrationTest(unittest.TestCase):
 
         with mock.patch.object(otv, "_load", return_value=None), \
                 mock.patch.object(otv, "_save", side_effect=lambda data: data), \
+                mock.patch.object(otv, "_fetch_official_otv_limit", return_value=2_873_900), \
                 mock.patch.object(
                     otv, "_find_ministry_pdf",
                     return_value=("https://example.test/yerli.pdf", b"pdf"),
