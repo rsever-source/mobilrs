@@ -208,7 +208,7 @@ def _find_ministry_pdf(target_year=None):
         rr = _get(href)
         if rr.content[:4] == b"%PDF":
             return href, rr.content
-    raise RuntimeError(f"Bakanlık {target_year} yılı yerli katkı PDF dosyasını indirmedi")
+    raise RuntimeError(f"Bakanlık {target_year} yılı yerli katkı PDF dosyası indirilemedi")
 
 
 def _ministry_rows_from_tables(tables):
