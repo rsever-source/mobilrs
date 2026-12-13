@@ -1090,9 +1090,14 @@ def _engine_cc(*values):
                 return int(round(value))
             continue
         text = _clean(value)
-        match = re.search(r"(\d{1,2}[.]\d{3}|\d{3,5})\s*(?:cm|cc)", text, re.I)
+        match = re.search(r"(\d{1,2}[.,]\d{3}|\d{3,5})\s*(?:cm|cc)", text, re.I)
         if match:
-            return int(match.group(1).replace(".", ""))
+            return int(re.sub(r"\D", "", match.group(1)))
+        # Bakanlık veya üretici verisi birim belirtmeden "1.199" biçiminde
+        # gelebilir; bu da motor hacmi olarak okunur.
+        unitless = re.fullmatch(r"(\d{1,2})[.,](\d{3})", text)
+        if unitless:
+            return int("".join(unitless.groups()))
         if text.isdigit() and int(text) > 0:
             return int(text)
     return None
@@ -1398,13 +1403,8 @@ def refresh_otv_data(force=False):
                 unresolved.append(label)
                 continue
             price, source_url = info
-            if (
-                _norm(item["brand"]) == "DACIA"
-                and (not item.get("tax_verified") or item.get("otv_rate") is None)
-            ):
-                # Muaf fiyatı hesaplanamayan Dacia sürümü uygun araç listesine eklenmez.
-                unresolved.append(label)
-                continue
+            # Vergi sınıfı doğrulaması araç listelemesini engellemez.
+            # Arayüz otv_rate/tax_verified yoksa muaf fiyatı zaten göstermez.
             if not _price_within_limit(price, limit):
                 over_limit.append(label)
                 continue
