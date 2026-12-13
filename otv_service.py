@@ -144,18 +144,18 @@ def _parse_official_otv_limit(html, target_year):
     text = _clean(soup.get_text(" ", strip=True))
     # GİB sayfasının metin yapısı değişebildiği için önce bilinen paragraf
     # biçimini, ardından hedef yıl + 87.03 bağlamındaki TL tutarını dene.
-    pattern = rf"87\\.03\\s*\\(\\s*{int(target_year)}\\s*yılı\\s+için[^)]*?bedeli\\s*([\\d.]+)\\s*TL"
+    pattern = rf"87\.03\s*\(\s*{int(target_year)}\s*yılı\s+için[^)]*?bedeli\s*([\d.]+)\s*TL"
     match = re.search(pattern, text, re.IGNORECASE)
     amount_text = match.group(1) if match else None
 
     if amount_text is None:
-        year_positions = [m.start() for m in re.finditer(rf"\\b{int(target_year)}\\s*yılı\\b", text, re.IGNORECASE)]
+        year_positions = [m.start() for m in re.finditer(rf"\b{int(target_year)}\s*yılı\b", text, re.IGNORECASE)]
         for year_pos in year_positions:
             context = text[max(0, year_pos - 500):min(len(text), year_pos + 1200)]
-            if not re.search(r"87\\.03", context):
+            if not re.search(r"87\.03", context):
                 continue
             amounts = re.findall(
-                r"(?<!\\d)(\\d{1,2}(?:[. ]\\d{3}){1,2})\\s*(?:TL|₺)",
+                r"(?<!\d)(\d{1,2}(?:[. ]\d{3}){1,2})\s*(?:TL|₺)",
                 context,
                 re.IGNORECASE,
             )
