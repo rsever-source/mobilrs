@@ -7675,6 +7675,15 @@
       "reported_at": "2026-12-13T19:49:47.180697+00:00",
       "resolved_at": "2026-12-14T22:14:18.657545+00:00",
       "recovery_details": "Workflow: RDV OTV Daily Update; sonuç: success; dal: main; çalışma no: 170; run ID: 49406003676; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49406003676"
+    },
+    {
+      "component": "news-workflow-stale",
+      "first_seen": "2026-12-14T22:53:10.158188+00:00",
+      "last_seen": "2026-12-14T22:53:10.158188+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "5 saatten uzun süredir başarılı zamanlanmış haber çalışması yok (8.27 saat). Otomatik kurtarma tetiklemesi deneniyor. Son başarılı zamanlanmış haber çalışması: 373; tamamlanma: 2026-12-14T14:36:44Z; geçen süre: 8.27 saat; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49310793528 Yeniden tetikleme GitHub tarafından kabul edildi; haber workflow'unun sonucunu tamamlanma raporu üzerinden izle.",
+      "reported_at": "2026-12-14T22:53:10.158188+00:00"
     }
   ]
 }
