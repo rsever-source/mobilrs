@@ -7659,8 +7659,11 @@
       "first_seen": "2026-12-13T19:49:35.302131+00:00",
       "last_seen": "2026-12-13T19:49:35.302131+00:00",
       "occurrences": 1,
-      "status": "pending_24h",
-      "details": "Günlük ÖTV yenileme ve doğrulama kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49155613970"
+      "status": "resolved",
+      "details": "Günlük ÖTV yenileme ve doğrulama kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49155613970",
+      "reported_at": "2026-12-14T22:14:06.415328+00:00",
+      "resolved_at": "2026-12-14T22:14:06.415328+00:00",
+      "recovery_details": "Günlük ÖTV yenileme ve doğrulama kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49406003676"
     },
     {
       "component": "workflow:349468309",
