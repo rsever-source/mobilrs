@@ -22,6 +22,20 @@ class OfficialOtvLimitTest(unittest.TestCase):
         )
         self.assertEqual(2_873_900, otv._parse_official_otv_limit(html, 2026))
 
+    def test_falls_back_to_official_gib_mirror_when_primary_page_has_no_limit(self):
+        primary = SimpleNamespace(text="<html><body>GİB geçici sayfası</body></html>")
+        mirror = SimpleNamespace(
+            text=(
+                "<html><body><p>87.03 (2026 yılı için; hesaplanması gereken özel tüketim vergisi "
+                "ve diğer her türlü vergiler dahil bedeli 2.873.900 TL’yi aşanlar hariç)</p></body></html>"
+            )
+        )
+        with mock.patch.object(otv, "_get", side_effect=[primary, mirror]) as get:
+            self.assertEqual(2_873_900, otv._fetch_official_otv_limit(2026))
+        self.assertEqual(2, get.call_count)
+        self.assertEqual(otv.OTV_LIMIT_SOURCE_URL, get.call_args_list[0].args[0])
+        self.assertEqual(otv.OTV_LIMIT_FALLBACK_URLS[0], get.call_args_list[1].args[0])
+
     def test_uses_current_official_gib_page_url(self):
         self.assertEqual(
             "https://gib.gov.tr/vergi-konulari/1_bireysel/8_engelliler_icin_vergi_avantajlari/8",
