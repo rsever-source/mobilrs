@@ -7646,9 +7646,11 @@
       "first_seen": "2026-12-14T22:53:10.158188+00:00",
       "last_seen": "2026-12-14T22:53:10.158188+00:00",
       "occurrences": 1,
-      "status": "reported",
+      "status": "resolved",
       "details": "5 saatten uzun süredir başarılı zamanlanmış haber çalışması yok (8.27 saat). Otomatik kurtarma tetiklemesi deneniyor. Son başarılı zamanlanmış haber çalışması: 373; tamamlanma: 2026-12-14T14:36:44Z; geçen süre: 8.27 saat; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49310793528 Yeniden tetikleme GitHub tarafından kabul edildi; haber workflow'unun sonucunu tamamlanma raporu üzerinden izle.",
-      "reported_at": "2026-12-14T22:53:10.158188+00:00"
+      "reported_at": "2026-12-14T22:53:10.158188+00:00",
+      "resolved_at": "2026-12-14T22:54:11.665557+00:00",
+      "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49413465901"
     },
     {
       "component": "news-source:Gelir İdaresi Başkanlığı – Güncel Duyurular",
