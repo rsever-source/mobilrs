@@ -80,5 +80,44 @@ class OfficialOtvLimitTest(unittest.TestCase):
         self.assertEqual(0, otv._cached_limit_year({"limit": 3_673_700}))
 
 
+    def test_refresh_continues_vehicle_update_with_cached_same_year_limit_when_gib_fails(self):
+        year = otv.datetime.now(otv.TZ).year
+        old_cache = {
+            "cache_version": otv.CACHE_VERSION,
+            "vehicles": [{"brand": "Old", "model": "Vehicle"}],
+            "limit": 2_873_900,
+            "limit_year": year,
+            "limit_source": otv.OTV_LIMIT_SOURCE_URL,
+            "limit_checked_at": "12.12.2026 23:32",
+            "updated_at": "12.12.2026 23:32",
+        }
+        ministry_item = {
+            "brand": "Renault",
+            "brand_key": "RENAULT",
+            "model": "Clio",
+            "model_key": "CLIO",
+            "trim": "Evolution",
+            "locality": 80.0,
+        }
+
+        with mock.patch.object(otv, "_load", return_value=old_cache), \\
+                mock.patch.object(otv, "_fetch_official_otv_limit", side_effect=RuntimeError("GİB erişilemiyor")), \\
+                mock.patch.object(otv, "_find_ministry_pdf", return_value=("https://example.test/yerli.pdf", b"pdf")) as ministry_pdf, \\
+                mock.patch.object(otv, "_parse_ministry_pdf", return_value=[ministry_item]), \\
+                mock.patch.object(otv, "_eligible_packages", return_value=[ministry_item]), \\
+                mock.patch.object(otv, "_togg_candidates_from_ministry", return_value=[]), \\
+                mock.patch.object(otv, "_dacia_candidates_from_ministry", return_value=[]), \\
+                mock.patch.object(otv, "_resolve_price", return_value=(2_000_000, "https://renault.example/price")), \\
+                mock.patch.object(otv, "_save", side_effect=lambda data: data):
+            refreshed = otv.refresh_otv_data(force=True)
+
+        ministry_pdf.assert_called_once_with(year)
+        self.assertEqual(2_873_900, refreshed["limit"])
+        self.assertEqual("cached_same_year", refreshed["limit_status"])
+        self.assertEqual("12.12.2026 23:32", refreshed["limit_checked_at"])
+        self.assertEqual("GİB erişilemiyor", refreshed["limit_fetch_error"])
+        self.assertEqual("Clio", refreshed["vehicles"][0]["model"])
+
+
 if __name__ == "__main__":
     unittest.main()
