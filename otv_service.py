@@ -17,7 +17,7 @@ LIMIT_2026 = 2_873_900
 MIN_LOCALITY = 40.0
 OTV_REFRESH_LOCK = threading.Lock()
 CACHE_FILE = "otv_cache.json"
-CACHE_VERSION = 9
+CACHE_VERSION = 10
 TZ = ZoneInfo("Europe/Istanbul")
 
 MINISTRY_PAGE = "https://www.sanayi.gov.tr/merkez-birimi/6f188a931f68/yerli-mali"
@@ -1397,7 +1397,25 @@ def _load_previous_cache():
 def refresh_otv_data(force=False):
     now = datetime.now(TZ)
     old = _load() or _load_previous_cache()
-    if not force and old and old.get("vehicles") and _cached_limit_year(old) == now.year:
+    old_had_unverified_tax = False
+    if isinstance(old, dict) and isinstance(old.get("vehicles"), list):
+        safe_vehicles = [
+            vehicle for vehicle in old["vehicles"]
+            if not isinstance(vehicle, dict) or vehicle.get("tax_verified") is not False
+        ]
+        old_had_unverified_tax = len(safe_vehicles) != len(old["vehicles"])
+        if old_had_unverified_tax:
+            # Eski önbellekte görünen "doğrulanamadı" kayıtlarını da hiçbir
+            # yenileme/önbellek geri dönüş yolunda siteye taşıma.
+            old = dict(old)
+            old["vehicles"] = safe_vehicles
+    if (
+        not force
+        and not old_had_unverified_tax
+        and old
+        and old.get("vehicles")
+        and _cached_limit_year(old) == now.year
+    ):
         try:
             stamp=datetime.strptime(str(old.get("updated_at","")), "%d.%m.%Y %H:%M").replace(tzinfo=TZ)
             if (now-stamp).total_seconds() < 12*60*60:
@@ -1470,8 +1488,14 @@ def refresh_otv_data(force=False):
                 unresolved.append(label)
                 continue
             price, source_url = info
-            # Vergi sınıfı doğrulaması araç listelemesini engellemez.
-            # Arayüz otv_rate/tax_verified yoksa muaf fiyatı zaten göstermez.
+            # ÖTV sınıfı açıkça doğrulanamayan paketler uygun araç listesine girmez.
+            # Böylece UYGUN etiketi veya doğrulanmamış muaf fiyat sitede gösterilmez.
+            if item.get("tax_verified") is False:
+                print(
+                    "OTV package excluded (tax class unverified):",
+                    label, item.get("tax_note"),
+                )
+                continue
             if not _price_within_limit(price, limit):
                 over_limit.append(label)
                 continue
