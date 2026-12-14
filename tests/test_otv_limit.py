@@ -15,6 +15,19 @@ class OfficialOtvLimitTest(unittest.TestCase):
         )
         self.assertEqual(3_673_700, otv._parse_official_otv_limit(html, 2027))
 
+    def test_parses_current_official_gib_page_wording(self):
+        html = (
+            "<html><body><p>87.03 (2026 yılı için; hesaplanması gereken özel tüketim vergisi "
+            "ve diğer her türlü vergiler dahil bedeli 2.873.900 TL’yi aşanlar hariç)</p></body></html>"
+        )
+        self.assertEqual(2_873_900, otv._parse_official_otv_limit(html, 2026))
+
+    def test_uses_current_official_gib_page_url(self):
+        self.assertEqual(
+            "https://gib.gov.tr/vergi-konulari/1_bireysel/8_engelliler_icin_vergi_avantajlari/8",
+            otv.OTV_LIMIT_SOURCE_URL,
+        )
+
     def test_parses_target_year_limit_when_gib_wording_changes(self):
         html = (
             "<html><body><p>87.03 kapsamında taşıtlar için 2026 yılı uygulamasında "

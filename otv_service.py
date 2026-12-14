@@ -136,7 +136,7 @@ def _money(v):
     return int(d) if d else None
 
 
-OTV_LIMIT_SOURCE_URL = "https://gib.gov.tr/vergi-konulari/1/8_engelliler_icin_vergi_avantajlari/8/53/185"
+OTV_LIMIT_SOURCE_URL = "https://gib.gov.tr/vergi-konulari/1_bireysel/8_engelliler_icin_vergi_avantajlari/8"
 
 def _parse_official_otv_limit(html, target_year):
     """GİB sayfasından ilgili yılın resmî ÖTV muafiyet üst limitini okur."""
