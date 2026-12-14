@@ -456,7 +456,7 @@ class DaciaRefreshIntegrationTest(unittest.TestCase):
             data = otv.refresh_otv_data(force=True)
 
         dacia = [v for v in data["vehicles"] if v["brand"] == "Dacia"]
-        self.assertEqual(3, len(dacia))
+        self.assertEqual(2, len(dacia))
         by_trim = {v["trim"]: v for v in dacia}
 
         mild = by_trim["Journey Mild Hybrid-G 140"]
@@ -467,12 +467,8 @@ class DaciaRefreshIntegrationTest(unittest.TestCase):
         self.assertEqual(0.80, mild["otv_rate"])
         self.assertTrue(mild["tax_verified"])
 
-        # Vergi sınıfı doğrulanamasa da araç listede kalır; muaf fiyat oranı boş kalır.
-        full = by_trim["Journey Full Hybrid 155"]
-        self.assertEqual(2249000, full["price"])
-        self.assertEqual(1789, full["engine_cc"])
-        self.assertIsNone(full["otv_rate"])
-        self.assertFalse(full["tax_verified"])
+        # ÖTV sınıfı doğrulanamayan full-hybrid paket araç listesine hiç girmez.
+        self.assertNotIn("Journey Full Hybrid 155", by_trim)
         self.assertIn("Expression Mild Hybrid-G 140", by_trim)
 
 
