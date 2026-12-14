@@ -1407,9 +1407,41 @@ def refresh_otv_data(force=False):
     if not OTV_REFRESH_LOCK.acquire(blocking=False):
         return old or {}
     limit = None
+    limit_source = OTV_LIMIT_SOURCE_URL
+    limit_checked_at = now.strftime("%d.%m.%Y %H:%M")
+    limit_status = "official"
+    limit_fetch_error = None
     try:
-        # ÖTV üst limiti, araç fiyatlarından bağımsız olarak GİB'nin resmî sayfasından okunur.
-        limit = _fetch_official_otv_limit(now.year)
+        # GİB yalnızca muafiyet üst limitini sağlar. GİB geçici olarak okunamazsa
+        # aynı yılın daha önce doğrulanmış limitiyle (ve 2026'da eski sabit değerle)
+        # araç/fiyat yenilemesi normal akışında devam eder.
+        try:
+            limit = _fetch_official_otv_limit(now.year)
+        except Exception as exc:
+            limit_fetch_error = str(exc)
+            cached_year = _cached_limit_year(old) if isinstance(old, dict) else 0
+            if cached_year == now.year and old.get("limit") is not None:
+                try:
+                    cached_limit = int(old["limit"])
+                    if 1_000_000 <= cached_limit <= 20_000_000:
+                        limit = cached_limit
+                        limit_source = old.get("limit_source") or OTV_LIMIT_SOURCE_URL
+                        limit_checked_at = old.get("limit_checked_at") or old.get("updated_at")
+                        limit_status = "cached_same_year"
+                except (TypeError, ValueError):
+                    pass
+            if limit is None and now.year == 2026:
+                limit = LIMIT_2026
+                limit_checked_at = None
+                limit_status = "legacy_2026_fallback"
+            if limit is None:
+                raise RuntimeError(
+                    f"GİB {now.year} yılı limiti okunamadı ve aynı yıla ait doğrulanmış limit yok: {exc}"
+                ) from exc
+            print(
+                "OTV GIB limit unavailable; continuing vehicle refresh with fallback:",
+                now.year, limit, limit_status, repr(exc),
+            )
         ministry_url, pdf_bytes = _find_ministry_pdf(now.year)
         parsed_rows = _parse_ministry_pdf(pdf_bytes)
 
@@ -1491,8 +1523,10 @@ def refresh_otv_data(force=False):
             "cache_version": CACHE_VERSION,
             "limit": limit,
             "limit_year": now.year,
-            "limit_source": OTV_LIMIT_SOURCE_URL,
-            "limit_checked_at": now.strftime("%d.%m.%Y %H:%M"),
+            "limit_source": limit_source,
+            "limit_checked_at": limit_checked_at,
+            "limit_status": limit_status,
+            "limit_fetch_error": limit_fetch_error,
             "min_locality": MIN_LOCALITY,
             "updated_at": now.strftime("%d.%m.%Y %H:%M"),
             "updated_time": now.strftime("%H:%M"),

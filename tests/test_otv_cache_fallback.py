@@ -46,8 +46,12 @@ class PreviousOtvCacheTest(unittest.TestCase):
         with mock.patch.object(otv, "_load", return_value=None), \
              mock.patch.object(otv, "_load_previous_cache", return_value=previous), \
              mock.patch.object(otv, "_fetch_official_otv_limit",
-                               side_effect=RuntimeError("GİB geçici olarak erişilemiyor")):
+                               side_effect=RuntimeError("GİB geçici olarak erişilemiyor")), \
+             mock.patch.object(otv, "_find_ministry_pdf",
+                               side_effect=RuntimeError("Bakanlık PDF geçici olarak erişilemiyor")) as ministry_pdf:
             result = otv.refresh_otv_data(force=True)
+
+        ministry_pdf.assert_called_once_with(otv.datetime.now(otv.TZ).year)
 
         self.assertEqual(previous["vehicles"], result["vehicles"])
         self.assertIn("refresh_error", result)
