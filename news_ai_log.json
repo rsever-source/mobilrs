@@ -7636,10 +7636,10 @@
     {
       "component": "workflow:349484409",
       "first_seen": "2026-12-13T12:11:38.767516+00:00",
-      "last_seen": "2026-12-13T14:35:13.148713+00:00",
-      "occurrences": 3,
+      "last_seen": "2026-12-14T04:10:39.121632+00:00",
+      "occurrences": 4,
       "status": "reported",
-      "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: main; çalışma no: 408; run ID: 49107867571; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49107867571",
+      "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: main; çalışma no: 409; run ID: 49210364891; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49210364891",
       "reported_at": "2026-12-13T12:11:38.767516+00:00"
     },
     {
