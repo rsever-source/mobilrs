@@ -7670,9 +7670,11 @@
       "first_seen": "2026-12-13T19:49:47.180697+00:00",
       "last_seen": "2026-12-13T19:49:47.180697+00:00",
       "occurrences": 1,
-      "status": "reported",
+      "status": "resolved",
       "details": "Workflow: RDV OTV Daily Update; sonuç: failure; dal: main; çalışma no: 169; run ID: 49155613970; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49155613970",
-      "reported_at": "2026-12-13T19:49:47.180697+00:00"
+      "reported_at": "2026-12-13T19:49:47.180697+00:00",
+      "resolved_at": "2026-12-14T22:14:18.657545+00:00",
+      "recovery_details": "Workflow: RDV OTV Daily Update; sonuç: success; dal: main; çalışma no: 170; run ID: 49406003676; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/49406003676"
     }
   ]
 }
