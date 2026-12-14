@@ -170,9 +170,25 @@ def _parse_official_otv_limit(html, target_year):
         raise RuntimeError(f"GİB sayfasındaki {target_year} yılı ÖTV limiti geçersiz")
     return amount
 
+OTV_LIMIT_FALLBACK_URLS = (
+    "https://sinop.gib.gov.tr/vergi-konulari/1_bireysel/8_engelliler_icin_vergi_avantajlari/8",
+)
+
 def _fetch_official_otv_limit(target_year):
-    response = _get(OTV_LIMIT_SOURCE_URL, timeout=25)
-    return _parse_official_otv_limit(response.text, target_year)
+    errors = []
+    # GİB ana alan adı zaman zaman uygulama/önbellek sayfası döndürebiliyor.
+    # Aynı resmî içeriğin GİB taşra alan adını da sırayla dene; yalnızca
+    # hedef yıl ve 87.03 bağlamı doğrulanırsa limiti kabul et.
+    for url in (OTV_LIMIT_SOURCE_URL, *OTV_LIMIT_FALLBACK_URLS):
+        try:
+            response = _get(url, timeout=25)
+            return _parse_official_otv_limit(response.text, target_year)
+        except Exception as exc:
+            errors.append(f"{url}: {exc}")
+    raise RuntimeError(
+        f"GİB resmî kaynaklarından {target_year} yılı ÖTV limiti okunamadı: "
+        + " | ".join(errors)
+    )
 
 def _cached_limit_year(data):
     try:
