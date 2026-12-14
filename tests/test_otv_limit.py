@@ -123,6 +123,118 @@ class OfficialOtvLimitTest(unittest.TestCase):
         self.assertEqual("GİB erişilemiyor", refreshed["limit_fetch_error"])
         self.assertEqual("Clio", refreshed["vehicles"][0]["model"])
 
+    def test_refresh_excludes_unverified_tax_packages_even_when_old_cache_is_fresh(self):
+        year = otv.datetime.now(otv.TZ).year
+        timestamp = otv.datetime.now(otv.TZ).strftime("%d.%m.%Y %H:%M")
+        old_cache = {
+            "cache_version": otv.CACHE_VERSION,
+            "vehicles": [
+                {
+                    "brand": "Dacia",
+                    "model": "Striker",
+                    "trim": "Journey Full Hybrid 155",
+                    "price": 2_249_000,
+                    "tax_verified": False,
+                },
+                {
+                    "brand": "Dacia",
+                    "model": "Striker",
+                    "trim": "Expression Mild Hybrid-G 140",
+                    "price": 1_999_000,
+                    "tax_verified": True,
+                },
+            ],
+            "limit": 2_873_900,
+            "limit_year": year,
+            "updated_at": timestamp,
+        }
+        verified = {
+            "brand": "Dacia",
+            "brand_key": "DACIA",
+            "model": "Striker",
+            "model_key": "STRIKER",
+            "trim": "Expression Mild Hybrid-G 140",
+            "fuel": "Hibrit",
+            "transmission": "Otomatik",
+            "locality": 41.15,
+        }
+        unverified = {
+            "brand": "Dacia",
+            "brand_key": "DACIA",
+            "model": "Striker",
+            "model_key": "STRIKER",
+            "trim": "Journey Full Hybrid 155",
+            "fuel": "Hibrit",
+            "transmission": "Otomatik",
+            "locality": 44.06,
+        }
+
+        def resolve_price(item, _cache):
+            if item["trim"] == unverified["trim"]:
+                item.update({
+                    "tax_verified": False,
+                    "otv_rate": None,
+                    "tax_note": "Teknik doğrulama bulunamadı.",
+                })
+            else:
+                item.update({"tax_verified": True, "otv_rate": 0.80})
+            return 1_500_000, "https://www.dacia.com.tr/fiyat-listesi"
+
+        with (
+            mock.patch.object(otv, "_load", return_value=old_cache),
+            mock.patch.object(otv, "_fetch_official_otv_limit", return_value=2_873_900),
+            mock.patch.object(
+                otv, "_find_ministry_pdf",
+                return_value=("https://example.test/yerli.pdf", b"pdf"),
+            ) as ministry_pdf,
+            mock.patch.object(otv, "_parse_ministry_pdf", return_value=[verified, unverified]),
+            mock.patch.object(otv, "_eligible_packages", return_value=[]),
+            mock.patch.object(otv, "_togg_candidates_from_ministry", return_value=[]),
+            mock.patch.object(otv, "_dacia_candidates_from_ministry", return_value=[verified, unverified]),
+            mock.patch.object(otv, "_resolve_price", side_effect=resolve_price),
+            mock.patch.object(otv, "_save", side_effect=lambda data: data),
+        ):
+            refreshed = otv.refresh_otv_data(force=False)
+
+        ministry_pdf.assert_called_once_with(year)
+        self.assertEqual(otv.CACHE_VERSION, refreshed["cache_version"])
+        self.assertEqual(1, len(refreshed["vehicles"]))
+        self.assertEqual("Expression Mild Hybrid-G 140", refreshed["vehicles"][0]["trim"])
+        self.assertTrue(refreshed["vehicles"][0]["tax_verified"])
+        self.assertNotIn(
+            "Journey Full Hybrid 155",
+            [vehicle["trim"] for vehicle in refreshed["vehicles"]],
+        )
+
+    def test_refresh_failure_does_not_restore_unverified_cached_vehicles(self):
+        year = otv.datetime.now(otv.TZ).year
+        timestamp = otv.datetime.now(otv.TZ).strftime("%d.%m.%Y %H:%M")
+        old_cache = {
+            "cache_version": otv.CACHE_VERSION,
+            "vehicles": [
+                {"brand": "Dacia", "trim": "Journey Full Hybrid 155", "tax_verified": False},
+                {"brand": "Dacia", "trim": "Expression Mild Hybrid-G 140", "tax_verified": True},
+            ],
+            "limit": 2_873_900,
+            "limit_year": year,
+            "updated_at": timestamp,
+        }
+        with (
+            mock.patch.object(otv, "_load", return_value=old_cache),
+            mock.patch.object(otv, "_fetch_official_otv_limit", return_value=2_873_900),
+            mock.patch.object(
+                otv, "_find_ministry_pdf",
+                side_effect=RuntimeError("Bakanlık PDF erişilemiyor"),
+            ),
+        ):
+            refreshed = otv.refresh_otv_data(force=False)
+
+        self.assertEqual(
+            ["Expression Mild Hybrid-G 140"],
+            [vehicle["trim"] for vehicle in refreshed["vehicles"]],
+        )
+        self.assertIn("refresh_error", refreshed)
+
 
 if __name__ == "__main__":
     unittest.main()
