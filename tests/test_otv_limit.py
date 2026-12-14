@@ -100,15 +100,20 @@ class OfficialOtvLimitTest(unittest.TestCase):
             "locality": 80.0,
         }
 
-        with mock.patch.object(otv, "_load", return_value=old_cache), \\
-                mock.patch.object(otv, "_fetch_official_otv_limit", side_effect=RuntimeError("GİB erişilemiyor")), \\
-                mock.patch.object(otv, "_find_ministry_pdf", return_value=("https://example.test/yerli.pdf", b"pdf")) as ministry_pdf, \\
-                mock.patch.object(otv, "_parse_ministry_pdf", return_value=[ministry_item]), \\
-                mock.patch.object(otv, "_eligible_packages", return_value=[ministry_item]), \\
-                mock.patch.object(otv, "_togg_candidates_from_ministry", return_value=[]), \\
-                mock.patch.object(otv, "_dacia_candidates_from_ministry", return_value=[]), \\
-                mock.patch.object(otv, "_resolve_price", return_value=(2_000_000, "https://renault.example/price")), \\
-                mock.patch.object(otv, "_save", side_effect=lambda data: data):
+        with (
+            mock.patch.object(otv, "_load", return_value=old_cache),
+            mock.patch.object(otv, "_fetch_official_otv_limit", side_effect=RuntimeError("GİB erişilemiyor")),
+            mock.patch.object(
+                otv, "_find_ministry_pdf",
+                return_value=("https://example.test/yerli.pdf", b"pdf"),
+            ) as ministry_pdf,
+            mock.patch.object(otv, "_parse_ministry_pdf", return_value=[ministry_item]),
+            mock.patch.object(otv, "_eligible_packages", return_value=[ministry_item]),
+            mock.patch.object(otv, "_togg_candidates_from_ministry", return_value=[]),
+            mock.patch.object(otv, "_dacia_candidates_from_ministry", return_value=[]),
+            mock.patch.object(otv, "_resolve_price", return_value=(2_000_000, "https://renault.example/price")),
+            mock.patch.object(otv, "_save", side_effect=lambda data: data),
+        ):
             refreshed = otv.refresh_otv_data(force=True)
 
         ministry_pdf.assert_called_once_with(year)
