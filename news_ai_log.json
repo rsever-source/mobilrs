@@ -2,282 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-05T10:56:52.595090+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 19,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 19,
-          "detail_successes": 19,
-          "parsed_items": 19,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 482,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 1,
-          "keyword_eliminated": 29,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 500,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 16,
-          "duplicate_in_this_run": 4,
-          "url_seen_within_7_days": 21,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 454,
-          "accepted_as_candidate": 5
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Hakkari'den milli takıma uzanan yolculuğunu Avrupa şampiyonluğuyla taçlandırdı",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/hakkariden-milli-takima-uzanan-yolculugunu-avrupa-sampiyonluguyla-taclandirdi/1833211",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Hakkari'den milli takıma uzanan yolculuğunu Avrupa şampiyonluğuyla taçlandırdı",
-          "summary": "Hakkari'de yaşayan 18 yaşındaki bedensel engelli Nazlıcan Beyter, tekerlekli sandalye basketbolu sayesinde öz güven kazandı. Sümbül Engelliler Spor Kulübü oyuncusu olan genç sporcu, antrenörünün yönlendirmesiyle 4 yıl önce bu spora başladı. Gösterdiği başarılı performansla Tekerlekli Sandalye Basketbol Kadın Milli Takımı'na seçildi. İsviçre'de düzenlenen Avrupa Şampiyonası B Division'da milli takımla birlikte şampiyonluk sevinci yaşadı. Basketbolun hayatını değiştirdiğini belirten Nazlıcan, milli takımda kalıcı olmayı ve dünya şampiyonluğu kazanmayı hedefliyor. Antrenörü Cengiz Çatal ve kulüp yetkilileri, sporcunun azmiyle Hakkari'yi gururlandırdığını ifade etti.",
-          "detail_summary": "Hakkari merkeze bağlı Bay köyünde yaşayan ve doğuştan sol bacağını kullanamayan 18 yaşındaki Nazlıcan Beyter, yaşadığı zorluklara rağmen sporla hayata tutundu. Ön yargıları ve çekinceleri nedeniyle başlangıçta basketbola başlamak istemeyen genç sporcu, antrenörü Cengiz Çatal'ın ısrarlarıyla Sümbül Engelliler Spor Kulübü bünyesinde tekerlekli sandalye basketboluyla tanıştı. 4 yıldır aralıksız sürdürdüğü çalışmalar ve kulübün sağladığı imkanlar sayesinde performansını artıran Nazlıcan, Tekerlekli Sandalye Basketbol 2. Ligi'nde mücadele eden takımında dikkat çekti. Elde ettiği başarılarla millî forma giyme hayalini gerçeğe dönüştüren sporcu, İsviçre'de gerçekleştirilen Avrupa Şampiyonası B Division'da şampiyonluk yaşayan Kadın Milli Takımı'nın kadrosunda yer aldı. Basketbolun kendisine büyük bir öz güven kazandırdığını ve hayatını değiştirdiğini vurgulayan Nazlıcan Beyter, milli takımın vazgeçilmez bir oyuncusu olmayı ve ay-yıldızlı bayrak altında dünya şampiyonluğu kazanmayı istiyor. Antrenör Cengiz Çatal, zorlu imkanlara rağmen sporcunun salondan çıkmayarak özverili bir şekilde çalıştığını ve hak ettiği yere geldiğini belirtti. Hakkari Bedensel Engelliler Derneği Başkanı Mesut Keskin de dernek bünyesinde kadın sporculara ulaşım, ekipman ve teknik destek sağladıklarını belirterek, bu süreçte milli takıma 5 kadın sporcu kazandırdıklarını aktardı.",
-          "decision": "publish",
-          "site_published_at": "2026-12-05T10:56:52.595090+00:00"
-        },
-        {
-          "title": "Engelleri kulaçlarıyla aşarak 18 kez Türkiye şampiyonu oldu",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/engelleri-kulaclariyla-asarak-18-kez-turkiye-sampiyonu-oldu/1833209",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Siirtli milli yüzücü Hacı Çağlar 18 kez Türkiye şampiyonu oldu",
-          "summary": "Siirt'te 11 yaşındayken arkadaşını kurtarmak isterken elektrik akımına kapılarak kollarını ve bacaklarını kaybeden Hacı Çağlar, yüzme sporundaki başarısıyla dikkat çekiyor. Gazetede okuduğu bir haberden etkilenerek 8 yıl önce yüzmeye başlayan Çağlar, antrenör Halil Taş ile tanışarak bu branşa adım attı. Disiplinli çalışmaları sonucunda bugüne kadar katıldığı müsabakalarda 18 Türkiye şampiyonluğu elde etti. Altın madalyaların yanı sıra çok sayıda gümüş ve bronz madalya kazanan başarılı sporcu, iki yıldır milli formayı giyiyor. Aynı zamanda Siirt Üniversitesi BESYO son sınıf öğrencisi olan Çağlar, antrenmanlarını Şehit Zafer Kılıç Spor Lisesinin havuzunda sürdürüyor. Öncelikli hedefinin Avrupa ve dünya şampiyonalarında dereceler elde ederek Türk bayrağını dalgalandırmak olduğunu belirtiyor.",
-          "detail_summary": "Siirt'te yaşayan 35 yaşındaki bedensel engelli Hacı Çağlar, çocukluk yıllarında yaşadığı talihsiz kazaya rağmen hayata küsmeyerek yüzme branşında önemli başarılara imza attı. On bir yaşındayken tarlada oynarken elektrik akımına kapılan arkadaşını kurtarmak isterken kendisi de akıma kapılarak dirseklerinden itibaren kollarını ve bacaklarını kaybetti. Yaşadığı zorlu sürecin ardından 27 yaşındayken gazetede gördüğü engelli yüzme haberi hayatının dönüm noktası oldu ve antrenör Halil Taş ile tanışarak yüzmeye başladı. Korkusuz ve azimli yapısıyla kısa sürede kendini geliştiren Çağlar, katıldığı yarışmalarda 18 kez Türkiye şampiyonu unvanını kazandı. Ankara'da üç yıl önce düzenlenen milli takım seçmelerinde başarılı olan sporcu, son iki yıldır milli formayı gururla taşıyor. Siirt Üniversitesi Beden Eğitimi ve Spor Yüksekokulu Antrenörlük Eğitimi Bölümü son sınıfında eğitimine devam eden Çağlar, aynı zamanda antrenmanlarını Şehit Zafer Kılıç Spor Lisesi havuzunda aralıksız sürdürüyor. Antrenörü ve Siirt Bedensel Engelliler Spor Kulübü Başkanı Halil Taş, sporcunun azmiyle diğer bireylere de büyük bir ilham kaynağı olduğunu vurguluyor. Milli yüzücü Hacı Çağlar, uluslararası müsabakalarda ülkemizi temsil ederek bayrağımızı dalgalandırmayı ve yeni madalyalar kazanmayı hedefliyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-05T10:56:52.595090+00:00"
-        },
-        {
-          "title": "Görme engelli besteci Ahmet Çağlar Arsu, müzik ve resimle sanat hayatını sürdürüyor",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gorme-engelli-besteci-ahmet-caglar-arsu-muzik-ve-resimle-sanat-hayatini-surduruyor/1833208",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Görme engelli besteci Ahmet Çağlar Arsu, müzik ve resimle sanat hayatını sürdürüyor",
-          "summary": "ABD'deki bir konservatuvarın ilk görme engelli öğrencisi olan Ahmet Çağlar Arsu, uluslararası beste yarışmalarında ödüller kazandı. Çocukluk yıllarında görme yetisini kaybeden Arsu, evde aldığı özel derslerle piyano çalmayı öğrendi ve klasik Batı müziğine yöneldi. Seyahatleri sırasında dönemin şefi Gürer Aykal ile karşılaşan sanatçı, 1999 yılında Longy School of Music kompozisyon bölümüne kabul edildi. Arsu, 2023 yılında Çek Cumhuriyeti'nde düzenlenen Dünya Görme Engelliler Beste Yarışması'nda ikincilik ve üçüncülük ödülleri elde etti. İstanbul'a döndükten sonra İTÜ MİAM'da yüksek lisansını tamamlayan Arsu, eşiyle birlikte bir sanat akademisi ve anaokulu kurdu. Üç boyutlu kalemler kullanarak resim yapmaya başlayan sanatçı, yaptığı eserleri dokunarak hissedebildiğini belirtti. Arsu, engelli bireylere yönelik toplumsal bakış açısının değişmesi gerektiğini ve fiziksel engelin acziyet anlamına gelmediğini vurguladı.",
-          "detail_summary": "Doğuştan glokom hastası olan Ahmet Çağlar Arsu, 13-14 yaşlarında görme yetisini tamamen kaybetti. İlkokul sonrasında okula devam edemeyen Arsu, evde özel dersler alarak piyano çalmayı öğrendi ve solfej ile armoni dersleri aldı. Besteci Koray Sazlı'nın davetiyle 17 yaşında ABD'ye giden Arsu, uçakta dönemin Cumhurbaşkanlığı Senfoni Orkestrası Şefi Gürer Aykal ile karşılaştı. 1999 yılında Longy School of Music kompozisyon bölümüne özel öğrenci statüsünde kabul edilerek okulun ilk görme engelli öğrencisi oldu. Çek Cumhuriyeti'nde düzenlenen 10. Dünya Görme Engelliler Beste Yarışması'nda solo flüt eseriyle ikinci, çeşitli enstrümanlar için yazdığı eserle üçüncü oldu. Türkiye'ye döndükten sonra 2008 yılında İTÜ MİAM'da yüksek lisans eğitimini tamamladı. Eşi Ani Sazak Arsu ile birlikte Kadıköy'de Güzel Sanatlar Akademisini kuran sanatçı, daha sonra Ataşehir'de sanat ağırlıklı bir anaokulu projesini hayata geçirdi. 2020 yılından itibaren üç boyutlu kalemler yardımıyla düzenli olarak resim yapmaya başlayan Arsu, bu kalemlerin oluşturduğu kabartılar sayesinde çizdiklerini hissedebiliyor. Doktora eğitimine devam eden Arsu, engelli bireylerin aciz olarak görülmemesi gerektiğini ve asıl aşılması gerekenin düşünsel engeller olduğunu belirtti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-05T10:56:52.595090+00:00"
-        },
-        {
-          "title": "TSK Elele Vakfından engelli bireylere yönelik farkındalık etkinliği",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/tsk-elele-vakfindan-engelli-bireylere-yonelik-farkindalik-etkinligi/1833207",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "TSK Elele Vakfından engelli bireylere yönelik farkındalık etkinliği",
-          "summary": "Türk Silahlı Kuvvetleri Elele Vakfı GATA Özel Eğitim ve Rehabilitasyon Merkezince 3 Aralık Dünya Engelliler Günü dolayısıyla özel bir etkinlik düzenlendi. Engelsiz Bir Dünya İçin Elele adı verilen programda öğrenciler şiirler okudu ve çeşitli performanslar sergilendi. Etkinliğe Cumhurbaşkanı Başdanışmanı Turgut Aslan ile birlikte bakanlıklardan yetkililer ve çok sayıda aile katıldı. Jandarma Genel Komutanlığı Bandosu konser verirken üniversite öğrencileri tiyatro oyunu sahneledi. Katılımcılar toplumsal dayanışmayı simgeleyen panoya el izlerini bıraktı.",
-          "detail_summary": "Türk Silahlı Kuvvetleri Elele Vakfı GATA Özel Eğitim ve Rehabilitasyon Merkezinde 3 Aralık Dünya Engelliler Günü kapsamında Engelsiz Bir Dünya İçin Elele etkinliği gerçekleştirildi. Merkezin spor salonundaki programa Cumhurbaşkanı Başdanışmanı Turgut Aslan, Milli Eğitim ve Aile ve Sosyal Hizmetler bakanlıklarından genel müdürler, sağlık personeli, öğrenciler ile aileler katıldı. Öğrencilerin şiirler okuduğu programda Jandarma Genel Komutanlığı Bandosu konser verdi ve üniversite öğrencileri Bremen Mızıkacıları tiyatro oyununu sahneledi. Aslan, öğrenciler ve aileler Birlikte Daha Güçlüyüz panosuna el izlerini bırakarak toplumsal dayanışma mesajı verdi. Merkez Müdürü Serkan Yabancı, merkezin 2003'ten beri 798 öğrenci kapasitesiyle kar amacı gütmeden faaliyet yürüttüğünü aktardı. Yabancı, uzman kadro eşliğinde öğrencilerin bağımsız yaşamalarını ve toplumsal yaşama katılmalarını önemsediklerini belirtti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-05T10:56:52.595090+00:00"
-        },
-        {
-          "title": "05.12.2026 Aralık ayı yaşlı ve engelli aylıkları hesaplara yatırılmaya başlandı Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/aralik-ayi-yasli-ve-engelli-ayliklari-hesaplara-yatirilmaya-baslandi/",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Aralık ayı yaşlı ve engelli aylıkları hesaplara yatırıldı",
-          "summary": "Aile ve Sosyal Hizmetler Bakanlığı Aralık ayı yaşlı ve engelli aylıklarının hesaplara yatırılmaya başlandığını duyurdu. Bakan Mahinur Özdemir Göktaş toplam 9,4 milyar lira tutarında ödemenin hak sahiplerine ulaştırıldığını bildirdi. Aralık ayında 734 bin 188 kişiye yaşlı aylığı ödemesi yapıldı. Öte yandan 558 bin 425 vatandaşımıza ise engelli aylığı ödemesi gerçekleştirildi. Toplamda 1 milyon 292 bin 613 vatandaş bu ödemelerden faydalandı. Bakanlık insan odaklı ve hak temelli politikalarla sosyal yardımları sürdürmektedir.",
-          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı tarafından yapılan resmi açıklamaya göre Aralık ayı yaşlı ve engelli aylıkları hak sahiplerinin hesaplarına yatırılmaya başlandı. Bakan Mahinur Özdemir Göktaş, aralık ayında toplam 1 milyon 292 bin 613 vatandaşın hesabına toplam 9,4 milyar lira ödeme aktarıldığını belirtti. Yapılan açıklamada bu döneme ilişkin detaylar paylaşıldı. Bu kapsamda 734 bin 188 yaşlı vatandaşımıza toplam 5,3 milyar lira yaşlı aylığı ödendi. Ayrıca 558 bin 425 engelli vatandaşa ise toplam 4,1 milyar lira tutarında engelli aylığı ödemesi gerçekleştirildi. Bakan Göktaş, engelli ve yaşlı bireylerin bağımsız yaşam sürmelerini ve hayatın her alanına tam katılımını desteklediklerini vurguladı. Eğitimden sağlığa ve ekonomiye kadar her alanda vatandaşların yanında olduklarını ifade eden Göktaş, hizmetlerin insan odaklı politikalarla yürütüldüğünü kaydetti. Bakanlık yetkilileri kapsayıcı ve düzenli sosyal yardım programlarının kararlılıkla devam edeceğini belirtti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-05T10:56:52.595090+00:00"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-05T18:48:47.832895+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6889,6 +6613,261 @@
           "detail_summary": "T.C. Aile ve Sosyal Hizmetler Bakanlığı, aralık ayı Evde Bakım Yardımı ödemelerinin hak sahiplerinin hesaplarına aktarılmaya başlandığını açıkladı. Bakan Mahinur Özdemir Göktaş, evlerinde bakılan tam bağımlı vatandaşlar ile ailelerine ekonomik katkı sağlamak amacıyla bu ay toplam 7,8 milyar lira ödeme yapıldığını bildirdi. Evde Bakım Yardımı'nın 2006 yılından bu yana engelli bireylerin aile ortamında desteklenmesi amacıyla uygulandığını hatırlatan Bakan Göktaş, engelli vatandaşların yaşadığı ortamdan ayrılmadan yakınlarıyla yaşamasını önemsediklerini kaydetti. Mevcut düzenlemeye göre hak sahibi başına aylık 15 bin 755 lira ödeme gerçekleştiriliyor. Ülke genelinde hâlihazırda 496 bin vatandaş bu sosyal yardım programından faydalanıyor. Bakanlık yetkilileri, yapılan ödemelerin tüm engelli bireylere ve ailelerine hayırlı olmasını diledi.",
           "decision": "publish",
           "site_published_at": "2026-12-15T08:11:28.260574+00:00"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-15T12:52:26.211207+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 11,
+          "parsed_items": 11,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 1,
+          "in_7_day_window": 1,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 500,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 17,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 15,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 464,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "15 bin öğretmen adayı için başvurular bugün sona eriyor",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/15-bin-ogretmen-adayi-icin-basvurular-bugun-sona-eriyor-966616.html",
+          "published_at": "2026-12-15T08:33:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "15 bin öğretmen adayı için başvurular bugün sona eriyor",
+          "summary": "Milli Eğitim Akademisinde verilecek hazırlık eğitimi için 15 bin öğretmen adayının başvuru süreci bugün saat 16.00'da sona eriyor. Adayların başvuru yapabilmek için 2026-MEB-AGS sınavından en az 50 puan almış olmaları gerekiyor. Başvurular e-Devlet ve akademiservisi sistemi üzerinden elektronik ortamda alınıyor. En fazla kontenjan sınıf öğretmenliği, özel eğitim ve İngilizce alanlarına ayrıldı. Güvenlik soruşturmasının ardından asıl adaylar 4 Şubat 2027'de ilan edilecek.",
+          "detail_summary": "Milli Eğitim Akademisi hazırlık eğitimi için 15 bin öğretmen adayının başvuru süreci bugün saat 16.00 itibarıyla tamamlanıyor. Adayların akademiservisi.meb.gov.tr adresinden e-Devlet bilgileriyle yapacağı başvuruların süresinde tamamlanması gerekiyor. Başvuru için adayların 2026-MEB-AGS sınavından en az 50 puan almış şartı aranıyor. En fazla kontenjan 3 bin 976 kişiyle sınıf öğretmenliği ve 2 bin 842 kişiyle özel eğitim alanına ayrıldı. Asıl adayların kayıtları 5-11 Şubat 2027 tarihlerinde gerçekleştirilecek. Yedek aday kayıtları ise 16-19 Şubat 2027 tarihlerinde yapılacak. Hazırlık eğitimi süreci 22 Şubat 2027 tarihinde resmi olarak başlayacak.",
+          "decision": "publish",
+          "site_published_at": "2026-12-15T12:52:26.211207+00:00"
+        },
+        {
+          "title": "15.12.2026 Evde Bakım Yardımı ödemeleri hak sahiplerinin hesaplarına yatırılmaya başlandı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri",
+          "url": "https://www.aile.gov.tr/eyhgm/haberler/evde-bakim-yardimi-odemeleri-hak-sahiplerinin-hesaplarina-yatirilmaya-baslandi-1/",
+          "published_at": "2026-12-15T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": true,
+          "duplicate_reason": "Aralık ayı Evde Bakım Yardımı ödemelerinin hesaplara yatırıldığını belirten aynı duyuru daha önce yayımlanmıştır.",
+          "duplicate_label": "Aynı ödeme",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "duplicate"
+        },
+        {
+          "title": "15.12.2026 Bakanımız Göktaş: “Aralık ayına yönelik toplam 2 milyar 318 milyon lira tutarındaki SED ödemesini hesaplara yatırdık” Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/bakanimiz-goktas-aralik-ayina-yonelik-toplam-2-milyar-318-milyon-lira-tutarindaki-sed-odemesini-hesaplara-yatirdik/",
+          "published_at": "2026-12-15T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Aralık Ayı SED Ödemeleri Hesaplara Yatırıldı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı aralık ayı SED ödemelerini hesaplara yatırdı. Çocukların eğitim giderlerini karşılamak için toplam 2 milyar 318 milyon lira kaynak aktarıldı. Bakan Mahinur Özdemir Göktaş, çocukların aile şefkatiyle yetişmesini öncelediklerini belirtti. Aile odaklı hizmet modelleriyle çocukların sosyal açıdan desteklenmesi amaçlanıyor. Bakanlık çocukların milli değerlere sahip bireyler olarak yetişmesi için çalışıyor. Ödemeler hak sahiplerinin hesaplarına aktarılmaya başlandı.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı, aralık ayına yönelik Sosyal ve Ekonomik Destek ödemelerini hak sahiplerinin hesaplarına yatırdı. Çocukların sosyal açıdan desteklenmesi ve eğitim giderlerinin karşılanması amacıyla toplam 2 milyar 318 milyon lira kaynak aktarıldı. Bakan Mahinur Özdemir Göktaş, çocuklara yönelik hizmetlere özel bir önem verdiklerini ifade etti. Uygulanan aile odaklı sosyal hizmet modelleri ile çocukların öncelikli olarak aile şefkatiyle yetişmesi hedefleniyor. Bakan Göktaş, çocukların aile ortamında büyümesinin toplumsal değerlerin korunmasında kritik bir rol oynadığını vurguladı. Bu kapsamda çocukların kendine güvenen, eğitimli ve sağlıklı bireyler olarak yetişmesi için çalışmalar aralıksız sürdürülüyor. Destek ödemeleri ile çocukların kendi sosyal çevreleri içerisinde desteklenmesi amaçlanıyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-15T12:52:26.211207+00:00"
+        },
+        {
+          "title": "15.12.2026 Bakanımız Mahinur Özdemir Göktaş, Türkiye'de Kadınların Finansal ve Mesleki Yönden Güçlendirilmesi Çalıştayı'nda konuştu: Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/bakanimiz-mahinur-ozdemir-goktas-turkiyede-kadinlarin-finansal-ve-mesleki-yonden-guclendirilmesi-calistayinda-konustu/",
+          "published_at": "2026-12-15T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, kadınların finansal ve mesleki yönden güçlendirilmesine odaklandığı ve doğrudan engelli bireylere veya haklarına yönelik somut bir içerik barındırmadığı için engelli.me kaps",
+          "reject_label": "Kapsam dışı",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
         }
       ]
     }
