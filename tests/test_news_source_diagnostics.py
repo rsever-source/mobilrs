@@ -631,12 +631,25 @@ class GibApiRetryTests(unittest.TestCase):
         self.assertEqual(calls, 1)
         self.assertIn("HTTP 400", diagnostic["error"])
 
-    def test_invalid_json_is_not_retried(self):
-        _, calls, diagnostic = self._run([
+    def test_empty_or_invalid_json_retries_then_success(self):
+        invalid = FakeGibResponse(
+            json_error=ValueError("Expecting value: line 1 column 1 (char 0)")
+        )
+        success = FakeGibResponse()
+        _, calls, diagnostic = self._run([invalid, success])
+        self.assertEqual(calls, 2)
+        self.assertIsNone(diagnostic["error"])
+
+    def test_three_invalid_json_responses_stop_after_three_attempts(self):
+        invalid_responses = [
             FakeGibResponse(json_error=ValueError("invalid JSON"))
-        ])
-        self.assertEqual(calls, 1)
+            for _ in range(3)
+        ]
+        _, calls, diagnostic = self._run(invalid_responses)
+        self.assertEqual(calls, 3)
         self.assertIn("JSON parse", diagnostic["error"])
+        self.assertIn("content_type=application/json", diagnostic["error"])
+        self.assertIn("bytes=0", diagnostic["error"])
 
 
 class ResmiGazeteFallbackTests(unittest.TestCase):
