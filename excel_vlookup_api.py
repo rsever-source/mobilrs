@@ -715,7 +715,9 @@ async def ek2_hesapla(request: Request):
 async def index(request: Request):
     if request.headers.get("host", "").split(":")[0].lower() == "chat.engelli.me":
         return HTMLResponse(CHAT_HTML.replace("<style>", f'<style nonce="{request.state.csp_nonce}">'))
-    initial = await asyncio.to_thread(get_otv_data)
+    # Ana sayfa, ÖTV kaynağı geçici olarak erişilemezken de açılmalı.
+    # İstemci /api/otv ve /api/otv/yenile üzerinden veriyi arka planda yükler.
+    initial = load_otv_cache() or {}
     initial_json = __import__("json").dumps(initial, ensure_ascii=False).replace("</", "<\\/")
     initial_news = await asyncio.to_thread(_load_news_data)
     initial_news_json = json.dumps(initial_news, ensure_ascii=False).replace("</", "<\\/")
