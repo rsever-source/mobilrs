@@ -973,7 +973,7 @@ def _gib_api_items(source):
             except ValueError as exc:
                 content_type = str(candidate.headers.get("Content-Type", ""))
                 body_preview = re.sub(
-                    r"\\s+", " ", str(getattr(candidate, "text", "") or "")
+                    r"\s+", " ", str(getattr(candidate, "text", "") or "")
                 )[:200]
                 will_retry = attempt < 3
                 diagnostic = (
