@@ -916,8 +916,9 @@ def _gib_api_items(source):
             "sortType": "DESC",
         }
         response = None
-        # Bu POST yalnızca duyuru listesi okur; her deneme aynı sayfayı sorgular.
-        # İlk deneme + en fazla iki tekrar: her denemede 20 sn üst sınır.
+        payload = None
+        # Bu POST yalnızca duyuru listesi okur; boş/geçersiz JSON yanıtı da
+        # geçici ağ yanıtı gibi ele alınır. İlk deneme + en fazla iki tekrar.
         for attempt in range(1, 4):
             started = time.monotonic()
             try:
@@ -936,12 +937,11 @@ def _gib_api_items(source):
                      "retry": will_retry, "detail": str(exc)[:300]}
                 )
                 if will_retry:
-                    time.sleep(attempt)  # 1 sn, ardından 2 sn; toplam süre sınırlı.
+                    time.sleep(attempt)
                     continue
                 source_error = f"page {page}: {exc.__class__.__name__}: {str(exc)[:300]}"
                 break
             except Exception as exc:
-                # Beklenmeyen hata kalıcı kabul edilir; gereksiz tekrar yapma.
                 source_error = f"page {page}: {exc.__class__.__name__}: {str(exc)[:300]}"
                 print("GİB duyuru API beklenmeyen hata:", page, repr(exc))
                 break
@@ -952,7 +952,8 @@ def _gib_api_items(source):
                 {"source": source["name"], "stage": "gib_api", "page": page,
                  "attempt": attempt, "max_attempts": 3, "status": candidate.status_code,
                  "content_type": candidate.headers.get("Content-Type", ""),
-                 "bytes": len(candidate.content), "elapsed_ms": elapsed_ms}
+                 "bytes": len(candidate.content), "elapsed_ms": elapsed_ms,
+                 "final_url": getattr(candidate, "url", source["url"])}
             )
             if 500 <= candidate.status_code <= 599 and attempt < 3:
                 print(
@@ -962,12 +963,42 @@ def _gib_api_items(source):
                 )
                 time.sleep(attempt)
                 continue
+
+            if candidate.status_code != 200:
+                response = candidate
+                break
+
+            try:
+                payload = candidate.json()
+            except ValueError as exc:
+                content_type = str(candidate.headers.get("Content-Type", ""))
+                body_preview = re.sub(
+                    r"\\s+", " ", str(getattr(candidate, "text", "") or "")
+                )[:200]
+                will_retry = attempt < 3
+                diagnostic = (
+                    f"HTTP {candidate.status_code}; content_type={content_type[:100]}; "
+                    f"bytes={len(candidate.content)}; "
+                    f"url={getattr(candidate, 'url', source['url'])}; "
+                    f"{exc.__class__.__name__}: {str(exc)[:200]}"
+                )
+                print(
+                    "GİB duyuru yanıtı geçersiz JSON:",
+                    {"source": source["name"], "page": page, "attempt": attempt,
+                     "max_attempts": 3, "retry": will_retry,
+                     "diagnostic": diagnostic, "body_preview": body_preview}
+                )
+                if will_retry:
+                    time.sleep(attempt)
+                    continue
+                source_error = f"page {page}: JSON parse {diagnostic}"
+                break
+
             response = candidate
             break
 
         if response is None:
-            # Üç deneme de bağlantı/zaman aşımı hatasıyla sonuçlandı veya
-            # kalıcı bir istemci/istemci-kodu hatası oluştu.
+            # Üç deneme de zaman aşımı/bağlantı veya geçersiz JSON ile sonuçlandı.
             if source_error is None:
                 source_error = f"page {page}: GİB API isteği başarısız"
             break
@@ -979,12 +1010,6 @@ def _gib_api_items(source):
                  "timeout_s": TIMEOUT, "detail": response.text[:300]}
             )
             source_error = f"page {page}: HTTP {response.status_code}: {response.text[:300]}"
-            break
-        try:
-            payload = response.json()
-        except Exception as exc:
-            source_error = f"page {page}: JSON parse {exc.__class__.__name__}: {str(exc)[:300]}"
-            print("GİB duyuru yanıtı ayrıştırılamadı:", page, repr(exc))
             break
         if not isinstance(payload, dict) or not isinstance(payload.get("resultContainer"), dict):
             source_error = f"page {page}: beklenmeyen JSON yanıt yapısı"
