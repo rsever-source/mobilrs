@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-05T20:43:57.937993+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 13,
-          "parsed_items": 13,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 19,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 19,
-          "detail_successes": 19,
-          "parsed_items": 19,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 482,
-          "path_matches": 295,
-          "dated_from_title": 295,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 295,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 1,
-          "keyword_eliminated": 29,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 – 28 Aralık 2026 Tarihleri Arasında Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 – 29 Aralık 2026 Tarihlerinde Sözleşmeli Destek Personeli (Şoför) Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 501,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 18,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 27,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 456,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Türk Kızılay, 200 engelli bireye akülü sandalye dağıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Hakkari'den milli takıma uzanan yolculuğunu Avrupa şampiyonluğuyla taçlandırdı"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Gaziantep'te işitme cihazıyla duymaya başlayan çocuklar sahne aldı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "\"Konuşamaz\" denilen otizmli Tarhan, atletizmde iki kez Türkiye şampiyonu oldu"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli bireyler \"Engelsiz cami buluşmalarını\" çok sevdi"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Sınavlara hazırlanan görme engellilere özel \"dijital eğitim platformu\""
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-06T01:45:31.949951+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6849,6 +6638,280 @@
           "summary": "",
           "detail_summary": "",
           "decision": "reject"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-16T07:03:21.288806+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 11,
+          "parsed_items": 11,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 1,
+          "in_7_day_window": 2,
+          "new_candidates_for_gemini": 1,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 500,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 17,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 20,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 458,
+          "accepted_as_candidate": 5
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "ABD'de tek kan örneğiyle onlarca kanser türünü tarayabilen teste onay verildi",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/abdde-tek-kan-ornegiyle-onlarca-kanser-turunu-tarayabilen-teste-onay-verildi-966716.html",
+          "published_at": "2026-12-16T04:02:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Genel sağlık haberi niteliğinde olup engelli hakları ve hizmetleriyle doğrudan bir bağı bulunmamaktadır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "ABD'de tek kan örneğiyle onlarca kanser türünü tarayabilen teste onay verildi",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "16.12.2026 Koruyucu ailelere yönelik ödemeler hesaplara yatırıldı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/koruyucu-ailelere-yonelik-odemeler-hesaplara-yatirildi-1/",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Koruyucu ailelere yönelik aralık ayı ödemeleri hesaplara yatırıldı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı koruyucu ailelere yönelik aralık ayı ödemelerini hesaplara yatırdı. Koruyucu aile hizmeti kapsamında bu ay toplam 229 milyon 105 bin lira kaynak aktarıldı. Bakan Mahinur Özdemir Göktaş, çocukların aile ortamında sevgiyle büyümesine büyük önem verdiklerini belirtti. Koruyucu ailelere çocuk başına aylık ortalama 17 bin 632 lira destek sağlanıyor. Türkiye genelinde koruyucu aile yanında kalan çocuk sayısı 11 bin 102'ye ulaştı. Bu kapsamda bakım altında bulunan bin 277 özel gereksinimli çocuğun da ihtiyaçları karşılanıyor. Bakanlık çocukların aile temelli bakım modellerinden yararlanmasını önceliklendiriyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı koruyucu aile hizmetinden yararlanan çocukların aileleri için aralık ayı ödemelerini hesaplara aktardı. Bakan Mahinur Özdemir Göktaş, koruyucu ailelere bu ay toplam 229 milyon 105 bin lira ödeme yapıldığını bildirdi. Biyolojik ailelerinden ayrı kalmak durumunda olan çocukların devlet güvencesiyle aile ortamında büyümesi amaçlanıyor. Emine Erdoğan'ın himayelerinde 2012 yılında başlatılan Gönül Elçileri Projesi ile koruyucu aile hizmeti her geçen gün güçleniyor. Bugün Türkiye genelinde koruyucu aile yanında bulunan çocuk sayısı 11 bin 102'ye ulaştı. Sistem kapsamında 0-6 yaş grubundaki 4 bin 305 çocuk ve bin 277 özel gereksinimli çocuk koruyucu ailelerin yanında yetişiyor. Koruyucu ailelere çocuk başına aylık ortalama 17 bin 632 lira düzenli destek sağlanıyor. Kuruluşlarda ise halihazırda 15 bin 163 çocuğa bakım ve koruma hizmeti sunulmaya devam ediliyor. Geçici Koruyucu Aile Modeli ile 30 pilot ilde 463 çocuk 225 aileyle buluşturuldu.",
+          "decision": "publish",
+          "site_published_at": "2026-12-16T07:03:21.288806+00:00"
+        },
+        {
+          "title": "15 Aralık 2026 12/12/2026 Tarihli ve 33458 Sayılı Resmî Gazete’de Yayımlanan “Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ\" GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/12122026-Tarihli-ve-33458-Sayili-Resm-Gazetede-Yayimlanan-Sosyal-Guvenlik-Kurumu-Saglik-Uygulama-Tebliginde-Degisiklik-Yapilmasina-Dair-Teblig-2026-12-15-09-29-45",
+          "published_at": "2026-12-12T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "SGK Sağlık Uygulama Tebliğinde Değişiklik Yapıldı",
+          "summary": "Sosyal Güvenlik Kurumu, Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ'in Resmî Gazete'de yayımlandığını duyurdu. Düzenleme kapsamında ayaktan başvurularda ödeme listeleri ve bedeli ödenecek ilaçlar listesi yer aldı. Yeni tebliğ ile birlikte sağlık hizmetleri ve ilaç geri ödemelerine ilişkin güncellemeler yapıldı. İlgili ek listeler ve dosyalara kurumun resmi internet sitesi üzerinden erişilebilmektedir. Tebliğ, Genel Sağlık Sigortası Genel Müdürlüğü tarafından yayımlandı. Sigortalı vatandaşlar güncel listeleri inceleyerek değişiklikleri takip edebilir.",
+          "detail_summary": "Sosyal Güvenlik Kurumu, 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete'de yayımlanan yeni tebliğ hakkında duyuru yayımladı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından duyurulan tebliğ, Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ adını taşıyor. Yapılan düzenleme ile birlikte sağlık hizmet sunucularında uygulanacak güncel kurallar ve listeler yenilendi. Duyuru metninin ekinde ayaktan başvurularda ödeme listesi ve sağlık hizmeti sunucularında ayakta tedavi sınıflandırılması listesi paylaşıldı. Ayrıca bedeli ödenecek ilaçlar listesi ile yurt dışı ilaç fiyat listesi de güncellenen dosyalar arasında yer aldı. İlgili tüm ek dosyalara ve listelere Sosyal Güvenlik Kurumunun resmi web sitesindeki duyurular sayfasından ulaşılabiliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-16T07:03:21.288806+00:00"
+        },
+        {
+          "title": "15 Aralık 2026 12/12/2026 SUT Değişiklik Tebliği İşlenmiş Güncel 2013 SUT GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/12122026-SUT-Degisiklik-Tebligi-Islenmis-Guncel-2013-SUT-2026-12-15-09-25-03",
+          "published_at": "2026-12-12T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Sosyal Güvenlik Kurumu tarafından yayımlanan SUT güncelleme duyurusu genel nitelikte olup engelli bireylere yönelik somut ve doğrudan bir etki içermemektedir.",
+          "reject_label": "Genel SUT",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "12131 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
+          "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19767_12131_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi",
+          "published_at": "2026-12-16T06:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "ÖTV Tutarlarının Yeniden Belirlenmesine Dair Cumhurbaşkanı Kararı Yayımlandı",
+          "summary": "Gelir İdaresi Başkanlığı tarafından yapılan duyuruya göre ÖTV tutarlarının yeniden belirlenmesine ilişkin Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. Karar 16 Aralık 2026 tarihli ve 33462 sayılı Resmi Gazete'de yer aldı. Düzenleme kapsamında bazı mallara uygulanan özel tüketim vergisi tutarları yeniden belirlendi. İlgili karar metnine resmi internet sitesi üzerinden erişim sağlanabiliyor. Bu düzenleme engelli bireylerin araç alımındaki ÖTV istisnası ve muafiyet şartlarını doğrudan ilgilendiriyor. Vatandaşlar yayımlanan kararın detaylarını Resmi Gazete üzerinden inceleyebilirler.",
+          "detail_summary": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar 16 Aralık 2026 tarihli ve 33462 sayılı Resmi Gazete'de yayımlandı. Karar Sayısı 12131 olan bu düzenleme Gelir İdaresi Başkanlığı tarafından duyuruldu. Yayımlanan karar kapsamında çeşitli mallara uygulanan özel tüketim vergisi tutarları yeniden düzenlendi. ÖTV tutarlarındaki bu değişiklikler engelli bireylerin araç alım süreçleri, istisnalar ve vergi muafiyetleri açısından önem taşıyor. İlgili Cumhurbaşkanı Kararının tam metnine ve detaylarına resmi kaynaklar üzerinden ulaşılabiliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-16T07:03:21.288806+00:00"
         }
       ]
     }
