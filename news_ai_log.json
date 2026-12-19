@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-09T21:26:25.340870+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 11,
-          "parsed_items": 11,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 19,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 19,
-          "detail_successes": 19,
-          "parsed_items": 19,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 89,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 1,
-          "keyword_eliminated": 29,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "27 Şubat 2027 Cumartesi Günü Saat 13.45’te Devlet Gelir Uzman Yardımcılığı Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Sözleşmeli Tekniker Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Sözleşmeli Avukat Giriş Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 500,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 17,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 22,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 461,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Türk Kızılay, 200 engelli bireye akülü sandalye dağıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Hakkari'den milli takıma uzanan yolculuğunu Avrupa şampiyonluğuyla taçlandırdı"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Hatay'da engelliler mutfak atölyesinde buluştu"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Gaziantep'te işitme cihazıyla duymaya başlayan çocuklar sahne aldı"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Kütahya'da görme engelli kadın 10 yıllık eğitimin ardından 46 yaşında hafız oldu"
-            },
-            {
-              "source": "TRT Haber",
-              "title": "Eski NASA çalışanı çaldığı Ay aracı tekerleğini Facebookta satmaya çalıştı"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-10T08:53:15.063914+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6977,6 +6766,263 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-19T14:24:47.219063+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 17,
+          "parsed_items": 17,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 2,
+          "in_7_day_window": 2,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 506,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 16,
+          "duplicate_in_this_run": 3,
+          "url_seen_within_7_days": 34,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 449,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\"",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gebze-belediyesi-ampute-futbol-takimi-iddiali/1833348",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Gebze Belediyesi Ampute Futbol Takımı'ndan Şampiyonluk Hedefi",
+          "summary": "Ampute Futbol Süper Ligi ekiplerinden Gebze Belediyesi, yeni sezona iddialı bir kadroyla hazırlanıyor. Geçtiğimiz sezonu beşinci sırada tamamlayan Kocaeli temsilcisi, kulüp tarihinde bir ilki gerçekleştirerek şampiyonluk ipini göğüslemek istiyor. Sezon öncesinde kadrosunu 8 yeni oyuncuyla güçlendiren takım, hazırlıklarını Metin Oktay Tesisleri'nde sürdürüyor. Teknik direktör Murat Bahar, sezon sonunda kulübe ve taraftarlara kupa hediye etmeyi amaçladıklarını belirtti. Takım kaptanı Muhammet Yeğen ise ligde üç kupayı da kazanmayı hedeflediklerini ifade etti. Gebze ekibi, sezonun ilk haftasında sahasında son şampiyon Şahinbey Belediyespor ile karşılaşacak.",
+          "detail_summary": "Ampute Futbol Süper Ligi'nde mücadele eden Gebze Belediyesi Ampute Futbol Takımı, 4 yıldır yer aldığı ligde bu sezon şampiyonluk hedefliyor. Geçtiğimiz sezonu 5. sırada bitiren Kocaeli ekibi, kulüp tarihinin ilk şampiyonluğunu kazanmak için çalışmalarını Gebze Metin Oktay Tesisleri'nde devam ettiriyor. Sezon öncesinde kadrosuna 8 yeni oyuncu takviyesi yapan takım, ligin ilk haftasında son şampiyon Şahinbey Belediyespor'u konuk edecek ve sezona galibiyetle başlamayı amaçlıyor. Teknik direktör Murat Bahar, başarılı kariyere sahip oyuncuları kadroya kattıklarını belirterek sezon sonunda şehre kupa getirmek istediklerini vurguladı. Bahar, maçlara maç bazında baktıklarını ve ilk haftaları hasarsız atlatarak birkaç hafta içinde çok daha iyi bir takım olacaklarını ifade etti. Takım kaptanı Muhammet Yeğen, Süper Lig, Türkiye Kupası ve Süper Kupa olmak üzere üç kupayı da kazanma hedefiyle yola çıktıklarını dile getirdi. Yeğen ayrıca gelecek sezon Şampiyonlar Ligi'ne veya en kötü ihtimalle Avrupa Ligi'ne katılmayı hedeflediklerini kaydetti. Takım kaptanlarından Feyyaz Gözüaçık ise şampiyonluğun kolay olmadığını ancak Gebze'yi en iyi şekilde temsil etmek için yönetim ve oyuncular olarak büyük gayret gösterdiklerini aktardı.",
+          "decision": "publish",
+          "site_published_at": "2026-12-19T14:24:47.219063+00:00"
+        },
+        {
+          "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/universite-ogrencisinin-dersle-baslayan-iyilik-yolculugu-suruyor/1833340",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Üniversite öğrencisinin dersle başlayan iyilik yolculuğu özel bireylerle sürüyor",
+          "summary": "Kastamonu Üniversitesi öğrencisi Betül Alpince sosyal sorumluluk dersi kapsamında özel bireyler için projeler hazırlıyor. İki yıl önce bir serebral palsi hastasına puset alarak bu yola çıkan öğrenci ardından tekerlekli sandalyeler temin etti. Alpince son olarak Engelsiz Yaşam İçin Bir Adım Projesi çerçevesinde beş tekerlekli sandalyeyi derneğe teslim etti. Dernek başkanı ve arkadaşlarıyla birlikte tekerlekli sandalyelerden birini 41 yaşındaki Salih Demir'e ulaştırdılar. Alpince kafe müşterilerinin sponsorluğuyla projelerini büyüttüğünü ve insanları mutlu etmenin kendisini sevindirdiğini belirtti. Dernek başkanı Huriye Boyraz gençlerin bu bilinçle yetişmesinin çok kıymetli olduğunu vurguladı.",
+          "detail_summary": "Kastamonu Üniversitesi İktisadi ve İdari Bilimler Fakültesi İşletme Bölümü dördüncü sınıf öğrencisi Betül Alpince sosyal sorumluluk projeleriyle özel bireylerin hayatına dokunuyor. Yaklaşık iki yıl önce hazırladığı ilk projede on dört yaşındaki bir serebral palsi hastası için engelli puseti alarak süreci başlattı. Alpince bu ilk deneyimin ardından sevgi evlerindeki çocuklar ve diğer engelli bireyler için destek projeleri geliştirmeye devam etti. Son olarak akademik danışmanlığını Doç. Dr. Aykut Şimşek'in üstlendiği Engelsiz Yaşam İçin Bir Adım Projesi'ni hayata geçirdi. Çalıştığı kafeninkilerin de desteğiyle beş tekerlekli sandalye temin eden öğrenci grubu bunları Kastamonu Özel Bireyler ve Aileleri Dayanışma Derneğine teslim etti. Dernek Başkanı Huriye Boyraz ve projeyi yürüten öğrenciler doğuştan fiziksel ve zihinsel engelli kırk bir yaşındaki Salih Demir'i evinde ziyaret ederek sandalyesini verdi. Anne Şerife Demir oğlunun kırılan sandalyesinin yenilenmesinden duyduğu memnuniyeti dile getirerek gençlere teşekkür etti. Alpince bu tür çalışmaları önümüzdeki süreçte de sürdürmek istediğini ifade etti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-19T14:24:47.219063+00:00"
+        },
+        {
+          "title": "Zonguldak'ta otizmli bireylerin dil ve sosyal iletişim becerileri terapiyle desteklenecek",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/zonguldakta-otizmli-bireylerin-dil-ve-sosyal-iletisim-becerileri-terapiyle-desteklenecek/1833339",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Zonguldak'ta otizmli bireylere yönelik dil ve konuşma terapisi başlatıldı",
+          "summary": "Zonguldak'ta otizm spektrum bozukluğu bulunan bireyler için dil ve konuşma terapisi hizmeti hayata geçirildi. Aile ve Sosyal Hizmetler Bakanlığının projesi kapsamında Zonguldak pilot il olarak belirlendi. Terapi hizmeti, cuma günleri Aile ve Sosyal Hizmetler İl Müdürlüğü binasında veriliyor. Projeyle otizmli bireylerin dil, konuşma ve sosyal iletişim becerilerinin desteklenmesi amaçlanıyor. Kentte yürütülen çalışmalar doğrultusunda evde bakım hizmetinden yararlanan 322 aileyle görüşmeler yapıldı. Belirlenen 60 aile ve proje yürütücüsü danışmanlar eşliğinde çalışmalar sürdürülüyor. Ayrıca 13 yaş üstü otizmli bireyler çeşitli kurs programlarından da yararlanabiliyor.",
+          "detail_summary": "Zonguldak'ta otizm spektrum bozukluğu olan bireylere yönelik dil ve konuşma terapisi hizmeti sunulmaya başlandı. Aile ve Sosyal Hizmetler Bakanlığı Engelli ve Yaşlı Hizmetleri Genel Müdürlüğünün projesi kapsamında Zonguldak pilot il seçildi. Uygulama ile otizmli bireylerin ihtiyaçlarına göre dil, konuşma ve sosyal iletişim becerilerinin desteklenmesi hedefleniyor. Terapi hizmetleri her cuma Aile ve Sosyal Hizmetler İl Müdürlüğü hizmet binasında gerçekleştiriliyor. Saha taramalarında kentte 765 otizmli birey olduğu tespit edilirken, evde bakım hizmetinden yararlanan 322 aileye ulaşıldı. Proje kapsamında 17 danışmanın rehberliğinde belirlenen 60 aileyle aktif çalışmalar yürütülüyor. Bunun yanı sıra 13 yaş üstü otizmli bireyler Gündüz Bakım, Rehabilitasyon ve Aile Danışma Merkezinde açılan kurslara katılabiliyor. Merkezde çarşamba ve perşembe günleri masa tenisi, müzik, enstrüman, resim ve çiçekçilik kurs programları düzenleniyor. Aileler çocukları bu programlardan faydalandığı sırada bireysel ve aile danışmanlığı hizmeti de alabiliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-19T14:24:47.219063+00:00"
+        },
+        {
+          "title": "CART hücre tedavisi 15 kanser hastasına umut oldu",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/car-t-hucre-tedavisi-15-kanser-hastasina-umut-oldu-967161.html",
+          "published_at": "2026-12-19T09:27:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Türkiye'nin İlk Akredite Hücre Merkezinde CAR-T Tedavisiyle 15 Hastaya Umut Olundu",
+          "summary": "Türkiye'nin kamuda kurulan ilk akredite hücre merkezinde bu yıl 15 kan kanseri hastasına CAR-T hücre tedavisi başarıyla uygulandı. TÜSEB ile Etlik Şehir Hastanesi iş birliğinde kurulan merkez, ileri teknoloji tedavilerin yurt içinde sunulmasını sağlıyor. Prof. Dr. Ümit Kervan, hastaların daha önce yurt dışına gitmek zorunda kaldığını ve tedavinin artık Türk hekimlerce gerçekleştirildiğini belirtti. Merkezde ayrıca kronik hastalıklar ve solid organ kanserleri için de yeni tedavi çalışmalarına başlandığı açıklandı. Yaklaşık 500 metrekarelik alanda kurulan merkezde mitokondri temelli hücre tedavileri de uygulanmaya başlandı. Uluslararası standartlarda hizmet veren merkeze dünyanın farklı ülkelerinden iş birliği teklifleri ve ziyaretler geliyor.",
+          "detail_summary": "Türkiye Sağlık Enstitüleri Başkanı Prof. Dr. Ümit Kervan, Etlik Şehir Hastanesi bünyesindeki hücre merkezinde yaptığı açıklamada, bu yıl 15 kan kanseri hastasına CAR-T hücre tedavisinin başarıyla uygulandığını bildirdi. TÜSEB ile hastane arasında imzalanan protokol kapsamında kurulan yaklaşık 500 metrekarelik merkez, 10 özel oda ve 70'e yakın ileri teknoloji cihazla faaliyet gösteriyor. Hasta kendi kanından alınan hücrelerin özel işlemlerden geçirilmesi esasına dayanan tedaviyle, kanser hücrelerinin hedef alınması ve hastalığın tekrarlama olasılığının azaltılması amaçlanıyor. Kan kanserinde başlatılan bu yöntemin akciğer ve pankreas gibi solid organ kanserleri ile kronik hastalıkların tedavisinde de uygulanabilmesi için çalışmalar başlatıldı. Ayrıca merkezde, uzun süre hastanede kalan hastalarda gelişen yaralar ve damar yetmezliğine bağlı yaraların iyileşmesine yönelik mitokondri temelli hücre tedavileri de iki hastada uygulandı. Yurt dışında yüksek maliyetlerle yapılan tedavilerin Türkiye'de daha uygun koşullarda sunulması, sağlık turizmi açısından da büyük bir potansiyel oluşturuyor. Hollanda, Almanya ve Amerika gibi ülkelerden bilim insanları merkezi ziyaret ederek kendi hücrelerini bu laboratuvarlarda geliştirmek için iş birliği teklifinde bulundu. Etlik Şehir Hastanesi Koordinatör Başhekimi Mustafa Sırrı Kotanoğlu, sağlık çalışanlarının yalnızca hizmet sunmadığını, aynı zamanda dirençli enfeksiyonlar için bakteriyofaj üretimi gibi yeni ürünler geliştirdiğini ifade etti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-19T14:24:47.219063+00:00"
+        }
+      ]
     }
   ],
   "system_incidents": [
