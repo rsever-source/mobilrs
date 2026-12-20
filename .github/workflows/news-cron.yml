@@ -52,6 +52,7 @@ jobs:
       - name: Haberleri Gemini ile güncelle
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GIB_PROXY_URL: https://engelli.me/internal/news/gib-page
           GEMINI_MODEL: gemini-3.5-flash-lite
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -210,6 +211,9 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: GİB kaynağını test et (Gemini yok, dosya yazımı yok)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GIB_PROXY_URL: https://engelli.me/internal/news/gib-page
         run: |
           python - <<'PY'
           import hashlib, json, os
