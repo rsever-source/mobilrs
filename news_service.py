@@ -1,4 +1,6 @@
+import base64
 import hashlib
+import hmac
 import io
 import json
 import os
@@ -865,6 +867,63 @@ def _gib_datetime(value):
     return parsed.astimezone(timezone.utc).isoformat()
 
 
+def _gib_post(source, params):
+    """Use the authenticated Cloud Run egress route when configured."""
+    proxy_url = os.environ.get("GIB_PROXY_URL", "").strip()
+    if not proxy_url:
+        return _SESSION.post(
+            source["url"], json=source.get("body", {}), params=params,
+            headers={"Content-Type": "application/json"}, timeout=TIMEOUT,
+        )
+
+    secret = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not secret:
+        raise RuntimeError("GİB proxy için GEMINI_API_KEY bulunamadı.")
+    page = int(params.get("page", 0))
+    request_body = json.dumps(
+        {"page": page}, separators=(",", ":"), ensure_ascii=True
+    ).encode("utf-8")
+    timestamp = str(int(time.time()))
+    signature = hmac.new(
+        secret.encode("utf-8"),
+        timestamp.encode("ascii") + b"." + request_body,
+        hashlib.sha256,
+    ).hexdigest()
+    proxy_response = _SESSION.post(
+        proxy_url,
+        data=request_body,
+        headers={
+            "Content-Type": "application/json",
+            "X-GIB-Timestamp": timestamp,
+            "X-GIB-Signature": signature,
+        },
+        timeout=(8, 35),
+    )
+    proxy_response.raise_for_status()
+    envelope = proxy_response.json()
+    if not isinstance(envelope, dict):
+        raise ValueError("GİB proxy yanıtı beklenen biçimde değil.")
+    try:
+        status_code = int(envelope["status_code"])
+        body = base64.b64decode(envelope["body_b64"], validate=True)
+        content_type = str(envelope.get("content_type") or "")
+        final_url = str(envelope.get("url") or source["url"])
+    except (KeyError, TypeError, ValueError) as exc:
+        raise ValueError("GİB proxy yanıtı eksik veya geçersiz.") from exc
+    if not 100 <= status_code <= 599:
+        raise ValueError("GİB proxy HTTP durum kodu geçersiz.")
+
+    response = requests.Response()
+    response.status_code = status_code
+    response.headers = requests.structures.CaseInsensitiveDict(
+        {"Content-Type": content_type}
+    )
+    response._content = body
+    response.url = final_url
+    response.encoding = requests.utils.get_encoding_from_headers(response.headers)
+    return response
+
+
 def _gib_api_items(source):
     """GİB Duyuru Arşivi'ni JSON API'sinden oku.
 
@@ -922,10 +981,7 @@ def _gib_api_items(source):
         for attempt in range(1, 4):
             started = time.monotonic()
             try:
-                candidate = _SESSION.post(
-                    source["url"], json=source.get("body", {}), params=params,
-                    headers={"Content-Type": "application/json"}, timeout=TIMEOUT,
-                )
+                candidate = _gib_post(source, params)
             except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
                 elapsed_ms = round((time.monotonic() - started) * 1000)
                 will_retry = attempt < 3
@@ -975,12 +1031,17 @@ def _gib_api_items(source):
                 body_preview = re.sub(
                     r"\s+", " ", str(getattr(candidate, "text", "") or "")
                 )[:200]
-                will_retry = attempt < 3
+                ip_reputation_block = (
+                    "IP Reputation Block" in body_preview
+                    or "zararlı IP'ler listesinde" in body_preview.casefold()
+                )
+                will_retry = attempt < 3 and not ip_reputation_block
                 diagnostic = (
                     f"HTTP {candidate.status_code}; content_type={content_type[:100]}; "
                     f"bytes={len(candidate.content)}; "
                     f"url={getattr(candidate, 'url', source['url'])}; "
-                    f"{exc.__class__.__name__}: {str(exc)[:200]}"
+                    + ("IP Reputation Block; " if ip_reputation_block else "")
+                    + f"{exc.__class__.__name__}: {str(exc)[:200]}"
                 )
                 print(
                     "GİB duyuru yanıtı geçersiz JSON:",
@@ -991,7 +1052,11 @@ def _gib_api_items(source):
                 if will_retry:
                     time.sleep(attempt)
                     continue
-                source_error = f"page {page}: JSON parse {diagnostic}"
+                source_error = (
+                    f"page {page}: GİB IP Reputation Block; {diagnostic}"
+                    if ip_reputation_block
+                    else f"page {page}: JSON parse {diagnostic}"
+                )
                 break
 
             response = candidate

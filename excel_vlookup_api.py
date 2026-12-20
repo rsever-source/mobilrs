@@ -1,4 +1,4 @@
-import asyncio, io, json, os, re, secrets, sys, time, uuid, zipfile
+import asyncio, base64, hashlib, hmac, io, json, os, re, secrets, sys, time, uuid, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
@@ -612,6 +612,93 @@ async def api_news():
             "published_at": item.get("published_at"),
         })
     return JSONResponse({"updated_at": data.get("updated_at"), "items": items})
+
+
+@app.post("/internal/news/gib-page", include_in_schema=False)
+async def internal_news_gib_page(request: Request):
+    # This is a fixed-purpose GİB page fetcher, not a general-purpose proxy.
+    # A short-lived HMAC signed with the existing Gemini secret authenticates
+    # the GitHub Actions caller without sending the secret over the network.
+    await enforce_rate_limit(request, "gib-news-proxy", 12, 300)
+    secret = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not secret:
+        raise HTTPException(503, "GİB kaynak aracısı yapılandırılmamış.")
+
+    raw_body = await request.body()
+    if len(raw_body) > 1024:
+        raise HTTPException(413, "İstek boyutu sınırı aşıldı.")
+
+    timestamp = request.headers.get("X-GIB-Timestamp", "").strip()
+    supplied_signature = request.headers.get("X-GIB-Signature", "").strip().lower()
+    try:
+        timestamp_value = int(timestamp)
+    except (TypeError, ValueError):
+        raise HTTPException(401, "Yetkisiz erişim.")
+    if abs(time.time() - timestamp_value) > 300:
+        raise HTTPException(401, "İstek zaman damgası geçersiz.")
+    expected_signature = hmac.new(
+        secret.encode("utf-8"),
+        timestamp.encode("ascii") + b"." + raw_body,
+        hashlib.sha256,
+    ).hexdigest()
+    if not secrets.compare_digest(supplied_signature, expected_signature):
+        raise HTTPException(401, "Yetkisiz erişim.")
+
+    try:
+        payload = json.loads(raw_body.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        raise HTTPException(400, "İstek biçimi geçersiz.")
+    page = payload.get("page") if isinstance(payload, dict) else None
+    if isinstance(page, bool) or not isinstance(page, int) or page < 0:
+        raise HTTPException(400, "GİB sayfa numarası geçersiz.")
+
+    source_file = Path(__file__).resolve().parent / "news_sources.json"
+    try:
+        sources = json.loads(source_file.read_text(encoding="utf-8"))
+        source = next(item for item in sources if item.get("kind") == "gib_api")
+        pages = int(source.get("pages", 1))
+        if page >= pages:
+            raise HTTPException(400, "GİB sayfa numarası kaynak sınırının dışında.")
+        params = {
+            "preview": "false",
+            "page": page,
+            "size": int(source.get("size", 10)),
+            "sortFieldName": "startdate",
+            "sortType": "DESC",
+        }
+    except HTTPException:
+        raise
+    except Exception:
+        raise HTTPException(503, "GİB kaynak yapılandırması okunamadı.")
+
+    def fetch_gib_page():
+        return requests.post(
+            source["url"],
+            json=source.get("body", {}),
+            params=params,
+            headers={
+                "Content-Type": "application/json",
+                "Accept": "application/json, text/plain, */*",
+                "User-Agent": "Mozilla/5.0 (compatible; EngelliMe-News/1.0; +https://engelli.me)",
+                "Origin": "https://www.gib.gov.tr",
+                "Referer": str(source.get("detail_url") or "https://www.gib.gov.tr/"),
+                "X-Requested-With": "XMLHttpRequest",
+            },
+            timeout=(8, 20),
+        )
+
+    try:
+        upstream = await asyncio.to_thread(fetch_gib_page)
+    except requests.RequestException as exc:
+        raise HTTPException(
+            502, "GİB API bağlantısı başarısız: " + type(exc).__name__
+        )
+    return JSONResponse({
+        "status_code": upstream.status_code,
+        "content_type": upstream.headers.get("Content-Type", ""),
+        "url": upstream.url,
+        "body_b64": base64.b64encode(upstream.content).decode("ascii"),
+    })
 
 
 @app.get("/arac1", response_class=HTMLResponse)
