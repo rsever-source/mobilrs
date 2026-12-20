@@ -631,6 +631,15 @@ class GibApiRetryTests(unittest.TestCase):
         self.assertEqual(calls, 1)
         self.assertIn("HTTP 400", diagnostic["error"])
 
+    def test_ip_reputation_block_stops_retrying_immediately(self):
+        blocked = FakeGibResponse(
+            json_error=ValueError("Expecting value: line 1 column 1 (char 0)"),
+            text="<title>IP Reputation Block</title>",
+        )
+        _, calls, diagnostic = self._run([blocked])
+        self.assertEqual(calls, 1)
+        self.assertIn("IP Reputation Block", diagnostic["error"])
+
     def test_empty_or_invalid_json_retries_then_success(self):
         invalid = FakeGibResponse(
             json_error=ValueError("Expecting value: line 1 column 1 (char 0)")
