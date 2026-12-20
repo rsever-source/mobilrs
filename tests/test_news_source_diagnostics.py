@@ -585,6 +585,19 @@ class FakeGibResponse:
         return self._payload
 
 
+class FakeProxyEnvelopeResponse:
+    status_code = 200
+
+    def __init__(self, envelope):
+        self._envelope = envelope
+
+    def raise_for_status(self):
+        return None
+
+    def json(self):
+        return self._envelope
+
+
 class GibApiRetryTests(unittest.TestCase):
     def setUp(self):
         ns._GIB_SOURCE_DIAGNOSTICS.clear()
@@ -606,6 +619,38 @@ class GibApiRetryTests(unittest.TestCase):
              patch.object(ns._SESSION, "post", side_effect=outcomes) as post:
             items = ns._gib_api_items(self.source)
         return items, post.call_count, ns._GIB_SOURCE_DIAGNOSTICS["Test GIB"]
+
+    def test_cloud_run_gib_proxy_uses_short_lived_hmac_and_restores_response(self):
+        import base64
+
+        raw_body = b'{"resultContainer":{"content":[]}}'
+        proxy = FakeProxyEnvelopeResponse({
+            "status_code": 200,
+            "content_type": "application/json",
+            "url": self.source["url"] + "?page=0",
+            "body_b64": base64.b64encode(raw_body).decode("ascii"),
+        })
+        proxy_url = "https://engelli.me/internal/news/gib-page"
+        secret = "test-gemini-secret"
+        with patch.dict(ns.os.environ, {
+            "GIB_PROXY_URL": proxy_url,
+            "GEMINI_API_KEY": secret,
+        }), patch.object(ns._SESSION, "post", return_value=proxy) as post:
+            response = ns._gib_post(self.source, {"page": 0})
+
+        call = post.call_args
+        self.assertEqual(call.args[0], proxy_url)
+        timestamp = call.kwargs["headers"]["X-GIB-Timestamp"]
+        signed_body = call.kwargs["data"]
+        expected = ns.hmac.new(
+            secret.encode("utf-8"),
+            timestamp.encode("ascii") + b"." + signed_body,
+            ns.hashlib.sha256,
+        ).hexdigest()
+        self.assertEqual(call.kwargs["headers"]["X-GIB-Signature"], expected)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, raw_body)
+        self.assertEqual(response.json(), {"resultContainer": {"content": []}})
 
     def test_timeout_then_success_retries_once(self):
         response = FakeGibResponse()
