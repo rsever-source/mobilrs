@@ -2,224 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-14T14:35:55.558725+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 11,
-          "parsed_items": 11,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 1,
-          "new_candidates_for_gemini": 1,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 500,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 17,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 20,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 461,
-          "accepted_as_candidate": 2
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "14.12.2026 Öğrencilere ulaşım desteğinin üst sınırı 2027’de tek yön için 3 bin liraya yükseliyor Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/ogrencilere-ulasim-desteginin-ust-siniri-2027de-tek-yon-icin-3-bin-liraya-yukseliyor/",
-          "published_at": "2026-12-14T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Öğrencilere ulaşım desteğinin üst sınırı 2027'de 3 bin liraya yükseliyor",
-          "summary": "Aile ve Sosyal Hizmetler Bakanlığı öğrencilere yönelik şehirler arası ulaşım desteğini artırdı. Sosyal yardım alan hanelerdeki farklı ilde eğitim gören öğrencilere destek sağlanıyor. Ulaşım desteğinin üst sınırı 2027 yılı itibarıyla tek yön için 3 bin liraya çıkarıldı. Program kapsamında yılda iki gidiş ve iki dönüş olmak üzere dört yolculuk karşılanıyor. Başvurular Sosyal Yardımlaşma ve Dayanışma Vakıflarına yapılıyor.",
-          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, sosyal yardım alan hanelerde yaşayan ve ailesinin ikamet ettiği ilden farklı bir ilde eğitim gören öğrencilere yönelik şehirler arası ulaşım desteğinin artırıldığını açıkladı. 2022 yılında hayata geçirilen Ulaşım Giderleri Destek Programı 2026-2027 eğitim öğretim yılında da kesintisiz olarak sürdürülüyor. İlköğrenim, ortaöğrenim ve yükseköğrenim öğrencilerinin yararlandığı program çerçevesinde yılda iki gidiş ve iki dönüş olmak üzere toplam dört yolculuk için destek veriliyor. 2027 yılı itibarıyla söz konusu destek tutarının üst sınırı tek yön için 1.900 liradan 3 bin liraya yükseltildi. Bugüne kadar yaklaşık 170 bin öğrencinin yararlandığı bu program için Sosyal Yardımlaşma ve Dayanışma Vakıflarına 335 milyon liranın üzerinde kaynak aktarıldı. Öğrenciler veya aileleri destekten faydalanmak için ikamet ettikleri yerdeki Sosyal Yardımlaşma ve Dayanışma Vakıflarına başvuru yapabiliyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-14T14:35:55.558725+00:00"
-        },
-        {
-          "title": "12129 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
-          "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19760_12129_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi",
-          "published_at": "2026-12-14T06:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, bira ürünlerine yönelik ÖTV ve asgari maktu vergi düzenlemesini içermekte olup engelli bireylerin hakları, bakımı veya araç ÖTV durumuyla doğrudan bir ilgisi bulunmamaktadır",
-          "reject_label": "Engellilikle ilgisiz",
-          "generated_title": "12129 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-14T22:53:29.622248+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [
@@ -6763,6 +6545,317 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-21T15:52:35.198676+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 2,
+          "in_7_day_window": 1,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 17,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 28,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 449,
+          "accepted_as_candidate": 7
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Halep'te özel gereksinimli bireylerden oluşan korodan Noel müzik dinletisi",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/halepte-ozel-gereksinimli-bireylerden-olusan-korodan-noel-muzik-dinletisi/1833355",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Halep'te özel gereksinimli bireylerden oluşan korodan Noel dinletisi",
+          "summary": "Suriye'nin Halep kentinde özel gereksinimli bireylerin yer aldığı Athar Korosu Noel müzik dinletisi düzenledi. Süryani Ortodoks Metropolitliği iş birliğiyle gerçekleştirilen etkinlikte farklı korolar sahne aldı. Metropolit Mor Boutros Kassis etkinliğin dünyaya barış ve sevgi mesajı taşıdığını belirtti. Orkestra şefi Gaby Chabo topluluk için özel ilahiler hazırlandığını ifade etti. Korolar Sorumlusu Hatun Haçikyan özel gereksinimli bireylerin sahneyi diğer katılımcılarla paylaştığını söyledi.",
+          "detail_summary": "Suriye'nin Halep kentinde, özel gereksinimli bireylerden oluşan Athar Korosu'nun da yer aldığı \"Sevginin Doğuşu... Bir İz\" başlıklı Noel müzik dinletisi gerçekleştirildi. Süryani Ortodoks Metropolitliği, Süryani Müzik Komitesi ve Mor Efram Süryani Katedrali iş birliğiyle Villat semtindeki Dar el-Tarbiyah Sahnesi'nde düzenlenen etkinlik Metropolit Mor Boutros Kassis'in himayesinde yapıldı. Gecede ilk kez sahneye çıkan özel gereksinimli bireylerden oluşan Eser Korosu'nun yanı sıra Maestro Gaby Chabo yönetimindeki Mor Efram Filizleri ve Kutsal Ruh Kitabası koroları da sahne aldı. Metropolit Kassis, Eser Korosu'nun ilk performansının beklentilerin ötesinde etkileyici olduğunu ve Halep'ten dünyaya barış mesajı taşındığını söyledi. Orkestra şefi Şabi koro fikrinin yaklaşık iki yıl önce ortaya çıktığını ve özel ilahiler hazırladıklarını anlattı. Korolar Sorumlusu Hatun Haçikyan da özel gereksinimli bireylerle dört aydır çalıştıklarını ve bu kişilerin diğer katılımcılarla aynı sahneyi paylaştığını belirtti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-21T15:52:35.198676+00:00"
+        },
+        {
+          "title": "22 ilde uyuşturucu operasyonu: 137 tutuklama",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/22-ilde-uyusturucu-operasyonu-137-tutuklama-967313.html",
+          "published_at": "2026-12-21T08:41:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel güvenlik ve asayiş operasyonlarına ilişkin olup engelli bireylerin hakları, bakımı veya hizmetleriyle doğrudan bir ilgisi bulunmamaktadır.",
+          "reject_label": "Genel güvenlik",
+          "generated_title": "22 İlde Uyuşturucu Operasyonu: 137 Tutuklama",
+          "summary": "İçişleri Bakanlığı koordinesinde 22 ilde jandarma ekipleri tarafından uyuşturucu operasyonları düzenlendi. Operasyonlar kapsamında çok sayıda şüpheli gözaltına alınırken, adliyeye sevk edilenlerden 137 kişi tutuklandı. Güvenlik güçlerinin gerçekleştirdiği baskınlarda önemli miktarda uyuşturucu madde ve hap ele geçirildi. Şüphelilerin yasa dışı ekim yaparak uyuşturucu üretimi sağladığı ve organize şekilde ticaret yürüttüğü belirlendi. Yetkililer sokak satıcıları ve imalatçılara yönelik mücadelenin kararlılıkla süreceğini vurguladı.",
+          "detail_summary": "İçişleri Bakanlığı, 22 ilde jandarma ekiplerince gerçekleştirilen kapsamlı uyuşturucu operasyonlarının sonuçlarını kamuoyuyla paylaştı. Jandarma Genel Komutanlığı Narkotik Suçlarla Mücadele Daire Başkanlığı ile Cumhuriyet Başsavcılıkları koordinesinde yürütülen çalışmalarda 924 narkotik ve asayiş ekibi görev aldı. Toplam 4 bin 620 personelin yanı sıra analiz ve takip timlerinin de katıldığı operasyonlarda 207 şüpheli yakalandı. Şüphelilerden 137'si çıkarıldıkları mahkemece tutuklanırken, 70 kişi hakkında adli kontrol hükümleri uygulandı. Gerçekleştirilen aramalarda 869 kilogram uyuşturucu madde ile 249 bin 745 adet uyuşturucu hap ele geçirildi. Ayrıca çok sayıda kök kenevir ve skunk bitkisi imha edildi. Zanlıların yasa dışı kenevir ekimi yaparak uyuşturucu üretimine kaynak sağladığı ve ticareti organize şekilde yürüttüğü tespit edildi. Şüphelilerin sosyal medya ve mesajlaşma uygulamaları üzerinden de uyuşturucu satışı yaptığı belirlendi.",
+          "decision": "reject"
+        },
+        {
+          "title": "250 kiloya ulaşan Ramazan İzgi, 1,5 ayda 57 kilo vererek yeniden yürümeye başladı",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi-967334.html",
+          "published_at": "2026-12-21T10:38:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, genel sağlık ve obezite tedavisiyle ilgili olup doğrudan engelli bireyleri veya engellilik haklarını ilgilendiren bir bağlam taşımamaktadır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "250 kiloya ulaşan Ramazan İzgi, 1,5 ayda 57 kilo vererek yeniden yürümeye başladı",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "Türkiye'nin ilk proton tedavi cihazı 2027'de hizmet verecek",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek-967315.html",
+          "published_at": "2026-12-21T08:46:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Türkiye'nin ilk proton tedavi cihazı 2027'de hizmet vermeye başlayacak",
+          "summary": "Sağlık Bakanı Kemal Memişoğlu, Türkiye'nin ilk proton tedavi cihazının Başakşehir Çam ve Sakura Şehir Hastanesi'ne yerleştirildiğini duyurdu. Cihazın test sürecinin ardından 2027 yılının ortalarında çocuk kanser hastalarının tedavisinde kullanılmaya başlanması planlanıyor. Özellikle çocuk tümörlerinde ve kritik organlara yakın vakalarda sağlıklı dokuları koruyan bu ileri teknoloji, Türkiye'de ilk kez uygulanacak. Bakan Memişoğlu, Ankara başta olmak üzere bu tür tedavi yöntemlerinin ülkenin farklı şehirlerinde yaygınlaştırılacağını belirtti. Türkiye genelinde hücre tedavileri ve biyolojik yöntemler gibi ileri sağlık hizmetlerinin kapasitesi de artırılıyor.",
+          "detail_summary": "Sağlık Bakanı Kemal Memişoğlu, kanser tedavisinde kullanılacak Türkiye'nin ilk proton tedavi cihazına ilişkin önemli açıklamalarda bulundu. İstanbul'daki Başakşehir Çam ve Sakura Şehir Hastanesi'ne yerleştirilen cihazın test çalışmalarına başlanacağı açıklandı. Proton tedavi sisteminin 2027 yılının ortalarına doğru çocuklara yönelik kanser ışın tedavisinde hizmet vermeye başlaması öngörülüyor. Bu özel ışın cihazı, proton demetlerini doğrudan tümörlü bölgeye yönlendirerek hassas bir doz dağılımı sağlıyor. Uygulama özellikle beyin, omurilik ve çocukluk çağı kanserlerinde sağlıklı dokuların korunmasına ve yan etkilerin azaltılmasına katkı sunuyor. Bakan Memişoğlu, bu tür ileri teknoloji tedavilerin Ankara gibi farklı merkezlerde de planlandığını ifade etti. Ayrıca Etlik Şehir Hastanesi ve Antalya gibi merkezlerde kan kanserleri için CAR-T gibi ileri hücre tedavilerinin de başarıyla uygulandığı bildirildi.",
+          "decision": "publish",
+          "site_published_at": "2026-12-21T15:52:35.198676+00:00"
+        },
+        {
+          "title": "19.12.2026 Bakan Göktaş, Bursa'da Sosyal Belediyecilik Destekleri Tanıtım Programı'nda konuştu: Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri",
+          "url": "https://www.aile.gov.tr/eyhgm/haberler/bakan-goktas-bursada-sosyal-belediyecilik-destekleri-tanitim-programinda-konustu/",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Bursa'da Yeni Engelsiz Yaşam ve Destek Merkezleri Hayata Geçiriliyor",
+          "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'da düzenlenen Sosyal Belediyecilik Destekleri Tanıtım Programı'na katıldı. Bakan Göktaş, Bursa'da bu yıl 13 bin 916 aileye Evde Bakım Yardımı kapsamında 2,3 milyar lira ödeme yapıldığını açıkladı. Bursa'ya 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin kazandırılacağını duyurdu. Ayrıca engelli çocukların ailelerine ameliyat veya seyahatlerinde destek olmak amacıyla Nefes Merkezi projesinin hayata geçirileceğini belirtti. Program kapsamında açılışları yapılan tesisler ve yeni sosyal hizmet yatırımlarıyla vatandaşlara sunulan imkanların artırılması hedefleniyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'daki Merinos Atatürk Kongre ve Kültür Merkezi'nde gerçekleştirilen Sosyal Belediyecilik Destekleri Tanıtım Programı'nda önemli açıklamalarda bulundu. Bakan Göktaş, Bursa'da bu yıl içerisinde 13 bin 916 aileye toplam 2,3 milyar lira Evde Bakım Yardımı ödendiğini bildirdi. Bursa'da engelli ve yaşlı bireylerin sosyal hayata katılımını güçlendirmek amacıyla yeni yatırımların hayata geçirileceği ifade edildi. Bu kapsamda 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin hizmete açılacağı müjdesi verildi. Bakanlık tarafından Türkiye genelinde başlatılan Nefes Merkezi modelinin Bursa'ya da kazandırılacağı kaydedildi. Nefes Merkezi sayesinde engelli bireylerin aileleri, ameliyat veya şehir dışı seyahatleri gibi durumlarda çocuklarını tamamen ücretsiz bir biçimde kuruma emanet edebilecek. Programda ayrıca Bursa'nın 12. Sosyal Hizmet Merkezi ile 2. Şiddet Önleme ve İzleme Merkezi'nin de hizmete sunulacağı açıklandı. Kestel ilçesinde gerçekleştirilen Sağlıklı Hayat Merkezi açılış törenine de katılan Göktaş, koruyucu sağlık ve sosyal hizmetlerin ortak yürütüldüğünü vurguladı.",
+          "decision": "publish",
+          "site_published_at": "2026-12-21T15:52:35.198676+00:00"
+        },
+        {
+          "title": "21.12.2026 Aile ve Gençlik Fonu kapsamında yeni yuva kuran 9 bin 138 genç için Aralık ayında 1 milyar 42 milyon lira ödeme yapıldı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/aile-ve-genclik-fonu-kapsaminda-yeni-yuva-kuran-9-bin-138-genc-icin-aralik-ayinda-1-milyar-42-milyon-lira-odeme-yapildi/",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, genel gençlik ve evlilik destekleri ile Aile ve Gençlik Fonu ödemelerini konu almakta olup, engelli bireylere yönelik doğrudan bir hüküm veya etki taşımamaktadır.",
+          "reject_label": "Kapsam dışı",
+          "generated_title": "Aile ve Gençlik Fonu Kapsamında Yeni Ödemeler Gerçekleştirildi",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı tarafından yürütülen Aile ve Gençlik Fonu kapsamında Aralık ayında 9 bin 138 genç çiftin hesabına 1 milyar 42 milyon lira ödeme aktarıldı. Bakan Mahinur Özdemir Göktaş, fonun gençlerin evlilik süreçlerini desteklemek amacıyla kurulduğunu ve Türkiye geneline yayıldığını belirtti. Proje kapsamında çiftlere uygun vadeli sıfır faizli kredi imkânı sunulurken çocuk sahibi olan ailelere borç silme ve erteleme kolaylıkları sağlanıyor. Başvurular e-Devlet ve bakanlık internet sitesi üzerinden alınmaya devam ediyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı tarafından hayata geçirilen Aile ve Gençlik Fonu, yeni yuva kuran genç çiftleri desteklemeyi sürdürüyor. Bakan Mahinur Özdemir Göktaş, Aralık ayı içerisinde 9 bin 138 genç için toplam 1 milyar 42 milyon lira tutarında ödeme yapıldığını açıkladı. Türkiye'nin yer altı zenginliklerinden elde edilen gelirlerle finanse edilen fon, evlilik yolundaki gençlere sıfır faizli kredi desteği sağlıyor. Fondan yararlanmak isteyen çiftlerin yaş ve gelir kriterleri doğrultusunda başvurular e-Devlet üzerinden alınırken, proje 81 ilde yürütülüyor. Çocuk sahibi olan çiftlere yönelik sunulan destekler arasında belirli sürelerle borç erteleme ve taksit hibe etme imkânları da yer alıyor.",
+          "decision": "reject"
+        },
+        {
+          "title": "19.12.2026 Bakan Göktaş, Bursa'da Sosyal Belediyecilik Destekleri Tanıtım Programı'nda konuştu: Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/bakan-goktas-bursada-sosyal-belediyecilik-destekleri-tanitim-programinda-konustu/",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Bakan Göktaş'tan Bursa'ya Yeni Engelli ve Yaşlı Yatırımı Müjdesi",
+          "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'da düzenlenen programda engelli vatandaşlar ve aileleri için yeni sosyal hizmet yatırımlarının müjdesini verdi. Bursa'da bu yıl 13 bin 916 aileye Evde Bakım Yardımı kapsamında 2,3 milyar lira ödeme yapıldığını belirten Göktaş, 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin açılacağını duyurdu. Ayrıca engelli çocukların ailelerine ameliyat veya seyahatlerinde destek olmak amacıyla Nefes Merkezi projesinin hayata geçirileceğini açıkladı.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'da gerçekleştirilen Sosyal Belediyecilik Destekleri Tanıtım Programı'nda önemli açıklamalarda bulundu. Bakan Göktaş, Bursa'da bu yıl 13 bin 916 aileye Evde Bakım Yardımı çerçevesinde toplam 2,3 milyar lira ödeme yapıldığını ifade etti. Bursa'ya 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin kazandırılacağı müjdesi verildi. Program kapsamında duyurulan Nefes Merkezi projesi ile engelli çocuk sahibi ailelerin ameliyat veya şehir dışı seyahatlerinde çocuklarını geçici ve ücretsiz olarak kuruma bırakabilmesi sağlanacak. Kentte ayrıca Bursa'nın 12. Sosyal Hizmet Merkezi, 2. Şiddet Önleme ve İzleme Merkezi ile 241 yatak kapasiteli Ali Osman Sönmez Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi'nin hizmete açılacağı belirtildi. Bakan Göktaş, engelli bireylerin aktif ve sosyal yaşamlarını güçlendirmek amacıyla merkez ve ilçelerde farklı ölçeklerde mola evleri ile aktif yaşam merkezlerinin kurulacağını kaydetti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-21T15:52:35.198676+00:00"
+        }
+      ]
     }
   ],
   "system_incidents": [
