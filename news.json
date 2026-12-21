@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T05:57:12.771392+00:00",
+  "updated_at": "2026-12-21T15:52:35.198676+00:00",
   "items": [
+    {
+      "id": "5f877c4bc847bc55454a",
+      "title": "Türkiye'nin ilk proton tedavi cihazı 2027'de hizmet vermeye başlayacak",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, Türkiye'nin ilk proton tedavi cihazının Başakşehir Çam ve Sakura Şehir Hastanesi'ne yerleştirildiğini duyurdu. Cihazın test sürecinin ardından 2027 yılının ortalarında çocuk kanser hastalarının tedavisinde kullanılmaya başlanması planlanıyor. Özellikle çocuk tümörlerinde ve kritik organlara yakın vakalarda sağlıklı dokuları koruyan bu ileri teknoloji, Türkiye'de ilk kez uygulanacak. Bakan Memişoğlu, Ankara başta olmak üzere bu tür tedavi yöntemlerinin ülkenin farklı şehirlerinde yaygınlaştırılacağını belirtti. Türkiye genelinde hücre tedavileri ve biyolojik yöntemler gibi ileri sağlık hizmetlerinin kapasitesi de artırılıyor.",
+      "detail_summary": "Sağlık Bakanı Kemal Memişoğlu, kanser tedavisinde kullanılacak Türkiye'nin ilk proton tedavi cihazına ilişkin önemli açıklamalarda bulundu. İstanbul'daki Başakşehir Çam ve Sakura Şehir Hastanesi'ne yerleştirilen cihazın test çalışmalarına başlanacağı açıklandı. Proton tedavi sisteminin 2027 yılının ortalarına doğru çocuklara yönelik kanser ışın tedavisinde hizmet vermeye başlaması öngörülüyor. Bu özel ışın cihazı, proton demetlerini doğrudan tümörlü bölgeye yönlendirerek hassas bir doz dağılımı sağlıyor. Uygulama özellikle beyin, omurilik ve çocukluk çağı kanserlerinde sağlıklı dokuların korunmasına ve yan etkilerin azaltılmasına katkı sunuyor. Bakan Memişoğlu, bu tür ileri teknoloji tedavilerin Ankara gibi farklı merkezlerde de planlandığını ifade etti. Ayrıca Etlik Şehir Hastanesi ve Antalya gibi merkezlerde kan kanserleri için CAR-T gibi ileri hücre tedavilerinin de başarıyla uygulandığı bildirildi.",
+      "source": "TRT Haber – Sağlık",
+      "url": "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek-967315.html",
+      "published_at": "2026-12-21T08:46:00+00:00",
+      "created_at": "2026-12-21T15:52:35.198676+00:00"
+    },
+    {
+      "id": "191a82f158a7950a24f9",
+      "title": "Halep'te özel gereksinimli bireylerden oluşan korodan Noel dinletisi",
+      "summary": "Suriye'nin Halep kentinde özel gereksinimli bireylerin yer aldığı Athar Korosu Noel müzik dinletisi düzenledi. Süryani Ortodoks Metropolitliği iş birliğiyle gerçekleştirilen etkinlikte farklı korolar sahne aldı. Metropolit Mor Boutros Kassis etkinliğin dünyaya barış ve sevgi mesajı taşıdığını belirtti. Orkestra şefi Gaby Chabo topluluk için özel ilahiler hazırlandığını ifade etti. Korolar Sorumlusu Hatun Haçikyan özel gereksinimli bireylerin sahneyi diğer katılımcılarla paylaştığını söyledi.",
+      "detail_summary": "Suriye'nin Halep kentinde, özel gereksinimli bireylerden oluşan Athar Korosu'nun da yer aldığı \"Sevginin Doğuşu... Bir İz\" başlıklı Noel müzik dinletisi gerçekleştirildi. Süryani Ortodoks Metropolitliği, Süryani Müzik Komitesi ve Mor Efram Süryani Katedrali iş birliğiyle Villat semtindeki Dar el-Tarbiyah Sahnesi'nde düzenlenen etkinlik Metropolit Mor Boutros Kassis'in himayesinde yapıldı. Gecede ilk kez sahneye çıkan özel gereksinimli bireylerden oluşan Eser Korosu'nun yanı sıra Maestro Gaby Chabo yönetimindeki Mor Efram Filizleri ve Kutsal Ruh Kitabası koroları da sahne aldı. Metropolit Kassis, Eser Korosu'nun ilk performansının beklentilerin ötesinde etkileyici olduğunu ve Halep'ten dünyaya barış mesajı taşındığını söyledi. Orkestra şefi Şabi koro fikrinin yaklaşık iki yıl önce ortaya çıktığını ve özel ilahiler hazırladıklarını anlattı. Korolar Sorumlusu Hatun Haçikyan da özel gereksinimli bireylerle dört aydır çalıştıklarını ve bu kişilerin diğer katılımcılarla aynı sahneyi paylaştığını belirtti.",
+      "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+      "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/halepte-ozel-gereksinimli-bireylerden-olusan-korodan-noel-muzik-dinletisi/1833355",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "created_at": "2026-12-21T15:52:35.198676+00:00"
+    },
     {
       "id": "c49400b8a35532dfd8c7",
       "title": "Gazzeli Emel Bebek İstanbul'da Ameliyat Olacak",
@@ -20,6 +40,26 @@
       "url": "https://www.trthaber.com/haber/saglik/car-t-hucre-tedavisi-15-kanser-hastasina-umut-oldu-967161.html",
       "published_at": "2026-12-19T09:27:00+00:00",
       "created_at": "2026-12-19T14:24:47.219063+00:00"
+    },
+    {
+      "id": "40d5312a7c81915ea41a",
+      "title": "Bursa'da Yeni Engelsiz Yaşam ve Destek Merkezleri Hayata Geçiriliyor",
+      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'da düzenlenen Sosyal Belediyecilik Destekleri Tanıtım Programı'na katıldı. Bakan Göktaş, Bursa'da bu yıl 13 bin 916 aileye Evde Bakım Yardımı kapsamında 2,3 milyar lira ödeme yapıldığını açıkladı. Bursa'ya 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin kazandırılacağını duyurdu. Ayrıca engelli çocukların ailelerine ameliyat veya seyahatlerinde destek olmak amacıyla Nefes Merkezi projesinin hayata geçirileceğini belirtti. Program kapsamında açılışları yapılan tesisler ve yeni sosyal hizmet yatırımlarıyla vatandaşlara sunulan imkanların artırılması hedefleniyor.",
+      "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'daki Merinos Atatürk Kongre ve Kültür Merkezi'nde gerçekleştirilen Sosyal Belediyecilik Destekleri Tanıtım Programı'nda önemli açıklamalarda bulundu. Bakan Göktaş, Bursa'da bu yıl içerisinde 13 bin 916 aileye toplam 2,3 milyar lira Evde Bakım Yardımı ödendiğini bildirdi. Bursa'da engelli ve yaşlı bireylerin sosyal hayata katılımını güçlendirmek amacıyla yeni yatırımların hayata geçirileceği ifade edildi. Bu kapsamda 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin hizmete açılacağı müjdesi verildi. Bakanlık tarafından Türkiye genelinde başlatılan Nefes Merkezi modelinin Bursa'ya da kazandırılacağı kaydedildi. Nefes Merkezi sayesinde engelli bireylerin aileleri, ameliyat veya şehir dışı seyahatleri gibi durumlarda çocuklarını tamamen ücretsiz bir biçimde kuruma emanet edebilecek. Programda ayrıca Bursa'nın 12. Sosyal Hizmet Merkezi ile 2. Şiddet Önleme ve İzleme Merkezi'nin de hizmete sunulacağı açıklandı. Kestel ilçesinde gerçekleştirilen Sağlıklı Hayat Merkezi açılış törenine de katılan Göktaş, koruyucu sağlık ve sosyal hizmetlerin ortak yürütüldüğünü vurguladı.",
+      "source": "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri",
+      "url": "https://www.aile.gov.tr/eyhgm/haberler/bakan-goktas-bursada-sosyal-belediyecilik-destekleri-tanitim-programinda-konustu/",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "created_at": "2026-12-21T15:52:35.198676+00:00"
+    },
+    {
+      "id": "5bfd2bd642c0c848ec58",
+      "title": "Bakan Göktaş'tan Bursa'ya Yeni Engelli ve Yaşlı Yatırımı Müjdesi",
+      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'da düzenlenen programda engelli vatandaşlar ve aileleri için yeni sosyal hizmet yatırımlarının müjdesini verdi. Bursa'da bu yıl 13 bin 916 aileye Evde Bakım Yardımı kapsamında 2,3 milyar lira ödeme yapıldığını belirten Göktaş, 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin açılacağını duyurdu. Ayrıca engelli çocukların ailelerine ameliyat veya seyahatlerinde destek olmak amacıyla Nefes Merkezi projesinin hayata geçirileceğini açıkladı.",
+      "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Bursa'da gerçekleştirilen Sosyal Belediyecilik Destekleri Tanıtım Programı'nda önemli açıklamalarda bulundu. Bakan Göktaş, Bursa'da bu yıl 13 bin 916 aileye Evde Bakım Yardımı çerçevesinde toplam 2,3 milyar lira ödeme yapıldığını ifade etti. Bursa'ya 2027 yılının ilk çeyreğinde Makbule-Tevfik Yıldırım Engelsiz Yaşam Merkezi'nin kazandırılacağı müjdesi verildi. Program kapsamında duyurulan Nefes Merkezi projesi ile engelli çocuk sahibi ailelerin ameliyat veya şehir dışı seyahatlerinde çocuklarını geçici ve ücretsiz olarak kuruma bırakabilmesi sağlanacak. Kentte ayrıca Bursa'nın 12. Sosyal Hizmet Merkezi, 2. Şiddet Önleme ve İzleme Merkezi ile 241 yatak kapasiteli Ali Osman Sönmez Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi'nin hizmete açılacağı belirtildi. Bakan Göktaş, engelli bireylerin aktif ve sosyal yaşamlarını güçlendirmek amacıyla merkez ve ilçelerde farklı ölçeklerde mola evleri ile aktif yaşam merkezlerinin kurulacağını kaydetti.",
+      "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+      "url": "https://www.aile.gov.tr/haberler/bakan-goktas-bursada-sosyal-belediyecilik-destekleri-tanitim-programinda-konustu/",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "created_at": "2026-12-21T15:52:35.198676+00:00"
     },
     {
       "id": "fab59c8908c3eeb5b377",
@@ -80,52 +120,10 @@
       "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-50-22",
       "published_at": "2026-12-18T00:00:00+00:00",
       "created_at": "2026-12-18T16:23:48.161587+00:00"
-    },
-    {
-      "id": "9366438cdbab704e08aa",
-      "title": "Evde sağlık hizmetlerinde yeni dönem: Aile hekimleri de dahil oluyor",
-      "summary": "Sağlık Bakanlığı tarafından geliştirilen yeni model kapsamında aile hekimleri de evde sağlık hizmetlerine dahil ediliyor. Türkiye genelinde 1 Ocak'ta devreye alınacak sistem sayesinde hastaların taburculuk sonrası takibi daha etkin yapılacak. Başvurular artık e-Nabız ve MHRS üzerinden de gerçekleştirilebilecek. 80 yaş üzeri ve yatağa tam bağımlı vatandaşların rapor yenileme işlemleri evlerinde yürütülecek. ESKOM merkezleri taburculuk sürecindeki koordinasyon yükünü üstlenecek. Sistem, yatağa bağlı ve kronik hastalığı bulunan bireylerin sağlık hizmetlerine kesintisiz erişimini amaçlıyor.",
-      "detail_summary": "Sağlık Bakanlığı, evde sağlık hizmetlerini daha nitelikli hale getirmek amacıyla yeni bir model hayata geçiriyor. Kamu Hastaneleri Genel Müdürü Muhammed Emin Demirkol, sistemin 81 ilde 1 Ocak itibarıyla tamamen devreye gireceğini açıkladı. Türkiye genelinde yaklaşık 7 bin sağlık personeli ve 86 merkezle yürütülen çalışmalara aile hekimleri de entegre edildi. Dijital altyapıyla desteklenen yeni sistem sayesinde vatandaşlar aile hekimlikleri üzerinden de takip edilebilecek. Taburculuk sonrasında palyatif bakım veya evde sağlık ihtiyacı olan hastaların yönlendirme işlemleri ESKOM tarafından koordine edilecek. Evde sağlık başvurusu için mevcut kanallara e-Nabız ve MHRS sistemleri de eklendi. Özellikle 80 yaş ve üzerindeki vatandaşlar bu dijital kanallar üzerinden talepte bulunabilecek. Ayrıca 80 yaş üstü ve yatağa tam bağımlı bireylerin rapor yenileme süreçleri geldiğinde ekipler otomatik olarak evlerine yönlendirilecek.",
-      "source": "TRT Haber – Sağlık",
-      "url": "https://www.trthaber.com/haber/saglik/evde-saglik-hizmetlerinde-yeni-donem-aile-hekimleri-de-dahil-oluyor-966921.html",
-      "published_at": "2026-12-17T08:56:00+00:00",
-      "created_at": "2026-12-17T16:44:28.153055+00:00"
-    },
-    {
-      "id": "610d70d8fac6aa5e1554",
-      "title": "Milli para atlet Fatma Damla Aydın 2028'de altın madalya hedefliyor",
-      "summary": "2024 Paris Paralimpik Oyunları'nda bronz madalya kazanan milli para atlet Fatma Damla Aydın, 2028 Los Angeles Paralimpik Oyunları'nda altın madalya kazanmak için çalışmalarına devam ediyor. Samsun'da erken yaşta atletizme başlayan 24 yaşındaki özel sporcu, uzun atlama, pentatlon ve heptatlon branşlarında mücadele ediyor. Antrenörü Aytunç Göz gözetiminde hazırlanan sporcu, disiplinli çalışmalarının meyvesini uluslararası şampiyonluklarla topladı. Paris'teki başarısının ardından büyük hedefler koyan Aydın, ailesinin ve federasyonunun desteğiyle çalıştığını belirtti. En büyük hayalinin İstiklal Marşı'nı dünyaya dinletmek olduğunu ifade eden milli atlet, Cumhurbaşkanı Recep Tayyip Erdoğan'ın huzuruna çıkmayı amaçlıyor. Fatma Damla Aydın, 9-15 Mart 2027 tarihlerinde Bulgaristan'da düzenlenecek Avrupa Şampiyonası'na da altın madalya hedefiyle hazırlanıyor.",
-      "detail_summary": "Milli para atlet Fatma Damla Aydın, 2024 Paris Paralimpik Oyunları'nda uzun atlamada elde ettiği 5,73 metrelik derecesiyle bronz madalya kazanmıştı. Samsun'da küçük yaşlarda atletizme adım atan 24 yaşındaki özel sporcu, T20 kategorisinde uzun atlama, pentatlon ve heptatlon branşlarında yarışıyor. Türkiye Özel Sporcular Spor Federasyonu Milli Takım Antrenörü Aytunç Göz yönetiminde hazırlıklarını sürdüren milli sporcunun en büyük hedefi 2028 Los Angeles Paralimpik Oyunları'nda altın madalya kazanmak. Antrenörünün inancı ve disiplinli çalışmaları sayesinde pes etmediğini belirten Aydın, geçmişte Avrupa ve dünya şampiyonlukları elde ettiğini aktardı. Paris'te kazandığı tarihi madalyanın arkasında yoğun antrenmanlar ve büyük fedakarlıklar bulunduğunu vurgulayan milli atlet, federasyon başkanı Birol Aydın'ın desteğinin kendileri için önemli bir motivasyon kaynağı olduğunu dile getirdi. Asıl amacının İstiklal Marşı'nı tüm dünyaya dinletmek ve Türk bayrağını zirvede dalgalandırmak olduğunu söyleyen Aydın, altın madalya ile Cumhurbaşkanı Recep Tayyip Erdoğan'ın huzuruna çıkmak istediğini ifade etti. Milli para atlet ayrıca 9-15 Mart 2027 tarihlerinde Bulgaristan'da gerçekleştirilecek Avrupa Şampiyonası'na katılarak 8. altın madalyasını kazanmak için mücadele edeceğini sözlerine ekledi.",
-      "source": "Anadolu Ajansı – Engelli Yaşam",
-      "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/-milli-para-atlet-fatma-damla-aydinin-hayali-los-angelesta-altin-madalya-kazanmak/1833324",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "created_at": "2026-12-17T16:44:28.153055+00:00"
-    },
-    {
-      "id": "89516a620c3fb6149da6",
-      "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor",
-      "summary": "Ağrı'da sağlık çalışanları kış şartlarında evde bakım hizmetine ihtiyaç duyan hastalara ulaşmaktadır. İl Sağlık Müdürlüğü Evde Sağlık Birimi ekipleri kronik, engelli ve yatağa bağımlı bireyleri ziyaret etmektedir. Kar ve tipiye rağmen fedakarca görev yapan ekipler kasım ayında iki binin üzerinde ziyaret gerçekleştirmiştir. Doktor ve sağlık personelleri hastaların muayene, tedavi ve ilaç takiplerini evlerinde yapmaktadır. Zorlu coğrafi koşullara ve yolda kalma tehlikesine rağmen sağlık hizmeti kesintisiz sürdürülmektedir.",
-      "detail_summary": "Ağrı'da sağlık çalışanları kışın etkisini artırdığı köylerde evde bakım hizmetine ihtiyaç duyan hastalara ulaşmak için karlı dağları ve zorlu yolları aşmaktadır. İl Sağlık Müdürlüğü bünyesindeki Evde Sağlık Birimi ekipleri, hastanelerdeki tedavisi biten ancak evde tıbbi takibe ihtiyaç duyan vatandaşlara hizmet vermektedir. Ekipler kronik hastalığı bulunan, engelli, yatağa bağımlı ve serebral palsi tanısı olan hastaları düzenli aralıklarla ziyaret etmektedir. Ziyaretlerde hastaların muayeneleri yapılmakta, ilaç takipleri gerçekleştirilmekte ve gerekiyorsa reçeteler düzenlenmektedir. Kış mevsiminde kar yağışı ve dondurucu soğukların etkili olduğu köylerde görev yapan personel zaman zaman yolda mahsur kalmaktadır. İl genelinde dokuz ekip halinde çalışan birim sekiz yüz seksen bir hastanın takibini sürdürmektedir. Özverili sağlık çalışanları kasım ayı içerisinde hastalara toplam iki bin üç yüz beş ziyaret gerçekleştirmiştir.",
-      "source": "Anadolu Ajansı – Engelli Yaşam",
-      "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/agrida-saglik-calisanlari-evde-bakim-hastalarina-ulasmak-icin-karli-daglari-asiyor/1833323",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "created_at": "2026-12-17T16:44:28.153055+00:00"
-    },
-    {
-      "id": "7ea2572f127d1ebbdfec",
-      "title": "Adana'da işitme engelli bireylere işaret diliyle Kur'an eğitimi veriliyor",
-      "summary": "Adana İl Müftülüğü Engelli Koordinatörü Şule Taş, işitme engelli bireylere işaret diliyle Kur'an-ı Kerim ve dini bilgiler öğretiyor. Müftülük ile Halk Eğitimi Merkezi işbirliğinde düzenlenen kurslarda eğitim alan Taş, kursiyerlerin hatim yapmasına destek oluyor. Kur'an harfleri Türkçe karşılıklarıyla anlatılırken, kursiyerler elleriyle harf harf yazarak öğrenme sürecine katılıyor. Eğitimlerde ayrıca ayetlerin anlamları, emir ve yasakları da işitme engelli katılımcılara aktarılıyor. Kursiyerlerden Ebru Çatal, engel durumunun öğrenmeye engel olmadığını belirterek 4 kez hatmettiğini kaydetti.",
-      "detail_summary": "Adana'da görev yapan İl Müftülüğü Engelli Koordinatörü ve Kur'an öğreticisi Şule Taş, altı yıldır işaret diliyle işitme engelli bireylere eğitim veriyor. Merkez Çukurova ilçesindeki Abdulbaki-Fatma Siverekli Kız Kur'an Kursu'nda çalışan Taş, Türk İşaret Dili Kursu'nu tamamlayıp sertifika aldıktan sonra özel bir kurumda tercümanlık eğitimi de aldı. Adana İl Müftülüğünün 2020 yılında başlattığı kurslar kapsamında elifba, Kur'an-ı Kerim ve dini bilgiler dersleri veriliyor. Öğretici Taş, harflerin Türkçe karşılıklarını yazarak gösterdiklerini ve kursiyerlerin tüm Kur'an-ı Kerim'i yazarak hatmettiğini belirtti. Eğitimlerde kursiyerlere sadece harfler değil, aynı zamanda Kur'an'ın anlamı, emir ve yasakları da anlatılıyor. Kursiyer Ebru Çatal, işaret diliyle verilen bu destek sayesinde Kur'an-ı Kerim'i dört kez hatmettiğini ifade etti.",
-      "source": "Anadolu Ajansı – Engelli Yaşam",
-      "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/isitme-engellilerin-kuran-ogrenmesine-isaret-diliyle-katki-sagliyor/1833319",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "created_at": "2026-12-17T16:44:28.153055+00:00"
     }
   ],
   "pending": [],
   "seen_urls": {
-    "https://www.aile.gov.tr/haberler/ogrencilere-ulasim-desteginin-ust-siniri-2027de-tek-yon-icin-3-bin-liraya-yukseliyor/": "2026-12-14T14:35:55.558725+00:00",
-    "https://www.gib.gov.tr/duyuru-arsivi/guncel/19760_12129_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi": "2026-12-14T14:35:55.558725+00:00",
     "https://www.trthaber.com/haber/guncel/agrida-yolcu-otobusu-devrildi-1i-agir-27-kisi-yaralandi-966579.html": "2026-12-15T08:11:28.260574+00:00",
     "https://www.aile.gov.tr/haberler/evde-bakim-yardimi-odemeleri-hak-sahiplerinin-hesaplarina-yatirilmaya-baslandi-1/": "2026-12-15T08:11:28.260574+00:00",
     "https://www.trthaber.com/haber/guncel/15-bin-ogretmen-adayi-icin-basvurular-bugun-sona-eriyor-966616.html": "2026-12-15T12:52:26.211207+00:00",
@@ -164,6 +162,13 @@
     "https://www.trthaber.com/haber/saglik/ambulans-helikopter-12-yasindaki-cocuk-icin-havalandi-967182.html": "2026-12-19T19:54:18.517897+00:00",
     "https://www.trthaber.com/haber/guncel/eyyup-kadir-inandan-cumhurbaskani-erdoganin-izmir-ziyareti-oncesi-ozel-video-967198.html": "2026-12-19T23:13:29.948093+00:00",
     "https://www.trthaber.com/haber/saglik/kafatasinda-sivi-birikmesi-olan-gazzeli-emel-ebu-arar-yarin-istanbulda-ameliyat-olacak-967220.html": "2026-12-20T10:56:58.485302+00:00",
-    "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42": "2026-12-20T18:40:28.249922+00:00"
+    "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42": "2026-12-20T18:40:28.249922+00:00",
+    "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/halepte-ozel-gereksinimli-bireylerden-olusan-korodan-noel-muzik-dinletisi/1833355": "2026-12-21T15:52:35.198676+00:00",
+    "https://www.trthaber.com/haber/guncel/22-ilde-uyusturucu-operasyonu-137-tutuklama-967313.html": "2026-12-21T15:52:35.198676+00:00",
+    "https://www.trthaber.com/haber/saglik/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi-967334.html": "2026-12-21T15:52:35.198676+00:00",
+    "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek-967315.html": "2026-12-21T15:52:35.198676+00:00",
+    "https://www.aile.gov.tr/eyhgm/haberler/bakan-goktas-bursada-sosyal-belediyecilik-destekleri-tanitim-programinda-konustu/": "2026-12-21T15:52:35.198676+00:00",
+    "https://www.aile.gov.tr/haberler/aile-ve-genclik-fonu-kapsaminda-yeni-yuva-kuran-9-bin-138-genc-icin-aralik-ayinda-1-milyar-42-milyon-lira-odeme-yapildi/": "2026-12-21T15:52:35.198676+00:00",
+    "https://www.aile.gov.tr/haberler/bakan-goktas-bursada-sosyal-belediyecilik-destekleri-tanitim-programinda-konustu/": "2026-12-21T15:52:35.198676+00:00"
   }
 }
