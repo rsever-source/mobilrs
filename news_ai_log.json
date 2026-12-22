@@ -2,261 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-15T12:52:26.211207+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 11,
-          "parsed_items": 11,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 1,
-          "in_7_day_window": 1,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 500,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 17,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 15,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 464,
-          "accepted_as_candidate": 4
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "15 bin öğretmen adayı için başvurular bugün sona eriyor",
-          "source": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/guncel/15-bin-ogretmen-adayi-icin-basvurular-bugun-sona-eriyor-966616.html",
-          "published_at": "2026-12-15T08:33:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "15 bin öğretmen adayı için başvurular bugün sona eriyor",
-          "summary": "Milli Eğitim Akademisinde verilecek hazırlık eğitimi için 15 bin öğretmen adayının başvuru süreci bugün saat 16.00'da sona eriyor. Adayların başvuru yapabilmek için 2026-MEB-AGS sınavından en az 50 puan almış olmaları gerekiyor. Başvurular e-Devlet ve akademiservisi sistemi üzerinden elektronik ortamda alınıyor. En fazla kontenjan sınıf öğretmenliği, özel eğitim ve İngilizce alanlarına ayrıldı. Güvenlik soruşturmasının ardından asıl adaylar 4 Şubat 2027'de ilan edilecek.",
-          "detail_summary": "Milli Eğitim Akademisi hazırlık eğitimi için 15 bin öğretmen adayının başvuru süreci bugün saat 16.00 itibarıyla tamamlanıyor. Adayların akademiservisi.meb.gov.tr adresinden e-Devlet bilgileriyle yapacağı başvuruların süresinde tamamlanması gerekiyor. Başvuru için adayların 2026-MEB-AGS sınavından en az 50 puan almış şartı aranıyor. En fazla kontenjan 3 bin 976 kişiyle sınıf öğretmenliği ve 2 bin 842 kişiyle özel eğitim alanına ayrıldı. Asıl adayların kayıtları 5-11 Şubat 2027 tarihlerinde gerçekleştirilecek. Yedek aday kayıtları ise 16-19 Şubat 2027 tarihlerinde yapılacak. Hazırlık eğitimi süreci 22 Şubat 2027 tarihinde resmi olarak başlayacak.",
-          "decision": "publish",
-          "site_published_at": "2026-12-15T12:52:26.211207+00:00"
-        },
-        {
-          "title": "15.12.2026 Evde Bakım Yardımı ödemeleri hak sahiplerinin hesaplarına yatırılmaya başlandı Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri",
-          "url": "https://www.aile.gov.tr/eyhgm/haberler/evde-bakim-yardimi-odemeleri-hak-sahiplerinin-hesaplarina-yatirilmaya-baslandi-1/",
-          "published_at": "2026-12-15T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": true,
-          "duplicate_reason": "Aralık ayı Evde Bakım Yardımı ödemelerinin hesaplara yatırıldığını belirten aynı duyuru daha önce yayımlanmıştır.",
-          "duplicate_label": "Aynı ödeme",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "duplicate"
-        },
-        {
-          "title": "15.12.2026 Bakanımız Göktaş: “Aralık ayına yönelik toplam 2 milyar 318 milyon lira tutarındaki SED ödemesini hesaplara yatırdık” Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/bakanimiz-goktas-aralik-ayina-yonelik-toplam-2-milyar-318-milyon-lira-tutarindaki-sed-odemesini-hesaplara-yatirdik/",
-          "published_at": "2026-12-15T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Aralık Ayı SED Ödemeleri Hesaplara Yatırıldı",
-          "summary": "Aile ve Sosyal Hizmetler Bakanlığı aralık ayı SED ödemelerini hesaplara yatırdı. Çocukların eğitim giderlerini karşılamak için toplam 2 milyar 318 milyon lira kaynak aktarıldı. Bakan Mahinur Özdemir Göktaş, çocukların aile şefkatiyle yetişmesini öncelediklerini belirtti. Aile odaklı hizmet modelleriyle çocukların sosyal açıdan desteklenmesi amaçlanıyor. Bakanlık çocukların milli değerlere sahip bireyler olarak yetişmesi için çalışıyor. Ödemeler hak sahiplerinin hesaplarına aktarılmaya başlandı.",
-          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı, aralık ayına yönelik Sosyal ve Ekonomik Destek ödemelerini hak sahiplerinin hesaplarına yatırdı. Çocukların sosyal açıdan desteklenmesi ve eğitim giderlerinin karşılanması amacıyla toplam 2 milyar 318 milyon lira kaynak aktarıldı. Bakan Mahinur Özdemir Göktaş, çocuklara yönelik hizmetlere özel bir önem verdiklerini ifade etti. Uygulanan aile odaklı sosyal hizmet modelleri ile çocukların öncelikli olarak aile şefkatiyle yetişmesi hedefleniyor. Bakan Göktaş, çocukların aile ortamında büyümesinin toplumsal değerlerin korunmasında kritik bir rol oynadığını vurguladı. Bu kapsamda çocukların kendine güvenen, eğitimli ve sağlıklı bireyler olarak yetişmesi için çalışmalar aralıksız sürdürülüyor. Destek ödemeleri ile çocukların kendi sosyal çevreleri içerisinde desteklenmesi amaçlanıyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-15T12:52:26.211207+00:00"
-        },
-        {
-          "title": "15.12.2026 Bakanımız Mahinur Özdemir Göktaş, Türkiye'de Kadınların Finansal ve Mesleki Yönden Güçlendirilmesi Çalıştayı'nda konuştu: Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/bakanimiz-mahinur-ozdemir-goktas-turkiyede-kadinlarin-finansal-ve-mesleki-yonden-guclendirilmesi-calistayinda-konustu/",
-          "published_at": "2026-12-15T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, kadınların finansal ve mesleki yönden güçlendirilmesine odaklandığı ve doğrudan engelli bireylere veya haklarına yönelik somut bir içerik barındırmadığı için engelli.me kaps",
-          "reject_label": "Kapsam dışı",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-15T19:38:42.758002+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6869,6 +6614,243 @@
           "generated_title": "",
           "summary": "",
           "detail_summary": "",
+          "decision": "reject"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-22T12:48:03.530016+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 1,
+          "in_7_day_window": 1,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 14,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 37,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 447,
+          "accepted_as_candidate": 3
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/1833362",
+          "published_at": "2026-12-22T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Görme engelliler için yapay zeka destekli akıllı gözlük yazılımı geliştirildi",
+          "summary": "Vanlı üç girişimci genç, görme engelli bireylerin günlük yaşamlarını kolaylaştırmak amacıyla yapay zeka destekli akıllı gözlük yazılımı geliştirdi. \"Yoldaş\" adı verilen projede GPS tabanlı sesli yönlendirme, nesne ve para tanıma ile metin okuma özellikleri bulunuyor. İnnovan Girişimcilik Merkezi'nde hazırlanan sistem, test aşamalarında yüzde 95 doğruluk oranına ulaştı. Proje ekibi, yazılımı fiziksel bir prototipe dönüştürmek ve seri üretime geçmek için destek arıyor. Sistem ayrıca acil durumlarda kullanıcıların konumunu ailelerine bildiren güvenlik özelliklerini de barındırıyor. Girişimciler, çalışmayı daha da geliştirmek amacıyla sivil toplum kuruluşlarıyla işbirliği yapmayı hedefliyor.",
+          "detail_summary": "Van'da üç girişimci genç, görmە engelli bireylerin yön bulma, engelleri fark etme, para tanıma ve metin okuma gibi günlük ihtiyaçlarını karşılamak için yapay zeka destekli bir sistem hazırladı. Van YYÜ Özalp Meslek Yüksekokulu ve Dış Ticaret Bölümü mezunu ya da öğrencisi olan gençler, danışman eşliğinde \"Yoldaş\" projesini hayata geçirdi. Kamera, mesafe sensörü, titreşim motoru ve yapay zeka sesli asistanını bir araya getiren ekip, yazılım testlerinde yüzde 95 doğruluk oranını yakaladı. Sistem Türkçe sesli komutlarla çalışarak kullanıcıya GPS üzerinden rotalar oluşturuyor ve çevredeki engeller ile mesafelerini bildiriyor. Cihazın kamerası banknotları tanıyabiliyor, yazılı metinleri okuyabiliyor ve acil durumlarda kullanıcının canlı konumunu ailesine iletebiliyor. Proje bu yıl düzenlenen \"Demo Day'26\" yarışmasında birinci olurken, ekip TÜBİTAK ve çeşitli kuruluşlara destek başvurularında bulunmaya hazırlanıyor. Girişimciler, İstanbul ve Ankara'daki sivil toplum kuruluşlarıyla iş birliği yaparak ürünü fiziksel prototipe dönüştürmeyi amaçlıyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-22T12:48:03.530016+00:00"
+        },
+        {
+          "title": "Türkiye, Gazzeli 9 aylık Emel'e umut oldu",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/turkiye-gazzeli-9-aylik-emele-umut-oldu-967485.html",
+          "published_at": "2026-12-22T11:54:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Gazzeli 9 aylık Emel, Başakşehir Çam ve Sakura Şehir Hastanesi'nde ameliyat edildi",
+          "summary": "Kafasında sıvı birikmesi bulunan dokuz aylık Gazzeli Emel Ebu Arar, Türkiye'ye getirilerek Başakşehir Çam ve Sakura Şehir Hastanesi'nde başarılı bir operasyon geçirdi. Beyin ve Sinir Cerrahisi Bölümünden Doç. Dr. Serdar Onur Aydın, bebeğin doğuştan hidrosefali rahatsızlığı bulunduğunu belirtti. Yaklaşık iki saat süren operasyonda beyinden karına tüp yerleştirilmesi tekniği uygulandı. Bebeğin sağlık durumunun iyi olduğu ve takiplerinin süreceği açıklandı. Baba Ahmed Ebu Arar, tedavi sürecinde emeği geçen Türkiye Cumhuriyeti yetkililerine ve sağlık çalışanlarına teşekkür etti. Baba Arar, Gazze'deki eşi ve diğer dört çocuğunun da Türkiye'ye getirilmesi için çağrıda bulundu.",
+          "detail_summary": "Kafasında sıvı birikmesi şikayetiyle tedavi edilmek üzere 15 Aralık'ta Ürdün üzerinden İstanbul'a getirilen dokuz aylık Gazzeli Emel Ebu Arar sağlığına kavuşuyor. Bebek, Başakşehir Çam ve Sakura Şehir Hastanesi'nde Beyin ve Sinir Cerrahisi Bölümü uzmanları tarafından ameliyat edildi. Operasyonu gerçekleştiren Doç. Dr. Serdar Onur Aydın, bebeğin doğuştan beyinde su toplanması rahatsızlığı yaşadığını ifade etti. Doktorlar, tedavi edilmediği için kafası büyüyen bebeğe hidrosefali rahatsızlığı nedeniyle şant takma yöntemi uyguladı. Yaklaşık iki saat süren cerrahi müdahalenin başarılı geçtiği ve herhangi bir olumsuzluk yaşanmadığı bildirildi. Sağlık ekibi, hastanın yoğun bakım ve anestezi takipleriyle birlikte iyileşme sürecinin yakından izleneceğini kaydetti. Baba Ahmed Ebu Arar, kızını kabul eden Türkiye'ye ve yetkililere minnettarlığını dile getirdi. Baba Arar ayrıca Gazze'de kalan eşi ve diğer dört çocuğunun da güvenli bir şekilde yanına getirilmesini talep etti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-22T12:48:03.530016+00:00"
+        },
+        {
+          "title": "22 Aralık 2026 Gayrimenkul Satış İlanı İNŞAAT VE EMLAK DAİRE BAŞKANLIĞI",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/Gayrimenkul-Satis-Ilani-2026-12-22-09-57-52",
+          "published_at": "2026-12-22T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, Sosyal Güvenlik Kurumu'nun gayrimenkul satış ilanına ilişkin olup engelli bireyleri doğrudan etkileyen bir sosyal güvenlik uygulaması içermemektedir.",
+          "reject_label": "Genel gayrimenkul",
+          "generated_title": "Sosyal Güvenlik Kurumu'ndan Gayrimenkul Satış İlanı Yayımlandı",
+          "summary": "Sosyal Güvenlik Kurumu İnşaat ve Emlak Daire Başkanlığı tarafından yeni bir gayrimenkul satış ilanı yayımlandı. Kurumun resmi web sitesinde paylaşılan duyuruda ilan detaylarına yer verildi. İlgili resimli ilan metni vatandaşların erişimine sunuldu. Satış sürecine ilişkin ayrıntılar SGK'nın duyurular sayfasından takip edilebiliyor.",
+          "detail_summary": "Sosyal Güvenlik Kurumu İnşaat ve Emlak Daire Başkanlığı tarafından gayrimenkul satış ilanı duyuruldu. Duyuru metni kurumun resmi internet sitesinde 22 Aralık 2026 tarihinde yayımlandı. İlanla ilgili detaylı bilgi ve resimli ilan metni ilgili PDF dosyası üzerinden erişime açıldı. Süreç hakkında bilgi almak isteyen vatandaşlar SGK'nın kurumsal web sayfasını ziyaret edebilir.",
           "decision": "reject"
         }
       ]
