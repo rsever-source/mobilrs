@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-17T01:28:48.804951+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 2,
-          "in_7_day_window": 2,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 501,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 13,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 33,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 455,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Felç geçirdi, öğretmenlikten vazgeçmedi"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Felç geçirdi, öğretmenlikten vazgeçmedi"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Bu kafenin şefleri de müşterileri de özel"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Türk Kızılay, 200 engelli bireye akülü sandalye dağıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Hakkari'den milli takıma uzanan yolculuğunu Avrupa şampiyonluğuyla taçlandırdı"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-17T08:39:05.322458+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6720,6 +6509,244 @@
           "summary": "",
           "detail_summary": "",
           "decision": "reject"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-23T17:26:09.044551+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır.",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 14,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 36,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 448,
+          "accepted_as_candidate": 3
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Karlıova'da \"Vefa\" ekipleri kar yağışına rağmen engelli, hasta ve yaşlıların yardımına koşuyor",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/karliovada-vefa-ekipleri-kar-yagisina-ragmen-engelli-hasta-ve-yaslilarin-yardimina-kosuyor/1833374",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Karlıova'da Vefa Ekipleri Engelli ve Yaşlıların Yardımına Koşuyor",
+          "summary": "Bingöl'ün Karlıova ilçesinde oluşturulan Vefa ekipleri, zorlu kış şartlarında engelli, hasta ve yaşlı vatandaşları evlerinde ziyaret ediyor. Sosyal Yardımlaşma ve Dayanışma Vakfına bağlı ekipler, ayda iki kez düzenli olarak ihtiyaç sahiplerinin ev temizliğini gerçekleştiriyor. Personel, dışarı çıkma imkanı bulunmayan vatandaşların market alışverişleri gibi temel gereksinimlerini de karşılıyor. Olumsuz hava koşullarına ve yoğun kar yağışına rağmen çalışmalarını aksatmayan ekipler takdir topluyor. Hizmetten duydukları memnuniyeti dile getiren ilçe sakinleri devlet destekleri için teşekkür ediyor. Vefa projesi kapsamında yürütülen bu çalışmalar dezavantajlı bireylerin yaşamını kolaylaştırıyor.",
+          "detail_summary": "Bingöl'ün Karlıova ilçesinde Kaymakamlığa bağlı Sosyal Yardımlaşma ve Dayanışma Vakfı bünyesinde oluşturulan Vefa ekipleri çalışmalarını sürdürüyor. Ekipler, ilçede yaşayan engelli, hasta ve yaşlı bireyleri ayda iki kez evlerinde düzenli olarak ziyaret ediyor. Bölgede etkili olan yoğun kar yağışı ve olumsuz hava koşullarına rağmen ekipler hizmetlerine ara vermeden devam ediyor. Ziyaret edilen evlerde detaylı temizlik çalışmaları yapılırken vatandaşların günlük yaşamda ihtiyaç duyduğu bazı gereksinimler de gideriliyor. Vefa personeli Zelal Altun, bakıma muhtaç yaşlı ve engellilerin evlerini temizlediklerini ve dışarı çıkamayanların market alışverişlerini yaptıklarını belirtiyor. Hizmetten çok memnun olduğunu ifade eden ilçe sakinlerinden Hasan Ayan, devletin sunduğu bu destek sayesinde evlerinin düzenli olarak temizlendiğini vurguluyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-23T17:26:09.044551+00:00"
+        },
+        {
+          "title": "Kırgız hastanın tümörlü dokuları Antalya'da ameliyatla temizlendi",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/kirgiz-hastanin-tumorlu-dokulari-antalyada-ameliyatla-temizlendi-967654.html",
+          "published_at": "2026-12-23T13:10:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Kırgız hastanın tiroid kanseri tümörleri Antalya'da başarıyla temizlendi",
+          "summary": "Kırgızistan'da kalp rahatsızlığı şikayetiyle gittiği hastanede tiroid kanseri teşhisi konulan 38 yaşındaki Meerim İsaeva, ülkesindeki ameliyatın riskli bulunması üzerine Antalya'ya geldi. Antalya Eğitim ve Araştırma Hastanesi'nde başvuran hastanın tetkiklerinde kanserin kulaklara ve boyun kısmına doğru yayıldığı belirlendi. Genel Cerrahi ve Kulak Burun Boğaz kliniklerinin ortak yürüttüğü multidisipliner operasyonla hastanın tümörlü dokuları tamamen temizlendi. Prof. Dr. Arif Aslaner ve Prof. Dr. Özer Erdem Gür koordinesindeki uzman ekip tarafından gerçekleştirilen cerrahi müdahalede tiroid dokusu ile şüpheli kitler çıkarıldı. Ameliyat sonrası takipleri olumlu geçen ve dikişleri alınan hasta, sonraki tedavilerini sürdürmek üzere ülkesine uğurlandı. Hasta İsaeva Türkiye'deki sağlık çalışanlarına duyduğu memnuniyeti dile getirerek teşekkür etti.",
+          "detail_summary": "Kırgızistan'da kalp sıkışması şikayetiyle kardiyoloji bölümüne başvuran 38 yaşındaki Meerim İsaeva'ya çekilen ultrason ve tahliller sonucunda tiroid kanseri teşhisi konuldu. Hastalığın kulaklara ve boyun bölgesine doğru ilerlediğinin saptanması üzerine ülkesindeki doktorlar operasyonun riskli olduğunu belirterek hastayı Türkiye'ye yönlendirdi. Türkiye'deki bir hastanenin tavsiyesiyle yakınlarıyla birlikte Antalya'ya gelen İsaeva, Antalya Eğitim ve Araştırma Hastanesi'ne müracaat etti. Hastanede yapılan ayrıntılı incelemeler sonucunda Genel Cerrahi Kliniği Eğitim İdari Sorumlusu Prof. Dr. Arif Aslaner ile Kulak Burun Boğaz Kliniği İdari Sorumlusu Prof. Dr. Özer Erdem Gür koordinesinde ortak bir cerrahi plan hazırlandı. Gerçekleştirilen operasyonda boyundaki yaygın metastazlar nedeniyle planlandından daha geniş bir boyun diseksiyonu uygulandı ve tiroid dokusunun tamamı ile sol paratiroid bezindeki şüpheli kitle çıkarıldı. Operasyonun ardından dokuzuncu günde dikişleri alınan hastanın sağlık durumunun iyi olduğu ve ameliyat sonrası süreçte herhangi bir olumsuzlukla karşılaşılmadığı açıklandı. Türkiye'ye ilk kez geldiğini belirten İsaeva, Türk doktorlarının ve sağlık çalışanlarının yakın ilgisinden duyduğu memnuniyeti ifade ederek ülkesine döndü.",
+          "decision": "publish",
+          "site_published_at": "2026-12-23T17:26:09.044551+00:00"
+        },
+        {
+          "title": "23 Aralık 2026 Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2026/50 GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202650-2026-12-23-02-46-34",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "SGK'dan Bedeli Ödenecek İlaçlar Listesi Düzenlemesi",
+          "summary": "Sosyal Güvenlik Kurumu Genel Sağlık Sigortası Genel Müdürlüğü tarafından 23 Aralık 2026 tarihinde yeni bir ilaç düzenlemesi yayımlandı. Bedeli Ödenecek İlaçlar Listesi'nde yapılan değişiklikler resmi duyuru ve ekli dosyalarla ilan edildi. Yapılan bu güncellemeler, ilaç geri ödemeleri ve sağlık hizmetleri kapsamında sigortalıları yakından ilgilendiriyor. İlgili listeler ve duyuru metni kurumun resmi web sitesinde erişime açıldı.",
+          "detail_summary": "Sosyal Güvenlik Kurumu, Genel Sağlık Sigortası Genel Müdürlüğü eliyle Bedeli Ödenecek İlaçlar Listesi'nde yeni düzenlemelere gitti. 23 Aralık 2026 tarihinde yayımlanan 2026/50 numaralı duyuru ile ilaç geri ödeme listesindeki güncellemeler duyuruldu. Kurumun web sitesi üzerinden paylaşılan duyuruda resmi PDF metni ve 12. madde yayımına ilişkin Excel dosyası yer aldı. Söz konusu liste değişiklikleri, ilaç temini ve geri ödeme süreçlerinden yararlanan vatandaşlar için doğrudan önem taşımaktadır.",
+          "decision": "publish",
+          "site_published_at": "2026-12-23T17:26:09.044551+00:00"
         }
       ]
     }
