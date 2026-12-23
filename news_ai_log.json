@@ -2,318 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-16T19:00:57.589246+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 2,
-          "in_7_day_window": 2,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 501,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 14,
-          "duplicate_in_this_run": 1,
-          "url_seen_within_7_days": 28,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 451,
-          "accepted_as_candidate": 7
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Felç geçirdi, öğretmenlikten vazgeçmedi",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/felc-gecirdi-ogretmenlikten-vazgecmedi/1833310",
-          "published_at": "2026-12-16T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Beyin kanaması geçiren öğretmen pes etmedi, mesleğini sürdürüyor",
-          "summary": "İstanbul'da yaşayan Türkçe öğretmeni Selami Özkaya geçirdiği beyin kanaması sonucu vücudunun sağ tarafında kısmen felç kaldı. Doktorların yürüyemez ve konuşamaz dediği Özkaya uzun süren fizik tedavi süreci ve mücadelesi sayesinde sağlığına kavuştu. Emeklilik tekliflerini reddeden Özkaya sol eliyle yazı yazmayı öğrenerek mesleğine geri döndü. Sınıfa girdiği ilk gün büyük heyecan yaşayan Özkaya derslerini eskisi gibi anlatmaya devam ediyor. Öğrencilerinin desteği ve sevgisi iyileşme sürecinde önemli bir motivasyon kaynağı oldu. Özkaya azimle çalışarak hayatın zorluklarının üstesinden gelebileceğini kanıtladı.",
-          "detail_summary": "Türkçe öğretmeni Selami Özkaya 30 yaşındayken beyin kanaması geçirdi ve uzun bir tedavi süreci yaşadı. Geçirdiği beyin ameliyatının ardından yaklaşık iki yıl fizik tedavi gören Özkaya altı ay konuşamadı ve dört beş ay yürüyemedi. Doktorların yeniden yürüyemeyeceğini ve konuşamayacağını belirttiği Özkaya bu süreçte pes etmeyerek okuldan kopmadı. raporlu olduğu dönemde bile okula gelerek kütüphanede öğrencilere yardımcı oldu ve sesli şiir okuyarak konuşmasını geliştirdi. Sağ elini kullanamadığı için sol eliyle yazı yazmayı öğrenen Özkaya ilk zamanlarda zorlansa da zamanla bu duruma uyum sağladı. Kendisine sık sık emekli olması tavsiye edilmesine rağmen bu teklifi kabul etmeyerek öğretmenliğe devam etmeyi seçti. Tedavisinin ardından ders başı yaptığı ilk gün büyük bir heyecan yaşayan Özkaya derslerini başarıyla anlattı. Öğrencilerinin kendisine hiçbir eksiklik hissettirmediğini ve bu durumun moralini yükselttiğini belirtti. Hayatın en zor dönemlerinde bile mücadeleden vazgeçmediğini vurgulayan Özkaya azmiyle örnek bir duruş sergiliyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-16T19:00:57.589246+00:00"
-        },
-        {
-          "title": "İklim değişikliği ve teknolojik dönüşüm gıda güvenliğinde yeni riskler doğuruyor",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/iklim-degisikligi-ve-teknolojik-donusum-gida-guvenliginde-yeni-riskler-doguruyor-966785.html",
-          "published_at": "2026-12-16T11:04:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber genel tarım ve gıda güvenliği raporuyla ilgili olup engelli bireylere yönelik doğrudan veya anlamlı bir etki içermemektedir.",
-          "reject_label": "Genel sağlık",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        },
-        {
-          "title": "Sağlık Bakanlığı'na 38 bin personel alınacak",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html",
-          "published_at": "2026-12-16T10:01:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Sağlık Bakanlığı'na 38 bin personel alınacak",
-          "summary": "Sağlık Bakanlığı yeni personel alımına ilişkin planlama çalışmalarını tamamladı. Bakanlık bünyesinde istihdam edilmek üzere toplam 38 bin yeni kadro açılacağı duyuruldu. Alımlar kapsamında sözleşmeli personel ve sürekli işçi kadroları yer alacak. Süreç KPSS puanı esas alınarak ve İŞKUR ile ÖSYM üzerinden yürütülecek. Yeni istihdamın sağlık hizmetlerinin erişilebilirliğine katkı sağlaması hedefleniyor.",
-          "detail_summary": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü tarafından 38 bin yeni personel alınacağı duyuruldu. Planlama çalışmalarının tamamlanmasıyla birlikte yeni hizmete açılan ve açılacak birimlerde görev yapacak personeller belirlendi. Bu kapsamda KPSS puanı esas alınarak 12 bin 966 hemşire, 3 bin 246 ebe ve 1 bin 221 sağlık lisansiyeri istihdam edilecek. Ayrıca 9 bin 678 sağlık teknikeri veya teknisyeni ile 1 bin 950 diğer hizmet sınıflarında olmak üzere toplam 29 bin 061 sözleşmeli personel alınacak. Hizmet birimlerinin ihtiyaçları doğrultusunda ayrıca 8 bin 939 sürekli işçi alımı gerçekleştirilecek. Sürekli işçi alımı için başvuru kılavuzları İŞKUR'a iletilirken, sözleşmeli personel tercih kılavuzu için gerekli bilgiler ÖSYM'ye gönderildi. İlgili kurumlarla yürütülecek işlemlerin tamamlanmasının ardından başvuru ve tercih detayları kamuoyuyla paylaşılacak.",
-          "decision": "publish",
-          "site_published_at": "2026-12-16T19:00:57.589246+00:00"
-        },
-        {
-          "title": "15.12.2026 Aile ve Sosyal Hizmetler Bakanımız Göktaş, UNICEF'in kuruluşunun 80. yıl dönümü resepsiyonunda konuştu: Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanimiz-goktas-unicefin-kurulusunun-80yil-donumu-resepsiyonunda-konustu/",
-          "published_at": "2026-12-15T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Bakan Göktaş, UNICEF'in 80. Yıl Dönümü Resepsiyonunda Çocuk Haklarına Değindi",
-          "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, UNICEF'in kuruluşunun 80. yıl dönümü resepsiyonuna katıldı. Bakan Göktaş, çocukların güvenle büyümesi için uluslararası kuruluşlarla ortak çalışmalar yürüttüklerini belirtti. Türkiye ile UNICEF arasındaki iş birliğinin sağlık, eğitim ve çocuk güvenliği alanlarını kapsadığını ifade etti. Ulusal Erken Müdahale Sistemi ile engelli çocukların ihtiyaç duydukları desteğe erken dönemde ulaşmasının sağlandığını vurguladı. Güçlü ailenin toplumsal refahın ve çocuk koruma sisteminin teminatı olduğunu kaydetti.",
-          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Birleşmiş Milletler Çocuklara Yardım Fonunun (UNICEF) 80. yıl dönümü dolayısıyla düzenlenen resepsiyonda konuştu. Bakan Göktaş, UNICEF'in çocuklar için ortak hareket etme iradesinin köklü bir temsilcisi olduğunu belirterek kurum mensuplarını tebrik etti. Türkiye'nin çocukların üstün yararını gözeterek 1951'den bu yana UNICEF ile çalışmalar yürüttüğünü aktardı. Bakanlık ile UNICEF arasında hazırlanan iki yıllık ortak çalışma planlarının iş birliğini sürekli kıldığını söyledi. Koruyucu aile, erken müdahale ve Gönül Elçileri Projesi gibi alanlarda kesintisiz ortak çalışmalar yürütüldüğünü ifade etti. Engelli çocukların ihtiyaç duydukları desteğe erken dönemde ulaşmasını sağlayan Ulusal Erken Müdahale Sistemi'nin önemli bir çıktı olduğunu vurguladı. Şiddetten etkilenen kadın ve çocukların desteklenmesi konusunda da UNICEF ile yakın iş birliği içinde olduklarını dile getirdi. Sosyal yardım ile sosyal hizmetleri bütünleştirerek çocukların sağlığa ve eğitime eşit şartlarda ulaşmasını hedeflediklerini kaydetti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-16T19:00:57.589246+00:00"
-        },
-        {
-          "title": "13.12.2026 Aile ve Sosyal Hizmetler Bakanlığının 2027 Yılı Bütçesi TBMM Genel Kurulunda kabul edildi Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanliginin-2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi/",
-          "published_at": "2026-12-13T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Aile ve Sosyal Hizmetler Bakanlığının 2027 Yılı Bütçesi TBMM Genel Kurulunda Kabul Edildi",
-          "summary": "Aile ve Sosyal Hizmetler Bakanlığının 2027 yılı bütçesi TBMM Genel Kurulunda kabul edildi. Bakan Mahinur Özdemir Göktaş bütçe görüşmelerinde engelli bireyler, yaşlılar ve aile desteklerine dair açıklamalarda bulundu. Sosyal yardımlardan yararlananların yüzde 83,2'sinin engellilik, yaşlılık veya hastalık nedeniyle çalışamayacak durumda olduğunu belirtti. Bakanlık bütçe kapsamında 2027 yılında kreş açılmasını destekleyecek yeni bir teşvik paketini hayata geçirecek. Konya'daki bir bakım merkezinde yaşanan olayla ilgili soruşturma sürecinin takip edildiği vurgulandı. Görüşmelerin ardından Bakanlığın yeni dönem bütçe planlamaları resmen onaylandı.",
-          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığının 2027 yılı bütçesi Türkiye Büyük Millet Meclisi Genel Kurulunda yapılan görüşmeler sonucunda kabul edildi. Bakan Mahinur Özdemir Göktaş Genel Kurulda yaptığı sunumda aileyi güçlendirmeyi stratejik bir sorumluluk olarak gördüklerini ifade etti. Sosyal yardımlardan faydalanan vatandaşların yüzde 83,2'sinin engellilik, yaşlılık ya da hastalık sebebiyle çalışamayacak durumda olanlardan oluştuğunu açıkladı. 2027 yılında ilk kez kamu ve özel sektörde kreş açılmasını destekleyecek bir teşvik paketinin uygulamaya konulacağı bildirildi. Belediye kreşlerine yönelik düzenlemeler kapsamında şartları yerine getirmeleri için 6 ay süre tanındığı aktarıldı. Konya'nın Akşehir ilçesindeki özel bir bakım merkezinde hayatını kaybeden 16 yaşındaki özel gereksinimli Umut Erol'un ölümüne ilişkin soruşturma dosyasında 5 kişinin tutuklu olduğu bilgisi paylaşıldı. Bakan Göktaş bakım merkezlerindeki denetimlerin titizlikle yürütüldüğünü ve ihmali bulunanların üzerine kararlılıkla gidileceğini kaydetti. Çocukların dijital risklerden korunması amacıyla sosyal medya platformlarına yaş doğrulama işlemleri için 31 Mart 2027'ye kadar süre tanındığı hatırlatıldı.",
-          "decision": "publish",
-          "site_published_at": "2026-12-16T19:00:57.589246+00:00"
-        },
-        {
-          "title": "16 Aralık 2026 Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2026/49 GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202649-2026-12-16-04-54-39",
-          "published_at": "2026-12-16T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Sosyal Güvenlik Kurumu Bedeli Ödenecek İlaçlar Listesinde Düzenleme Yapıldı",
-          "summary": "Sosyal Güvenlik Kurumu tarafından bedeli ödenecek ilaçlar listesinde yeni düzenlemeler gerçekleştirildi. Yapılan değişiklikler Genel Sağlık Sigortası Genel Müdürlüğü tarafından duyuruldu. İlgili duyuru metnine ve güncel listelere kurumun resmi web sitesinden ulaşılabiliyor. İlaç geri ödemelerine ilişkin yapılan bu güncellemeler engelli bireylerin sağlık hizmetlerine erişimini doğrudan ilgilendiriyor. Vatandaşlar yayımlanan ek dosyalar üzerinden yapılan değişiklikleri detaylı şekilde inceleyebilirler. Güncel düzenlemeler 16 Aralık 2026 tarihi itibarıyla yürürlüğe girdi.",
-          "detail_summary": "Sosyal Güvenlik Kurumu tarafından bedeli ödenecek ilaçlar listesinde yeni düzenlemeler gerçekleştirildi. Bu değişiklikler Genel Sağlık Sigortası Genel Müdürlüğü tarafından yayımlanan 2026/49 numaralı duyuru ile ilan edildi. Sağlık hizmetleri ve ilaç geri ödemelerine yönelik yapılan bu güncellemeler engelli bireylerin tedavi süreçlerini yakından ilgilendiriyor. İlgili duyuruya ve değişiklikleri içeren ek dosyalara kurumun resmi internet sitesi üzerinden erişim sağlanabiliyor. Vatandaşlar ve sigortalılar yayımlanan listeleri inceleyerek ilaç geri ödemelerindeki güncel duruma ulaşabilirler. Düzenleme 16 Aralık 2026 Çarşamba günü resmi duyurular arşivi üzerinden kamuoyuna duyuruldu.",
-          "decision": "publish",
-          "site_published_at": "2026-12-16T19:00:57.589246+00:00"
-        },
-        {
-          "title": "16 Aralık 2026 Sistem Altyapı İyileştirme Çalışması Hakkında BİLGİ TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/Sistem-Altyapi-Iyilestirme-Calismasi-Hakkinda-2026-12-16-02-22-53",
-          "published_at": "2026-12-16T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, SGK bilgi teknolojileri altyapı iyileştirme ve planlı bakım kesintisi ile ilgili olduğundan engelli hakları veya sosyal yardımlarla doğrudan ilişkili değildir.",
-          "reject_label": "Teknik kesinti",
-          "generated_title": "",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-17T01:27:24.979879+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6780,6 +6468,217 @@
           "site_published_at": "2026-12-22T21:36:04.960751+00:00"
         }
       ]
+    },
+    {
+      "run_at": "2026-12-23T02:39:10.960627+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 1,
+          "in_7_day_window": 1,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 15,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 36,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 450,
+          "accepted_as_candidate": 0
+        },
+        "examples": {
+          "already_published": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
+            }
+          ],
+          "url_seen_within_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor"
+            }
+          ],
+          "older_than_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Bu kafenin şefleri de müşterileri de özel"
+            }
+          ]
+        },
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": []
     }
   ],
   "system_incidents": [
