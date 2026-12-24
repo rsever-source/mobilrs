@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-18T01:35:48.174104+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 14,
-          "parsed_items": 14,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 2,
-          "in_7_day_window": 2,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 503,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 16,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 35,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 452,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Bu kafenin şefleri de müşterileri de özel"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Türk Kızılay, 200 engelli bireye akülü sandalye dağıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Hakkari'den milli takıma uzanan yolculuğunu Avrupa şampiyonluğuyla taçlandırdı"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-18T08:31:24.599694+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6627,6 +6416,278 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-24T09:01:37.312450+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır.",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 500,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 12,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 31,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 452,
+          "accepted_as_candidate": 5
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-967700.html",
+          "published_at": "2026-12-24T03:31:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, uluslararası savaş ve genel dış politika gelişmelerine ilişkin olup engelli bireylerin hakları, bakımı veya sosyal yardımlarıyla doğrudan bir ilgisi bulunmamaktadır.",
+          "reject_label": "Genel siyaset",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "Grip vakalarındaki artış bu yıl erken başladı",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/grip-vakalarindaki-artis-bu-yil-erken-basladi-967750.html",
+          "published_at": "2026-12-24T08:21:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel sağlık gündemiyle ilgili olup engelli bireylere yönelik özel bir etki taşımamaktadır.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Grip vakalarındaki artış bu yıl erken başladı",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "24.12.2026 Aralık ayı doğum yardımı ödemeleri hesaplara yatırıldı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/aralik-ayi-dogum-yardimi-odemeleri-hesaplara-yatirildi/",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Aralık Ayı Doğum Yardımı Ödemeleri Hak Sahiplerinin Hesaplarına Yatırıldı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı, Aralık ayı doğum yardımı ödemelerinin annelerin hesaplarına aktarıldığını duyurdu. Bakan Mahinur Özdemir Göktaş, bugüne kadar milyonlarca çocuğa milyarlarca liralık destek sağlandığını açıkladı. Açıklanan verilere göre doğum yardımlarından bugüne kadar toplam 1 milyon 565 bin 688 çocuk faydalandı. Hak sahiplerine yapılan ödemelerin Halkbank aracılığıyla hesaplara yatırıldığı bildirildi. Başvuruların e-Devlet ve mobil uygulama üzerinden alındığı açıklandı.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı tarafından yapılan açıklamaya göre Aralık ayı doğum yardımı ödemeleri hak sahiplerine ulaştırıldı. Bakan Mahinur Özdemir Göktaş, ödemelerin bugün itibarıyla annelerin hesaplarına yatırıldığını belirtti. Buna göre bugüne kadar doğum yardımından faydalanan toplam 1 milyon 515 bin 266 annenin hesabına 36 milyar 246 milyon 482 liralık ödeme gerçekleştirildi. Desteklerden bugüne kadar toplam 1 milyon 565 bin 688 çocuğun faydalandığı, iki, üç ve üzeri 909 bin 492 çocuk için her ay düzenli ödeme yapıldığı vurgulandı. Yardımdan faydalanan çocuklardan 656 bin 196'sının birinci, 476 bin 374'ünün ikinci, 433 bin 118'inin ise üçüncü ve üzeri çocuklar olduğu aktarıldı. Ödemelerin Halkbank aracılığıyla hesaplara yatırıldığı ve başvuruların e-Devlet ile mobil uygulama üzerinden alındığı kaydedildi. Öte yandan ikinci çocuk için aylık 1.500 lira olan desteğin 2 bin liraya çıkarıldığı ve yeni tutarın 1 Ocak itibarıyla yürürlüğe gireceği bildirildi.",
+          "decision": "publish",
+          "site_published_at": "2026-12-24T09:01:37.312450+00:00"
+        },
+        {
+          "title": "23.12.2026 Aile ve Sosyal Hizmetler Bakanımız Göktaş, \"Aileni Koru\" programının kapanışında konuştu Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanimiz-goktasaileni-koruprograminin-kapanisinda-konustu/",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, genel aile politikaları ve dijital bağımlılıkla mücadele çalışmalarını konu almakta olup engelli bireylerin hakları, bakımı veya özel gereksinimleriyle doğrudan anlamlı bir ",
+          "reject_label": "Genel siyaset",
+          "generated_title": "Bakan Göktaş'tan 'Aileni Koru' Programında Dijital Bağımlılık Açıklaması",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "24 Aralık 2026 Sistem Altyapı İyileştirme Çalışması Hakkında BİLGİ TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/Sistem-Altyapi-Iyilestirme-Calismasi-Hakkinda-2026-12-24-11-28-00",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Sosyal Güvenlik Kurumu tarafından duyurulan sistem altyapı iyileştirme ve geçici kesinti çalışması engelli bireylere yönelik özel bir düzenleme içermemektedir.",
+          "reject_label": "Teknik sistem",
+          "generated_title": "SGK'dan Sistem Altyapı İyileştirme Çalışması Açıklaması",
+          "summary": "Sosyal Güvenlik Kurumu Bilgi Teknolojileri Genel Müdürlüğü tarafından bilişim altyapısının geliştirilmesi amacıyla iyileştirme çalışmaları yürütüldüğü duyuruldu. Yapılan açıklamada, yazılım ve donanım bileşenlerinin güncellenmesi kapsamında kurum hizmetlerinde geçici kesintiler yaşanabileceği belirtildi. Çalışmaların tamamlanmasının ardından sunulan hizmetlerin normal seyrine döneceği ifade edildi.",
+          "detail_summary": "Sosyal Güvenlik Kurumu Bilgi Teknolojileri Genel Müdürlüğü, bilişim altyapısının geliştirilmesi ve güncel teknolojik gerekliliklere uyum sağlanması amacıyla çalışmalar yürütüldüğünü açıkladı. Kurumun web sitesinde yer alan duyuruya göre, yazılım ve donanım bileşenlerine yönelik iyileştirme ve güncelleme faaliyetleri gerçekleştiriliyor. Bu kapsamda, 24 Aralık 2026 tarihinde Kurum tarafından sunulan dijital hizmetlerde geçici kesintiler meydana gelebileceği bildirildi. Söz konusu teknik çalışmaların tamamlanmasıyla birlikte tüm hizmetlerin normal seyrinde devam edeceği kamuoyuna duyuruldu.",
+          "decision": "reject"
+        }
+      ]
     }
   ],
   "system_incidents": [
@@ -7512,14 +7573,6 @@
       "reported_at": "2026-12-24T00:29:03.430761+00:00",
       "resolved_at": "2026-12-24T00:30:00.978727+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/51473358227"
-    },
-    {
-      "component": "news-source:Gelir İdaresi Başkanlığı – Güncel Duyurular",
-      "first_seen": "2026-12-24T00:32:27.899209+00:00",
-      "last_seen": "2026-12-24T00:32:27.899209+00:00",
-      "occurrences": 1,
-      "status": "pending_24h",
-      "details": "page 0: HTTP 400: {\"status\":400,\"errorCode\":\"400\",\"errorMessage\":\"Hata!\",\"apiPath\":\"uri=/api/gibportal/duyuru/listPublish\",\"errorTime\":\"2026-12-24T03:32:26.039534631\",\"messages\":[{\"type\":\"ERROR\",\"text\":\"Beklenmedik Bir Hata Oluştu!\",\"process\":\"DIGER\"}],\"expLevel\":\"ERROR\"}"
     }
   ]
 }
