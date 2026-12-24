@@ -2,263 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-17T16:44:28.153055+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 15,
-          "parsed_items": 15,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 2,
-          "in_7_day_window": 2,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Gi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 504,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 13,
-          "duplicate_in_this_run": 3,
-          "url_seen_within_7_days": 31,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 453,
-          "accepted_as_candidate": 4
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/-milli-para-atlet-fatma-damla-aydinin-hayali-los-angelesta-altin-madalya-kazanmak/1833324",
-          "published_at": "2026-12-17T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Milli para atlet Fatma Damla Aydın 2028'de altın madalya hedefliyor",
-          "summary": "2024 Paris Paralimpik Oyunları'nda bronz madalya kazanan milli para atlet Fatma Damla Aydın, 2028 Los Angeles Paralimpik Oyunları'nda altın madalya kazanmak için çalışmalarına devam ediyor. Samsun'da erken yaşta atletizme başlayan 24 yaşındaki özel sporcu, uzun atlama, pentatlon ve heptatlon branşlarında mücadele ediyor. Antrenörü Aytunç Göz gözetiminde hazırlanan sporcu, disiplinli çalışmalarının meyvesini uluslararası şampiyonluklarla topladı. Paris'teki başarısının ardından büyük hedefler koyan Aydın, ailesinin ve federasyonunun desteğiyle çalıştığını belirtti. En büyük hayalinin İstiklal Marşı'nı dünyaya dinletmek olduğunu ifade eden milli atlet, Cumhurbaşkanı Recep Tayyip Erdoğan'ın huzuruna çıkmayı amaçlıyor. Fatma Damla Aydın, 9-15 Mart 2027 tarihlerinde Bulgaristan'da düzenlenecek Avrupa Şampiyonası'na da altın madalya hedefiyle hazırlanıyor.",
-          "detail_summary": "Milli para atlet Fatma Damla Aydın, 2024 Paris Paralimpik Oyunları'nda uzun atlamada elde ettiği 5,73 metrelik derecesiyle bronz madalya kazanmıştı. Samsun'da küçük yaşlarda atletizme adım atan 24 yaşındaki özel sporcu, T20 kategorisinde uzun atlama, pentatlon ve heptatlon branşlarında yarışıyor. Türkiye Özel Sporcular Spor Federasyonu Milli Takım Antrenörü Aytunç Göz yönetiminde hazırlıklarını sürdüren milli sporcunun en büyük hedefi 2028 Los Angeles Paralimpik Oyunları'nda altın madalya kazanmak. Antrenörünün inancı ve disiplinli çalışmaları sayesinde pes etmediğini belirten Aydın, geçmişte Avrupa ve dünya şampiyonlukları elde ettiğini aktardı. Paris'te kazandığı tarihi madalyanın arkasında yoğun antrenmanlar ve büyük fedakarlıklar bulunduğunu vurgulayan milli atlet, federasyon başkanı Birol Aydın'ın desteğinin kendileri için önemli bir motivasyon kaynağı olduğunu dile getirdi. Asıl amacının İstiklal Marşı'nı tüm dünyaya dinletmek ve Türk bayrağını zirvede dalgalandırmak olduğunu söyleyen Aydın, altın madalya ile Cumhurbaşkanı Recep Tayyip Erdoğan'ın huzuruna çıkmak istediğini ifade etti. Milli para atlet ayrıca 9-15 Mart 2027 tarihlerinde Bulgaristan'da gerçekleştirilecek Avrupa Şampiyonası'na katılarak 8. altın madalyasını kazanmak için mücadele edeceğini sözlerine ekledi.",
-          "decision": "publish",
-          "site_published_at": "2026-12-17T16:44:28.153055+00:00"
-        },
-        {
-          "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/agrida-saglik-calisanlari-evde-bakim-hastalarina-ulasmak-icin-karli-daglari-asiyor/1833323",
-          "published_at": "2026-12-17T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor",
-          "summary": "Ağrı'da sağlık çalışanları kış şartlarında evde bakım hizmetine ihtiyaç duyan hastalara ulaşmaktadır. İl Sağlık Müdürlüğü Evde Sağlık Birimi ekipleri kronik, engelli ve yatağa bağımlı bireyleri ziyaret etmektedir. Kar ve tipiye rağmen fedakarca görev yapan ekipler kasım ayında iki binin üzerinde ziyaret gerçekleştirmiştir. Doktor ve sağlık personelleri hastaların muayene, tedavi ve ilaç takiplerini evlerinde yapmaktadır. Zorlu coğrafi koşullara ve yolda kalma tehlikesine rağmen sağlık hizmeti kesintisiz sürdürülmektedir.",
-          "detail_summary": "Ağrı'da sağlık çalışanları kışın etkisini artırdığı köylerde evde bakım hizmetine ihtiyaç duyan hastalara ulaşmak için karlı dağları ve zorlu yolları aşmaktadır. İl Sağlık Müdürlüğü bünyesindeki Evde Sağlık Birimi ekipleri, hastanelerdeki tedavisi biten ancak evde tıbbi takibe ihtiyaç duyan vatandaşlara hizmet vermektedir. Ekipler kronik hastalığı bulunan, engelli, yatağa bağımlı ve serebral palsi tanısı olan hastaları düzenli aralıklarla ziyaret etmektedir. Ziyaretlerde hastaların muayeneleri yapılmakta, ilaç takipleri gerçekleştirilmekte ve gerekiyorsa reçeteler düzenlenmektedir. Kış mevsiminde kar yağışı ve dondurucu soğukların etkili olduğu köylerde görev yapan personel zaman zaman yolda mahsur kalmaktadır. İl genelinde dokuz ekip halinde çalışan birim sekiz yüz seksen bir hastanın takibini sürdürmektedir. Özverili sağlık çalışanları kasım ayı içerisinde hastalara toplam iki bin üç yüz beş ziyaret gerçekleştirmiştir.",
-          "decision": "publish",
-          "site_published_at": "2026-12-17T16:44:28.153055+00:00"
-        },
-        {
-          "title": "İşitme engellilerin Kur'an öğrenmesine işaret diliyle katkı sağlıyor",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/isitme-engellilerin-kuran-ogrenmesine-isaret-diliyle-katki-sagliyor/1833319",
-          "published_at": "2026-12-17T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Adana'da işitme engelli bireylere işaret diliyle Kur'an eğitimi veriliyor",
-          "summary": "Adana İl Müftülüğü Engelli Koordinatörü Şule Taş, işitme engelli bireylere işaret diliyle Kur'an-ı Kerim ve dini bilgiler öğretiyor. Müftülük ile Halk Eğitimi Merkezi işbirliğinde düzenlenen kurslarda eğitim alan Taş, kursiyerlerin hatim yapmasına destek oluyor. Kur'an harfleri Türkçe karşılıklarıyla anlatılırken, kursiyerler elleriyle harf harf yazarak öğrenme sürecine katılıyor. Eğitimlerde ayrıca ayetlerin anlamları, emir ve yasakları da işitme engelli katılımcılara aktarılıyor. Kursiyerlerden Ebru Çatal, engel durumunun öğrenmeye engel olmadığını belirterek 4 kez hatmettiğini kaydetti.",
-          "detail_summary": "Adana'da görev yapan İl Müftülüğü Engelli Koordinatörü ve Kur'an öğreticisi Şule Taş, altı yıldır işaret diliyle işitme engelli bireylere eğitim veriyor. Merkez Çukurova ilçesindeki Abdulbaki-Fatma Siverekli Kız Kur'an Kursu'nda çalışan Taş, Türk İşaret Dili Kursu'nu tamamlayıp sertifika aldıktan sonra özel bir kurumda tercümanlık eğitimi de aldı. Adana İl Müftülüğünün 2020 yılında başlattığı kurslar kapsamında elifba, Kur'an-ı Kerim ve dini bilgiler dersleri veriliyor. Öğretici Taş, harflerin Türkçe karşılıklarını yazarak gösterdiklerini ve kursiyerlerin tüm Kur'an-ı Kerim'i yazarak hatmettiğini belirtti. Eğitimlerde kursiyerlere sadece harfler değil, aynı zamanda Kur'an'ın anlamı, emir ve yasakları da anlatılıyor. Kursiyer Ebru Çatal, işaret diliyle verilen bu destek sayesinde Kur'an-ı Kerim'i dört kez hatmettiğini ifade etti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-17T16:44:28.153055+00:00"
-        },
-        {
-          "title": "Evde sağlık hizmetlerinde yeni dönem: Aile hekimleri de dahil oluyor",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/evde-saglik-hizmetlerinde-yeni-donem-aile-hekimleri-de-dahil-oluyor-966921.html",
-          "published_at": "2026-12-17T08:56:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Evde sağlık hizmetlerinde yeni dönem: Aile hekimleri de dahil oluyor",
-          "summary": "Sağlık Bakanlığı tarafından geliştirilen yeni model kapsamında aile hekimleri de evde sağlık hizmetlerine dahil ediliyor. Türkiye genelinde 1 Ocak'ta devreye alınacak sistem sayesinde hastaların taburculuk sonrası takibi daha etkin yapılacak. Başvurular artık e-Nabız ve MHRS üzerinden de gerçekleştirilebilecek. 80 yaş üzeri ve yatağa tam bağımlı vatandaşların rapor yenileme işlemleri evlerinde yürütülecek. ESKOM merkezleri taburculuk sürecindeki koordinasyon yükünü üstlenecek. Sistem, yatağa bağlı ve kronik hastalığı bulunan bireylerin sağlık hizmetlerine kesintisiz erişimini amaçlıyor.",
-          "detail_summary": "Sağlık Bakanlığı, evde sağlık hizmetlerini daha nitelikli hale getirmek amacıyla yeni bir model hayata geçiriyor. Kamu Hastaneleri Genel Müdürü Muhammed Emin Demirkol, sistemin 81 ilde 1 Ocak itibarıyla tamamen devreye gireceğini açıkladı. Türkiye genelinde yaklaşık 7 bin sağlık personeli ve 86 merkezle yürütülen çalışmalara aile hekimleri de entegre edildi. Dijital altyapıyla desteklenen yeni sistem sayesinde vatandaşlar aile hekimlikleri üzerinden de takip edilebilecek. Taburculuk sonrasında palyatif bakım veya evde sağlık ihtiyacı olan hastaların yönlendirme işlemleri ESKOM tarafından koordine edilecek. Evde sağlık başvurusu için mevcut kanallara e-Nabız ve MHRS sistemleri de eklendi. Özellikle 80 yaş ve üzerindeki vatandaşlar bu dijital kanallar üzerinden talepte bulunabilecek. Ayrıca 80 yaş üstü ve yatağa tam bağımlı bireylerin rapor yenileme süreçleri geldiğinde ekipler otomatik olarak evlerine yönlendirilecek.",
-          "decision": "publish",
-          "site_published_at": "2026-12-17T16:44:28.153055+00:00"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-17T22:19:09.469214+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6708,6 +6451,217 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-24T00:29:17.346745+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 1,
+          "health_probe": false,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 1,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır.",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 12,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 33,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 456,
+          "accepted_as_candidate": 0
+        },
+        "examples": {
+          "url_seen_within_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
+            }
+          ],
+          "older_than_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Felç geçirdi, öğretmenlikten vazgeçmedi"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
+            }
+          ],
+          "already_published": [
+            {
+              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+              "title": "Karlıova'da \"Vefa\" ekipleri kar yağışına rağmen engelli, hasta ve yaşlıların yardımına koşuyor"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+              "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
+            }
+          ]
+        },
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": []
     }
   ],
   "system_incidents": [
@@ -7582,14 +7536,6 @@
       "reported_at": "2026-12-23T17:25:54.475007+00:00",
       "resolved_at": "2026-12-23T17:27:11.578438+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/51394068742"
-    },
-    {
-      "component": "news-source:Gelir İdaresi Başkanlığı – Güncel Duyurular",
-      "first_seen": "2026-12-23T19:11:43.232279+00:00",
-      "last_seen": "2026-12-23T19:11:43.232279+00:00",
-      "occurrences": 1,
-      "status": "pending_24h",
-      "details": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page"
     },
     {
       "component": "news-workflow-stale",
