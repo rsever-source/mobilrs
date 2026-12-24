@@ -1020,6 +1020,46 @@ def _gib_api_items(source):
                 time.sleep(attempt)
                 continue
 
+            # GİB'nin listPublish uç noktası zaman zaman HTTP 400 ile
+            # genel "DIGER / Beklenmedik Bir Hata Oluştu" yanıtı verebiliyor.
+            # Aynı isteğin hemen önce/sonra başarılı olabildiği görüldüğünden,
+            # yalnızca bu belirli geçici uygulama hatasını sınırlı olarak tekrarla.
+            if candidate.status_code == 400:
+                try:
+                    error_payload = candidate.json()
+                except ValueError:
+                    error_payload = None
+                error_messages = (
+                    error_payload.get("messages", [])
+                    if isinstance(error_payload, dict) else []
+                )
+                transient_gib_error = (
+                    isinstance(error_payload, dict)
+                    and str(error_payload.get("status", "")) == "400"
+                    and str(error_payload.get("apiPath", "")).endswith(
+                        "/api/gibportal/duyuru/listPublish"
+                    )
+                    and any(
+                        isinstance(message, dict)
+                        and message.get("type") == "ERROR"
+                        and message.get("text") == "Beklenmedik Bir Hata Oluştu!"
+                        and message.get("process") == "DIGER"
+                        for message in error_messages
+                    )
+                )
+                if transient_gib_error:
+                    will_retry = attempt < 3
+                    print(
+                        "GİB geçici uygulama hatası; yeniden denenecek:",
+                        {"source": source["name"], "stage": "gib_api",
+                         "page": page, "attempt": attempt,
+                         "max_attempts": 3, "status": 400,
+                         "retry": will_retry, "retry_after_s": attempt}
+                    )
+                    if will_retry:
+                        time.sleep(attempt)
+                        continue
+
             if candidate.status_code != 200:
                 response = candidate
                 break
