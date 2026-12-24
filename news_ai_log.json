@@ -2,280 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-18T16:23:48.161587+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 14,
-          "parsed_items": 14,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 2,
-          "in_7_day_window": 2,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 503,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 16,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 34,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 448,
-          "accepted_as_candidate": 5
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "17.12.2026 Kardeş Aile Sosyal Konut Projesi'nin temeli atıldı Haberin Detayı",
-          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
-          "url": "https://www.aile.gov.tr/haberler/kardes-aile-sosyal-konut-projesinin-temeli-atildi/",
-          "published_at": "2026-12-17T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, genel sosyal konut projesi ve temel atma töreniyle ilgili olup engelli hakları veya hizmetleriyle doğrudan bir bağı bulunmamaktadır.",
-          "reject_label": "Sosyal konut",
-          "generated_title": "İstanbul'da Kardeş Aile Sosyal Konut Projesi'nin Temeli Atıldı",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        },
-        {
-          "title": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
-          "published_at": "2026-12-18T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "2027 Yılı SGK Vakıf Üniversiteleri Sağlık Hizmeti Satın Alım Sözleşmesi Yayımlandı",
-          "summary": "Sosyal Güvenlik Kurumu, 2027 yılına yönelik vakıf üniversitelerinden sağlık hizmeti satın alım sözleşmesini duyurdu. Genel Sağlık Sigortası Genel Müdürlüğü tarafından yayımlanan düzenleme kurumun resmi internet sitesinde paylaşıldı. Sözleşme metni ve ilgili kılavuzlar duyuru ekinde vatandaşların erişimine sunuldu. Bu düzenleme, vakıf üniversitesi hastanelerinden sağlık hizmeti alan tüm sigortalıları ilgilendiriyor. Engelli bireylerin sağlık hizmetlerine erişimini ve tedavi süreçlerini doğrudan etkileyen bir gelişmedir. Güncel sözleşme detaylarına ve kullanım kılavuzuna SGK'nın resmi web sayfasından ulaşılabiliyor.",
-          "detail_summary": "Sosyal Güvenlik Kurumu, 2027 yılı içerisinde geçerli olacak vakıf üniversitelerinden sağlık hizmeti satın alım sözleşmesini resmi olarak yayımladı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından hazırlanan duyuru 18 Aralık 2026 tarihinde paylaşıldı. Kurumun web sitesinde yayımlanan duyuru kapsamında sözleşme metni ve vakıf üniversiteleri hastaneleri kullanım kılavuzu yer alıyor. Söz konusu düzenleme, vakıf hastanelerinden sunulan sağlık hizmetlerinin çerçevesini ve koşullarını belirliyor. Bu gelişme, genel sağlık sigortası kapsamında hastanelerden hizmet alan bireylerin tedavi süreçlerini doğrudan ilgilendiriyor. Engelli bireylerin sağlık hizmetlerine kesintisiz erişimi açısından da önem taşıyan bu düzenleme resmi belgeler üzerinden incelenebiliyor. İlgili tüm dokümanlara ve güncel kılavuzlara Sosyal Güvenlik Kurumunun resmi internet adresinden erişim sağlanabiliyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-18T16:23:48.161587+00:00"
-        },
-        {
-          "title": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
-          "published_at": "2026-12-18T00:00:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": true,
-          "duplicate": true,
-          "duplicate_reason": "Mevcut sitedeki 18 Aralık 2026 tarihli 2027 Yılı SGK Vakıf Üniversiteleri Sağlık Hizmeti Satın Alım Sözleşmesi haberi ile aynı konuyu ve duyuruyu anlatmaktadır.",
-          "duplicate_label": "Aynı duyuru",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "2027 Yılı Vakıf Üniversiteleri Sağlık Hizmeti Satın Alım Sözleşmesi Yayımlandı",
-          "summary": "Sosyal Güvenlik Kurumu tarafından 2027 yılına yönelik yeni sağlık hizmeti satın alım sözleşmesi duyuruldu. Genel Sağlık Sigortası Genel Müdürlüğü tarafından yayımlanan düzenleme resmi web sitesinde paylaşıldı. Sözleşme metni ve ilgili rehberler vatandaşların erişimine sunuldu. Vakıf üniversitesi hastanelerinden sağlık hizmeti alan tüm sigortalıları ilgilendiren bir gelişmedir. Engelli bireylerin sağlık hizmetlerine erişimini ve tedavi süreçlerini doğrudan etkilemektedir. Güncel sözleşme detaylarına SGK'nın resmi internet sayfasından ulaşılabiliyor.",
-          "detail_summary": "Sosyal Güvenlik Kurumu, 2027 yılına ilişkin tıp fakülteleri bulunan vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastanelerden sağlık hizmeti satın alım sözleşmesini duyurdu. Genel Sağlık Sigortası Genel Müdürlüğü tarafından hazırlanan düzenleme kurumun resmi internet sitesinde paylaşıldı. Sözleşme metni ve ilgili kılavuzlar duyuru ekinde vatandaşların erişimine sunuldu. Bu düzenleme, vakıf üniversitesi hastanelerinden sağlık hizmeti alan tüm sigortalıları yakından ilgilendiriyor. Engelli bireylerin sağlık hizmetlerine kesintisiz erişimini ve tedavi süreçlerini doğrudan etkileyen bir gelişmedir. Güncel sözleşme detaylarına ve kullanım kılavuzuna SGK'nın resmi web sayfasından ulaşılabiliyor.",
-          "decision": "duplicate"
-        },
-        {
-          "title": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Sağlık Hizmeti Sunucularından Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Saglik-Hizmeti-Sunucularindan-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-50-49",
-          "published_at": "2026-12-18T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "2027 Yılı SGK Özel Sağlık Hizmeti Sunucuları Sözleşmesi Yayımlandı",
-          "summary": "Sosyal Güvenlik Kurumu, 2027 yılına yönelik özel sağlık hizmeti sunucularından sağlık hizmeti satın alım sözleşmesini yayımladı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından yapılan duyuru kurumun resmi web sitesinde paylaşıldı. Sözleşme metni ve ilgili kılavuzlar duyuru ekinde vatandaşların erişimine sunuldu. Bu düzenleme, özel hastanelerden sağlık hizmeti alan sigortalıları ilgilendiriyor. Engelli bireylerin sağlık hizmetlerine erişimini ve tedavi süreçlerini doğrudan etkileyen bir gelişmedir. Güncel sözleşme detaylarına SGK'nın resmi sayfasından ulaşılabiliyor.",
-          "detail_summary": "Sosyal Güvenlik Kurumu, 2027 yılına ait özel sağlık hizmeti sunucularından sağlık hizmeti satın alım sözleşmesini kamuoyuna duyurdu. Genel Sağlık Sigortası Genel Müdürlüğü tarafından hazırlanan sözleşme metni ve kullanım kılavuzu kurumun resmi internet sitesinde yayımlandı. Yayımlanan bu düzenleme, özel hastanelerden sağlık hizmeti alan tüm sigortalı vatandaşları doğrudan ilgilendiriyor. Özellikle engelli bireylerin sağlık hizmetlerine erişimi, tedavi süreçleri ve hastane hizmetlerinden yararlanması bakımından önem taşıyor. Vatandaşlar güncel sözleşme detaylarına ve Özel Sağlık Hizmeti Sunucusu kullanım kılavuzuna SGK'nın resmi web sayfasından erişebiliyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-18T16:23:48.161587+00:00"
-        },
-        {
-          "title": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-          "source": "Sosyal Güvenlik Kurumu – Duyurular",
-          "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-50-22",
-          "published_at": "2026-12-18T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "SGK'dan 2027 Yılı Özel Diyaliz Merkezleri Sağlık Hizmeti Satın Alım Sözleşmesi Yayımlandı",
-          "summary": "Sosyal Güvenlik Kurumu tarafından 2027 yılına yönelik özel diyaliz merkezlerinden sağlık hizmeti satın alım sözleşmesi yayımlandı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından paylaşılan duyuru kurumun resmi web sitesinde yer aldı. Sözleşme metni ve ilgili kılavuzlar vatandaşların erişimine sunuldu. Bu düzenleme, diyaliz hizmeti alan tüm sigortalıları ilgilendiriyor. Kronik böbrek rahatsızlığı bulunan ve diyaliz tedavisi gören engelli bireylerin sağlık hizmetlerine erişimini etkileyen bir gelişmedir. Güncel sözleşme detaylarına SGK'nın resmi sayfasından ulaşılabiliyor.",
-          "detail_summary": "Sosyal Güvenlik Kurumu, 2027 yılına ilişkin özel diyaliz merkezlerinden sağlık hizmeti satın alım sözleşmesini kamuoyuyla paylaştı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından hazırlanan duyuru metni kurumun resmi internet sitesinde yayımlandı. Sözleşme metni ile birlikte özel sağlık hizmeti sunucularına yönelik kullanım kılavuzu da vatandaşların erişimine sunuldu. Bu düzenleme, özel diyaliz merkezlerinden sağlık hizmeti alan tüm sigortalı bireyleri doğrudan ilgilendiriyor. Kronik böbrek yetmezliği bulunan ve düzenli diyaliz tedavisi almak zorunda olan engelli bireylerin tedavi süreçlerini etkiliyor. Sağlık hizmetlerine kesintisiz erişim açısından önem taşıyan sözleşmenin detaylarına SGK'nın resmi web sayfasından ulaşılabiliyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-18T16:23:48.161587+00:00"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-18T22:13:58.585274+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6673,6 +6399,217 @@
           "site_published_at": "2026-12-24T17:22:14.571709+00:00"
         }
       ]
+    },
+    {
+      "run_at": "2026-12-24T23:07:03.811730+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 12,
+          "parsed_items": 12,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır.",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 500,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 12,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 31,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 457,
+          "accepted_as_candidate": 0
+        },
+        "examples": {
+          "url_seen_within_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
+            }
+          ],
+          "older_than_7_days": [
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelli Yaşam",
+              "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor"
+            }
+          ],
+          "already_published": [
+            {
+              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+              "title": "Karlıova'da \"Vefa\" ekipleri kar yağışına rağmen engelli, hasta ve yaşlıların yardımına koşuyor"
+            },
+            {
+              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+              "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
+            }
+          ]
+        },
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": []
     }
   ],
   "system_incidents": [
@@ -7558,14 +7495,6 @@
       "reported_at": "2026-12-24T00:29:03.430761+00:00",
       "resolved_at": "2026-12-24T00:30:00.978727+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/51473358227"
-    },
-    {
-      "component": "news-source:Gelir İdaresi Başkanlığı – Güncel Duyurular",
-      "first_seen": "2026-12-24T17:23:19.109795+00:00",
-      "last_seen": "2026-12-24T17:23:19.109795+00:00",
-      "occurrences": 1,
-      "status": "pending_24h",
-      "details": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page"
     }
   ]
 }
