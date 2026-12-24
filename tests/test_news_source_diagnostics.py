@@ -669,6 +669,40 @@ class GibApiRetryTests(unittest.TestCase):
         self.assertEqual(calls, 3)
         self.assertIn("ReadTimeout", diagnostic["error"])
 
+    def test_gib_transient_application_400_retries_then_success(self):
+        transient = FakeGibResponse(
+            status_code=400,
+            payload={
+                "status": 400,
+                "apiPath": "uri=/api/gibportal/duyuru/listPublish",
+                "messages": [{
+                    "type": "ERROR",
+                    "text": "Beklenmedik Bir Hata Oluştu!",
+                    "process": "DIGER",
+                }],
+            },
+        )
+        _, calls, diagnostic = self._run([transient, FakeGibResponse()])
+        self.assertEqual(calls, 2)
+        self.assertIsNone(diagnostic["error"])
+
+    def test_three_gib_transient_application_400_responses_stop_after_three_attempts(self):
+        transient = FakeGibResponse(
+            status_code=400,
+            payload={
+                "status": 400,
+                "apiPath": "uri=/api/gibportal/duyuru/listPublish",
+                "messages": [{
+                    "type": "ERROR",
+                    "text": "Beklenmedik Bir Hata Oluştu!",
+                    "process": "DIGER",
+                }],
+            },
+        )
+        _, calls, diagnostic = self._run([transient, transient, transient])
+        self.assertEqual(calls, 3)
+        self.assertIn("HTTP 400", diagnostic["error"])
+
     def test_client_error_is_not_retried(self):
         _, calls, diagnostic = self._run([
             FakeGibResponse(status_code=400, text="bad request")
