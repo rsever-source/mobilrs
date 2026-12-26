@@ -7519,6 +7519,15 @@
       "occurrences": 1,
       "status": "pending_24h",
       "details": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page"
+    },
+    {
+      "component": "news-workflow-stale",
+      "first_seen": "2026-12-26T16:28:37.428829+00:00",
+      "last_seen": "2026-12-26T16:28:37.428829+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "5 saatten uzun süredir başarılı zamanlanmış haber çalışması yok (5.30 saat). Otomatik kurtarma tetiklemesi deneniyor. Son başarılı zamanlanmış haber çalışması: 423; tamamlanma: 2026-12-26T11:10:24Z; geçen süre: 5.30 saat; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/51939086654 Yeniden tetikleme GitHub tarafından kabul edildi; haber workflow'unun sonucunu tamamlanma raporu üzerinden izle.",
+      "reported_at": "2026-12-26T16:28:37.428829+00:00"
     }
   ]
 }
