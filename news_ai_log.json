@@ -2,205 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-19T19:54:18.517897+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 17,
-          "parsed_items": 17,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 2,
-          "in_7_day_window": 2,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş ",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 506,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 18,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 29,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 458,
-          "accepted_as_candidate": 1
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Ambulans helikopter 12 yaşındaki çocuk için havalandı",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/ambulans-helikopter-12-yasindaki-cocuk-icin-havalandi-967182.html",
-          "published_at": "2026-12-19T15:23:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber, genel sağlık ve acil sevk vakası niteliğinde olup engelli hakları veya özel politika gerektiren doğrudan bir unsuru içermemektedir.",
-          "reject_label": "Genel sağlık",
-          "generated_title": "Tokat'ta tedavi gören 12 yaşındaki çocuk ambulans helikopterle Ankara'ya sevk edildi",
-          "summary": "Tokat Devlet Hastanesi Çocuk Yoğun Bakım Ünitesi'nde tedavi gören 12 yaşındaki H.Ö. ileri düzey tetkik ve tedavi için Ankara'ya gönderildi. Hastada kalp ve akciğer zarları arasında tekrarlayan sıvı birikimi tespit edildiği bildirildi. Sağlık ekiplerinin koordinesinde ambulansla Tokat Havalimanı'na ulaştırılan hasta helikoptere alındı. Çocuğun ileri tedavisi için Ankara Etlik Şehir Hastanesi Çocuk Kardiyoloji Kliniği'ne sevk edildiği açıklandı.",
-          "detail_summary": "Tokat Devlet Hastanesi Çocuk Yoğun Bakım Ünitesi'nde tedavi altında bulunan 12 yaşındaki H.Ö. adlı hasta için acil sevk operasyonu düzenlendi. Hastada kalp ve akciğer zarları arasında tekrarlayan sıvı birikimi durumu görüldüğü ve bu nedenle ileri tetkik ve tedaviye ihtiyaç duyulduğu belirtildi. Yetkililerin kararıyla hastanın Ankara Etlik Şehir Hastanesi Çocuk Kardiyoloji Kliniği'ne sevk edilmesine karar verildi. Tokat'taki sağlık ekipleri tarafından ambulansla Tokat Havalimanı'na getirilen çocuk, burada bekleyen hava ambulansına nakledildi. Ambalans helikoptere alınan 12 yaşındaki hasta, Ankara'daki hastaneye ulaştırılmak üzere havalandı.",
-          "decision": "reject"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-19T23:13:29.948093+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6575,6 +6376,245 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-26T11:09:12.689343+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [
+        {
+          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
+          "error": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page",
+          "kind": "source_fetch_error"
+        }
+      ],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 15,
+          "parsed_items": 15,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 19,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 19,
+          "detail_successes": 19,
+          "parsed_items": 19,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 0,
+          "parsed_items": 0,
+          "keyword_eliminated": 0,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page",
+          "eliminated_examples": []
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 502,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 12,
+          "duplicate_in_this_run": 3,
+          "url_seen_within_7_days": 29,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 453,
+          "accepted_as_candidate": 5
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Gözlerindeki rahatsızlığına rağmen resim tutkusundan vazgeçmiyor",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gozlerindeki-rahatsizligina-ragmen-resim-tutkusundan-vazgecmiyor/1833393",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Göz kası felcine rağmen resim tutkusundan vazgeçmedi",
+          "summary": "Burdur'da yaşayan 25 yaşındaki Eray Altan, doğuştan göz kası felcine rağmen resim sanatıyla ilgileniyor. Yeteneği öğretmenleri tarafından fark edilen Altan, güzel sanatlar lisesi ve üniversite eğitimini başarıyla tamamladı. Özel gereksinimli bireylerle çalışan ve çeşitli sergiler açan genç sanatçı, akademik kariyer hedefliyor. Gözlerindeki ağrılara ve zorluklara rağmen resim yapmaktan vazgeçmeyen Altan, azmiyle çevresindekilere örnek oluyor. Engelli bireylere pes etmeme çağrısında bulunan Altan, hedefleri için diğer insanlardan daha çok çalışılması gerektiğini belirtiyor.",
+          "detail_summary": "Burdur'un Bucak ilçesinde hayatını sürdüren 25 yaşındaki Eray Altan, tıpta oftalmopleji olarak bilinen doğuştan göz kası felciyle yaşıyor. Gözlerini farklı yönlere hareket ettiremeyen Altan'ın resim yeteneği ilkokul ve ortaokul yıllarında öğretmenleri tarafından keşfedildi. Burdur Güzel Sanatlar Lisesi'ni bitiren Altan, 2024 yılında Çorum Hitit Üniversitesi Resim Bölümü'nden mezun olarak formasyon aldı. Özel bir eğitim kurumunda öğretmenlik deneyimi yaşayan sanatçı, Kocaaliler beldesindeki İncir Festivali'nde kişisel sergi açtı. Şimdilerde yüksek lisans sınavlarına hazırlanan Altan, aynı zamanda özel sektörde garsonluk yaparak geçimini sağlamaya çalışıyor. Çalışma sürecinde yaşadığı yoğun göz ağrılarına rağmen resim tutkusundan asla vazgeçmediğini vurguluyor. Diğer engelli bireylere hedefleri doğrultusunda daha fazla çalışmaları gerektiğini tavsiye eden Altan, eğitim hayatı boyunca akranlarından çok daha fazla eskiz defteri bitirdiğini ifade ediyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-26T11:09:12.689343+00:00"
+        },
+        {
+          "title": "Görme engelli milli sporcu başarılarıyla yolunu aydınlatıyor",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gorme-engelli-milli-sporcu-basarilariyla-yolunu-aydinlatiyor-/1833392",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Görme engelli milli sporcu Burak Can Gökçe'nin başarı hikayesi",
+          "summary": "Golbol Erkek Milli Takımı'nda forma giyen yüzde 60 görme engelli Burak Can Gökçe, kariyerindeki şampiyonlukların ardından milli takım kampına seçilmenin mutluluğunu yaşıyor. Pamukkale Üniversitesi mezunu olan 23 yaşındaki sporcu, Aksaray Paralimpik Oyunları Hazırlık Merkezi'nde günde çift antrenmanla hazırlıklarını sürdürüyor. Özbekistan'ın başkenti Taşkent'te düzenlenecek Dünya Oyunları Goalball Şampiyonası'nda altın madalya hedeflediklerini belirten Gökçe, bu turnuvanın 2028 Los Angeles Paralimpik Oyunları için kota taşıdığını vurguladı. Sporun hayatındaki önemine dikkat çeken milli sporcu, diğer engelli bireylere de golbol yapmaları yönünde çağrıda bulundu.",
+          "detail_summary": "Uşak'ta yüzde 60 görme engelli olarak dünyaya gelen 23 yaşındaki Burak Can Gökçe, ortaokul döneminde beden eğitimi öğretmeninin yönlendirmesiyle golbol branşıyla tanıştı. Gökçe, 2018 yılından bu yana farklı kulüplerle lig şampiyonlukları ve Deprem Kupası şampiyonluğu gibi birçok başarı elde etti. Özbekistan'ın başkenti Taşkent'te 26 Mayıs-6 Haziran 2027 tarihlerinde düzenlenecek Dünya Oyunları Goalball Şampiyonası'na hazırlanan milli takım kadrosuna ilk kez seçildi. Milli takım, organizasyon öncesinde Aksaray Paralimpik Oyunları Hazırlık Merkezi'nde günde çift antrenmanla yoğun bir kamp dönemi geçiriyor. Şampiyon olacak takımın 2028 Los Angeles Paralimpik Oyunları'na kota alacağını belirten Gökçe, ülkelerini en iyi şekilde temsil etmek istediklerini ifade etti. Pamukkale Üniversitesi Beden Eğitimi ve Spor Öğretmenliği Bölümü mezunu olan sporcu, sahanın kendilerini güçlü ve bağımsız hissettirdiğini belirterek engelli bireylere golbol yapmalarını tavsiye etti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-26T11:09:12.689343+00:00"
+        },
+        {
+          "title": "Cam kemik hastası doktor, başarı hikayesiyle \"İlham Veren Mezun\" ödülü aldı",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/cam-kemik-hastasi-doktor-basari-hikayesiyle-ilham-veren-mezun-odulu-aldi/1833391",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Cam kemik hastası doktor Hamza Mesut Ağır'a \"İlham Veren Mezun\" ödülü",
+          "summary": "Doğuştan cam kemik hastası olan Dr. Hamza Mesut Ağır, başarı hikayesiyle mezun olduğu üniversite tarafından \"İlham Veren Mezun\" ödülüne layık görüldü. Çankırı Devlet Hastanesi acil servisinde yaklaşık 4 aydır görev yapan Ağır, hastalarından genellikle çok pozitif tepkiler alıyor. Annesinin desteğiyle tıp eğitimini tamamlayan genç doktor, uzmanlık eğitimini psikiyatri alanında sürdürmeyi hedefliyor. Ödül törenine katılan anne Hatice Ağır ise oğlunun desteğiyle açıköğretimde eğitime başlayarak engelli bakım ve rehabilitasyon bölümünde öğrenci oldu. Anne Ağır, özel gereksinimli çocuğu bulunan annelere örnek olmak istediğini belirtti.",
+          "detail_summary": "Doğuştan osteogenesis imperfecta yani cam kemik hastalığı bulunan Dr. Hamza Mesut Ağır, tıp eğitimini aldığı Lokman Hekim Üniversitesi tarafından \"İlham Veren Mezun\" ödülü ile ödüllendirildi. Üniversitenin 9. kuruluş yıl dönümünde düzenlenen programda ödülünü alan Ağır, Çankırı Devlet Hastanesine atandığını ve yaklaşık 4 aydır acil serviste görev yaptığını belirtti. Günlük acil hasta sayısının zaman zaman 130'u geçtiğini ifade eden genç doktor, hastaların kendisini gördüğünde şaşırdığını ancak sonrasında çok olumlu ve tebrik edici tepkiler aldığını kaydetti. 6 yıllık tıp eğitimi boyunca üniversitesinden önemli destekler gördüğünü vurgulayan Ağır, dünyada tekerlekli sandalye kullanan hekimlerin başarı hikayelerinden cesaret aldığını dile getirdi. İlerleyen kariyerinde uzmanlık eğitimini psikiyatri alanında tamamlamayı hedefleyen Hamza Mesut Ağır, doğrudan hasta bakmasının sözlü bir mesajdan ziyade başlı başına bir mesaj olduğunu ifade etti. Törende oğlunu yalnız bırakmayan anne Hatice Ağır, bu süreci hiçbir zaman zorluk olarak görmediğini ve oğlunu vatanına milletine hayırlı bir birey olarak yetiştirmeye çalıştığını söyledi. Hamza'nın üniversiteye başlamasının ardından okumaya karar veren anne Ağır, açıköğretimde engelli bakım ve rehabilitasyon ikinci sınıf öğrencisi olduğunu ve oğlunun artık kendi velisi konumuna geldiğini belirtti.",
+          "decision": "publish",
+          "site_published_at": "2026-12-26T11:09:12.689343+00:00"
+        },
+        {
+          "title": "Erken başlayan grip dalgasına karşı el hijyeni, maske ve aşı uyarısı",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/erken-baslayan-grip-dalgasina-karsi-el-hijyeni-maske-ve-asi-uyarisi-967968.html",
+          "published_at": "2026-12-26T09:17:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel sağlık ve grip dalgasına ilişkin önlemleri konu almakta olup, engelli bireylere yönelik özel ve doğrudan bir politika veya düzenleme içermemektedir.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Erken Başlayan Grip Dalgasına Karşı Maske ve Aşı Uyarısı",
+          "summary": "Sağlık uzmanları, bu sezon erken başlayan grip dalgasına karşı el hijyeni, maske kullanımı ve aşılanma çağrısında bulundu. Halk Sağlığı verilerine göre, solunum yolu virüslerindeki pozitiflik oranları geçen yıla kıyasla artış gösterdi. Uzmanlar, 'Süper K' olarak bilinen varyantın yeni bir hastalık olmadığını ve güncellenen aşıların bu türe karşı etkili olduğunu belirtti. Bağışıklık sisteminin korunması için düzenli uyku, dengeli beslenme ve sıvı tüketimine dikkat edilmesi önerildi. Özellikle yaşlılar, kronik rahatsızlığı bulunanlar ve bağışıklığı baskılanmış gruplar için gribin ağır seyredebileceği vurgulandı. Kapalı alanların sık sık havalandırılması ve belirti gösteren kişilerin teması sınırlandırması istendi.",
+          "detail_summary": "Sağlık Bilimleri Üniversitesi Öğretim Üyesi Prof. Dr. Ümit Savaşçı, erken başlayan grip dalgasına karşı korunma önlemlerini paylaştı. Sağlık Bakanlığı verilerine göre, bu yılın 49. haftasında influenza pozitiflik oranı yüzde 22 olarak kaydedildi. Avrupa ve dünya genelinde de benzer şekilde solunum yolu virüslerinde artış görüldüğü bildirildi. Kamuoyunda 'Süper K' olarak adlandırılan varyantın, influenza A virüsünün H3N2 alt tipi olduğu ve güncellenen aşılarca kapsandığı açıklandı. Uzmanlar, bağışıklığı güçlü tutmak için uyku düzenine, sıvı tüketimine ve bağırsak sağlığına dikkat edilmesini tavsiye etti. Gribin yaşlılar, çocuklar ve kronik hastalar gibi riskli gruplarda ölümcül olabileceği konusunda uyarıda bulunuldu.",
+          "decision": "reject"
+        },
+        {
+          "title": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi-967966.html",
+          "published_at": "2026-12-26T08:49:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel sağlık istatistikleri ve Ankara'daki sağlık yatırımlarıyla ilgilidir.",
+          "reject_label": "Genel sağlık",
+          "generated_title": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        }
+      ]
     }
   ],
   "system_incidents": [
@@ -7471,6 +7511,14 @@
       "reported_at": "2026-12-25T06:23:32.851153+00:00",
       "resolved_at": "2026-12-25T06:24:26.891243+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/51739054701"
+    },
+    {
+      "component": "news-source:Gelir İdaresi Başkanlığı – Güncel Duyurular",
+      "first_seen": "2026-12-26T11:10:17.019480+00:00",
+      "last_seen": "2026-12-26T11:10:17.019480+00:00",
+      "occurrences": 1,
+      "status": "pending_24h",
+      "details": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page"
     }
   ]
 }
