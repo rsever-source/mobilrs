@@ -7542,6 +7542,15 @@
       "occurrences": 1,
       "status": "pending_24h",
       "details": "- Kira Hesaplama/TÜFE servisi cevap vermedi. | Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/52011376253\nBaşarısız adımlar: health: Check RDV Asistan on Cloud Run"
+    },
+    {
+      "component": "workflow:349484409",
+      "first_seen": "2026-12-26T21:32:55.049269+00:00",
+      "last_seen": "2026-12-26T21:32:55.049269+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: main; çalışma no: 456; run ID: 52011376253; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/52011376253",
+      "reported_at": "2026-12-26T21:32:55.049269+00:00"
     }
   ]
 }
