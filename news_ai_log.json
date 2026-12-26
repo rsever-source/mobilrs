@@ -7534,6 +7534,14 @@
       "reported_at": "2026-12-26T16:28:37.428829+00:00",
       "resolved_at": "2026-12-26T16:29:19.784811+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/51975412458"
+    },
+    {
+      "component": "rdv-health",
+      "first_seen": "2026-12-26T21:32:37.575618+00:00",
+      "last_seen": "2026-12-26T21:32:37.575618+00:00",
+      "occurrences": 1,
+      "status": "pending_24h",
+      "details": "- Kira Hesaplama/TÜFE servisi cevap vermedi. | Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/52011376253\nBaşarısız adımlar: health: Check RDV Asistan on Cloud Run"
     }
   ]
 }
