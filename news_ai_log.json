@@ -7591,6 +7591,15 @@
       "reported_at": "2026-12-26T21:32:55.049269+00:00",
       "resolved_at": "2026-12-27T01:15:53.565553+00:00",
       "recovery_details": "Workflow: RDV Asistan Health Monitor; sonuç: success; dal: main; çalışma no: 457; run ID: 52036707575; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/52036707575"
+    },
+    {
+      "component": "news-workflow-stale",
+      "first_seen": "2026-12-27T16:59:30.637897+00:00",
+      "last_seen": "2026-12-27T16:59:30.637897+00:00",
+      "occurrences": 1,
+      "status": "reported",
+      "details": "5 saatten uzun süredir başarılı zamanlanmış haber çalışması yok (7.93 saat). Otomatik kurtarma tetiklemesi deneniyor. Son başarılı zamanlanmış haber çalışması: 428; tamamlanma: 2026-12-27T09:03:57Z; geçen süre: 7.93 saat; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/52085235153 Yeniden tetikleme GitHub tarafından kabul edildi; haber workflow'unun sonucunu tamamlanma raporu üzerinden izle.",
+      "reported_at": "2026-12-27T16:59:30.637897+00:00"
     }
   ]
 }
