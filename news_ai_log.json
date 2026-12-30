@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-23T02:39:10.960627+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 1,
-          "in_7_day_window": 1,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 501,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 15,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 36,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 450,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
-            }
-          ],
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Milli para atlet Fatma Damla Aydın'ın hayali Los Angeles'ta altın madalya kazanmak"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Bu kafenin şefleri de müşterileri de özel"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-23T11:41:09.450279+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6735,6 +6524,335 @@
           "detail_summary": "Hasta Hakları Yönetmeliği'nde yapılan önemli değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Yapılan yeni düzenlemeyle birlikte tüm sağlık kuruluşlarında Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Kurulacak dijital Hasta ve Çalışan Hakları Başvuru Sistemi sayesinde hasta ve çalışanlar görüş, öneri, talep ve şikayetlerini internet veya mobil uygulama üzerinden iletebilecek. Bu iletişim birimleri kamu, özel ve üniversite hastaneleri, ağız ve diş sağlığı merkezleri, tıp merkezleri ile toplum sağlığı merkezlerinde hizmet verecek. İletişim birimlerinde çözüme ulaştırılamayan başvurular ilgili sağlık kuruluşlarındaki komisyonlara veya il sağlık müdürlükleri kurullarına aktarılacak. 200 ve üzeri yataklı hastaneler ile 50 ve üzeri ünitli diş merkezlerinde komisyon kurulması zorunlu tutulacak. Komisyonlar ve kurullar başvuruları en geç 30 gün içinde inceleyerek ihlal, tavsiye veya ret kararı verecek. Düzenleme ayrıca sağlık çalışanlarının psikososyal destek mekanizmalarını güçlendirerek yılda en az bir kez eğitim verilmesini öngörüyor.",
           "decision": "publish",
           "site_published_at": "2026-12-30T02:50:51.554520+00:00"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-30T12:03:04.354313+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 11,
+          "parsed_items": 11,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 2,
+          "keyword_eliminated": 28,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 0,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "2027 Yılı Vergi Takvimi Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Res",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açık",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 499,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 16,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 20,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 455,
+          "accepted_as_candidate": 8
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Down sendromlu Doğukan Cem masa tenisindeki başarılarıyla özel bireylere örnek oluyor",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/down-sendromlu-dogukan-cem-masa-tenisindeki-basarilariyla-ozel-bireylere-ornek-oluyor/1833430",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Milli masa tenisçi Doğukan Cem Bafralı'nın azim ve başarı dolu hikayesi",
+          "summary": "Sinop'ta yaşayan 26 yaşındaki Down sendromlu milli masa tenisçi Doğukan Cem Bafralı, spordaki kararlılığıyla çevresine örnek oluyor. On üç yıldır Gençlik ve Spor İl Müdürlüğü bünyesinde masa tenisi oynayan sporcu, düzenli antrenmanlarla gelişimini sürdürüyor. Antrenörü Fatma Yütük, Doğukan Cem'in öz güveni sayesinde diğer özel gereksinimli bireylere ve ailelere ilham kaynağı olduğunu belirtti. Antalya'daki Türkiye Masa Tenisi Şampiyonası'nda üçüncü olan sporcu, kasım ayında düzenlenen Türk Devletleri Özel Sporcular Spor Oyunları'nda şampiyonluk elde etti. Sportif faaliyetler sayesinde refleksleri güçlenen ve sosyal hayatı zenginleşen milli sporcu, yeni başarılara imza atmayı hedefliyor.",
+          "detail_summary": "Sinop'ta yaşayan 26 yaşındaki Down sendromlu Doğukan Cem Bafralı, elde ettiği sportif başarılar ve azmiyle özel gereksinimli bireylere rol model olmaya devam ediyor. Gençlik ve Spor İl Müdürlüğü bünyesinde 13 yıldır masa tenisi branşında ter döken Bafralı, antrenman devamlılığı ve çevresiyle kurduğu güçlü iletişimle dikkat çekiyor. Antrenörü Fatma Yütük, sporcusunun kendi farkındalığına sahip olduğunu ve tesislerdeki çalışmalarıyla diğer aileleri ve çocukları spor yapmaya heveslendirdiğini ifade etti. Sporun katkısıyla refleksleri artan ve sosyal yönü gelişen Doğukan Cem, günlük yaşamında da çevresiyle kurduğu sıcak diyaloglarla biliniyor. İlk yıllarda istenilen dereceler elde edilemese de son beş yılda büyük bir ivme yakalayan milli sporcu, Antalya'daki Türkiye Masa Tenisi Şampiyonası'nda üçüncülük kürsüsüne çıktı. Bu başarının ardından kasım ayında gerçekleştirilen Türk Devletleri Özel Sporcular Spor Oyunları'na katılan Bafralı, burada şampiyonluk sevinci yaşadı. Desteklerinden ötürü antrenörüne ve ailesine teşekkür eden başarılı sporcu, milli takımdaki kariyerini yeni madalyalarla taçlandırmayı amaçlıyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-30T12:03:04.354313+00:00"
+        },
+        {
+          "title": "Bedensel engelli satranç oyuncusu gözünü \"Aday Usta\" ünvanına dikti",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/bedensel-engelli-satranc-oyuncusu-gozunu-aday-usta-unvanina-dikti/1833429",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Bedensel engelli satranç oyuncusu Kerem Demiral'ın hedefi Aday Usta unvanı",
+          "summary": "Edirne'de yaşayan bedensel engelli bilgisayar mühendisi Kerem Demiral, ağabeyinin öncülüğünde küçük yaşlarda satrançla tanıştı. Yaşadığı spina bifida rahatsızlığı nedeniyle tekerlekli sandalye kullanan Demiral, katıldığı turnuvalarda dereceler elde etti. Kırklareli'nde il birinciliği kazanan sporcu, Türkiye Şampiyonası'nda da mücadele etti. Fiziksel güç gerektirmeyen satrancın hayatını kolaylaştırdığını belirten Demiral, sosyal yaşamına da katkı sağladığını ifade etti. Edirne'deki antrenörlerinden destek gören sporcu, salonlara erişimde yaşanan sorunların çözülmesini bekliyor. Demiral, uluslararası puanını yükselterek Aday Usta unvanını almayı amaçlıyor.",
+          "detail_summary": "Edirne'de doğuştan spina bifida rahatsızlığı bulunan 28 yaşındaki bilgisayar mühendisi Kerem Demiral, satranç branşındaki hedefleriyle dikkat çekiyor. Ağabeyinin öncülüğünde 7 yaşında satrançla tanışan Demiral, aynı antrenörden eğitim alarak turnuvalara katılım sağladı. Eğitim sürecinde turnuvalara ara veren genç mühendis, üniversiteyi bitirmesinin ardından müsabakalara geri döndü. Edirne'deki turnuvalarda çeşitli dereceler elde eden sporcu, Kırklareli'nde il birinciliği kazandı. Doğuştan omurga gelişim bozukluğu sebebiyle 12 ameliyat geçiren Demiral, kas gücünün azalmasıyla tekerlekli sandalye kullanmaya başladı. Satrancın fiziksel güç gerektirmeyen bir spor olması nedeniyle sağlık durumunun bu branşla ilgilenmesine engel olmadığını belirtti. Turnuvalarda rakipleriyle kurduğu iletişimin ve maç sonu analizlerinin sosyalleşmesine yardımcı olduğunu dile getirdi. Turnuva salonlarına tekerlekli sandalyeyle erişimde zaman zaman zorluk yaşadığını belirterek federasyondan destek talep etti. Diğer engelli bireylere de satranca başlamaları yönünde tavsiyede bulundu. Demiral, uluslararası derecelendirme sistemine dahil turnuvalarda puanını artırarak Aday Usta unvanına ulaşmayı hedefliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-30T12:03:04.354313+00:00"
+        },
+        {
+          "title": "Artvin'de engelli kadına akülü tekerlekli sandalye hediye edildi",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/artvinde-engelli-kadina-akulu-tekerlekli-sandalye-hediye-edildi/1833425",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Artvin'de engelli kadına akülü tekerlekli sandalye hediye edildi",
+          "summary": "Artvin'in Ardanuç ilçesinde yaşayan bedensel engelli Yaşar Küçük'ün arızalanan akülü sandalyesi yenilendi. İHH Artvin İnsani Yardım Vakfı tarafından sağlanan yeni tekerlekli sandalye Küçüke evinde teslim edildi. Güleş köyünde annesi ve engelli kardeşleriyle yaşayan Küçük, eski sandalyesi bozulduğu için dışarı çıkmakta zorlanıyordu. Yeni aracına kavuşan Yaşar Küçük, duyduğu memnuniyeti dile getirerek emeği geçenlere teşekkür etti. İHH İl Başkanı Osman Delibaş da ihtiyaç sahibi vatandaşlara destek olmaktan mutluluk duyduklarını belirtti. Bu tür yardımlar engelli bireylerin günlük yaşamdaki hareketliliğini ve sosyal hayata katılımını artırıyor.",
+          "detail_summary": "Artvin'in Ardanuç ilçesine bağlı Güleş köyünde yaşamını sürdüren bedensel engelli Yaşar Küçük'e akülü tekerlekli sandalye hediye edildi. Doğuştan engelli olan ve ailesinin desteğiyle hayatını idame ettiren Küçük, bir süre önce arızalanan akülü sandalyesi nedeniyle köyünde gezmekte ve yakınlarını ziyaret etmekte zorluk yaşıyordu. Durumdan haberdar olan Artvin İnsan Hak ve Hürriyetleri (İHH) İnsani Yardım Vakfı yetkilileri, harekete geçerek Yaşar Küçük'ü evinde ziyaret etti. Ziyaret kapsamında temin edilen akülü tekerlekli sandalye kendilerine teslim edildi. Yeni aracına kavuştuğu için büyük mutluluk yaşayan Küçük, akülü sandalyesinin kendi elleri ve ayakları olduğunu ifade ederek destek veren herkese teşekkür etti. İHH Artvin İl Başkanı Osman Delibaş ise yürütülen çalışmalar çerçevesinde akülü sandalyeyi Yaşar Küçük'e ulaştırmaktan duydukları memnuniyeti dile getirdi.",
+          "decision": "publish",
+          "site_published_at": "2026-12-30T12:03:04.354313+00:00"
+        },
+        {
+          "title": "ABD'nin BM Temsilcisi Waltz, Küba'nın Florida'yı tehdit edecek İHA'lar depoladığını iddia etti",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/abdnin-bm-temsilcisi-waltz-kubanin-floridayi-tehdit-edecek-ihalar-depoladigini-iddia-etti-968420.html",
+          "published_at": "2026-12-30T08:15:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, uluslararası siyaset ve ABD-Küba ilişkilerindeki askeri gelişmeleri konu aldığından engelli hakları ve yaşamıyla doğrudan ilgili değildir.",
+          "reject_label": "Genel siyaset",
+          "generated_title": "ABD'nin BM Temsilcisi Waltz'dan Küba'nın İHA iddialarına ilişkin açıklamalar",
+          "summary": "ABD'nin BM Daimi Temsilcisi Mike Waltz, Küba'nın Florida'yı tehdit edebilecek İHA'lar depoladığını öne sürdü. Waltz, BM Güvenlik Konseyi'ndeki oturumda harita ve fotoğraflar göstererek bu araçların barışçıl amaçlı olmadığını savundu. Küba'nın BM Daimi Temsilcisi Ernesto Soberon Guzman ise suçlamaları reddederek ABD'yi saldırgan olarak nitelendirdi. Guzman, ülkesinin saldırı silahı edinmediğini ve ulusal egemenlik hakkını savunacağını belirtti. ABD Başkanı Donald Trump daha önce Küba'daki askeri tesisleri hedef alan bir saldırı düzenlediklerini duyurmuştu. Yaşanan bu gelişmelerin ardından Küba Dışişleri Bakanlığı Washington ile diplomatik ilişkilerin kesildiğini açıklamıştı.",
+          "detail_summary": "ABD'nin Birleşmiş Milletler Daimi Temsilcisi Mike Waltz, Küba'nın ABD'nin Florida eyaletini tehdit edebilecek insansız hava araçları depoladığını iddia etti. NBC News haberine göre Waltz, ABD'nin Küba'ya yönelik askeri müdahalesi sonrasında BM Güvenlik Konseyi'nde düzenlenen acil oturumda konuşma yaptı. Toplantıda askeri araçların yer aldığını belirttiği harita ve fotoğrafları paylaşan Waltz, bu cihazların savunma veya barış amaçlı tasarlanmadığını öne sürdü. Küba'nın BM Daimi Temsilcisi Ernesto Soberon Guzman ise iddiaları reddederek ABD'yi yasa dışı askeri saldırı düzenlemekle suçladı. Guzman, Havana yönetiminin ABD topraklarına yönelik herhangi bir saldırı silahı geliştirmediğini ve ülkesinin meşru müdafaa hakkını kullanacağını vurguladı. ABD Başkanı Donald Trump, 28 Aralık'ta Küba'nın insansız hava aracı ve füze programını hedef alan askeri bir saldırı gerçekleştirdiklerini açıklamıştı. Hava saldırısının ardından Küba Dışişleri Bakanı Bruno Rodriguez, Washington yönetimi ile diplomatik ilişkilerin kesildiğini bildirmişti.",
+          "decision": "reject"
+        },
+        {
+          "title": "30.12.2026 “Şehit Ailelerimiz ve Gazilerimizle Birlik ve Vefa Buluşması”nın 29’uncusu Afyonkarahisar’da gerçekleştirildi Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/sehit-ailelerimiz-ve-gazilerimizle-birlik-ve-vefa-bulusmasinin-29uncusu-afyonkarahisarda-gerceklestirildi/",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber şehit aileleri ve gaziler buluşmasına ilişkin siyasi ve sosyal gündem içermekte olup engelli hakları veya hizmetleriyle doğrudan ilgili değildir.",
+          "reject_label": "Genel siyaset",
+          "generated_title": "Şehit Ailelerimiz ve Gazilerimizle Birlik ve Vefa Buluşması Afyonkarahisar’da gerçekleştirildi",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "29.12.2026 Aile ve Sosyal Hizmetler Bakanımız Göktaş, Afyonkarahisar'da açılış törenlerinde konuştu Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanimiz-goktasafyonkarahisarda-acilis-torenlerinde-konustu/",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Afyonkarahisar'da Otizm Destek Merkezi ve engelli vatandaşlar için tekerlekli sandalye protokolü hayata geçirildi",
+          "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Afyonkarahisar'da Hacı Sabriye Bangir Otizm Destek Merkezi'nin açılışını gerçekleştirdi. Açılışı yapılan merkez, otizmli bireylere ücretsiz eğitim ve etkinlik imkanı sunarak sosyal becerilerini geliştirmelerini sağlayacak. Ziyaret kapsamında ayrıca Doğu ve Güneydoğu Anadolu'daki engelli vatandaşlara ulaştırılmak üzere akülü ve manuel tekerlekli sandalye protokolü imzalandı. Bakan Göktaş, engelli bireylerin hak ve fırsat eşitliğine sahip olması için çalışmalarını kararlılıkla sürdürdüklerini belirtti. II. Ulusal Otizm Eylem Planı çerçevesinde yürütülen projelerle ailelere rehberlik ve destek hizmetleri sunuluyor. Bakanlık, sosyal hizmetler ile sağlık yatırımlarını birleştirerek vatandaşların yaşam kalitesini artırmayı hedefliyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, bir dizi ziyaret ve açılış töreni için Afyonkarahisar'ı ziyaret etti. Ziyaret kapsamında Emirdağ Devlet Hastanesi'nin açılışına katılan Bakan Göktaş, evde bakım yardımı ve sosyal hizmetlerle ailelerin desteklendiğini ifade etti. Bakan Göktaş ve Afyonkarahisar Valisi Naci Aktaş'ın katılımıyla hayırsever bir vakıf arasında engelli vatandaşlara yönelik iş birliği protokolü imzalandı. İmzalanan protokol çerçevesinde temin edilen akülü ve manuel tekerlekli sandalyeler, Sosyal Yardımlaşma ve Dayanışma Vakıfları aracılığıyla Doğu ve Güneydoğu Anadolu'daki engelli bireylere ulaştırılacak. Programın devamında Hacı Sabriye Bangir Otizm Destek Merkezi ve Yunus Emre Bilgi Evi'nin açılış törenleri gerçekleştirildi. Otizmli bireylerin günlük yaşam becerileri kazanması amacıyla kurulan merkezde, çocuklara ücretsiz eğitim ve sosyal etkinlik imkanları sunulacak. Bakan Göktaş, II. Ulusal Otizm Eylem Planı kapsamında yürütülen bireysel sosyal hizmet danışmanlığı ile ailelerin desteklendiğini vurguladı.",
+          "decision": "publish",
+          "site_published_at": "2026-12-30T12:03:04.354313+00:00"
+        },
+        {
+          "title": "30 Aralık 2026 Kpss-2026/2 Yerleştirme Sonuçlarına Göre Kurumumuza 657 Sayılı Kanun’un 4/B Maddesine Göre Sözleşmeli Olarak Yerleşen Adaylardan İstenen Belgelere İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/Kpss-20262-Yerlestirme-Sonuclarina-Gore-Kurumumuza-657-Sayili-Kanunun-4B-Maddesine-Gore-Sozlesmeli-Olarak-Yerlesen-Adaylardan-Istenen-Belgelere-2026-12-30-02-42-28",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "KPSS yerleştirme sonuçlarına göre sözleşmeli personel pozisyonlarına yerleşen adaylardan istenen belgelere ilişkin genel bir atama duyurusudur.",
+          "reject_label": "Genel personel",
+          "generated_title": "Sosyal Güvenlik Kurumu KPSS-2026/2 sözleşmeli personel yerleştirme duyurusu",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "30 Aralık 2026 KPSS 2026/2 Yerleştirme Sonuçlarına Göre Kurumumuz Kadrolarına Yerleşen Adaylardan İstenen Belgelere İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/KPSS-20262-Yerlestirme-Sonuclarina-Gore-Kurumumuz-Kadrolarina-Yerlesen-Adaylardan-Istenen-Belgelere-Iliskin-Duyuru-2026-12-30-09-59-10",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Bu duyuru genel KPSS yerleştirme sonuçlarına ilişkin atama belgelerini kapsamakta olup, engelli bireylere yönelik özel bir düzenleme içermemektedir.",
+          "reject_label": "Genel personel",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
         }
       ]
     }
