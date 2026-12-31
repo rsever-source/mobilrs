@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-31T01:10:04.094724+00:00",
+  "updated_at": "2026-12-31T06:45:56.515614+00:00",
   "items": [
+    {
+      "id": "933c882b1ceb8400b17d",
+      "title": "12186 Sayılı Cumhurbaşkanı Kararı Resmî Gazete'de Yayımlandı",
+      "summary": "Özel Tüketim Vergisi Kanunu kapsamındaki bazı maktu vergi tutarlarına ilişkin düzenleme yapıldı. 12186 Sayılı Cumhurbaşkanı Kararı, Resmi Gazete'nin mükerrer sayısında yayımlandı. Karar, 2027 yılı ocak ve haziran dönemi arasındaki süreci kapsıyor. İlgili hükmün bu dönemde uygulanmamasına karar verildi. Vatandaşlar detaylı bilgilere ve bilgi notuna resmi internet sitesinden ulaşabiliyor.",
+      "detail_summary": "4760 Sayılı Özel Tüketim Vergisi Kanununa ekli (I) sayılı listede yer alan mallar için belirlenen maktu vergi tutarları gündeme geldi. Söz konusu maktu vergi tutarları hakkında kanunun 12 nci maddesinin 5 numaralı fıkra hükmü ele alındı. Alınan karar doğrultusunda bu hükmün 2027 yılı ocak ve haziran döneminde uygulanmaması kararlaştırıldı. 12186 karar sayısı ile yürürlüğe giren bu düzenleme 31 Aralık 2026 tarihli ve 33477 sayılı Resmi Gazete'de yayımlandı. İlgili Cumhurbaşkanı kararına ve konuya ilişkin açıklayıcı bilgi notuna Gelir İdaresi Başkanlığının web sitesinden erişim sağlanabiliyor.",
+      "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
+      "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19923_12186_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi",
+      "published_at": "2026-12-31T06:05:00+00:00",
+      "created_at": "2026-12-31T06:45:56.515614+00:00"
+    },
+    {
+      "id": "7abd092f66d59a2e4aae",
+      "title": "Bilim insanları atan bir kalbin içinde biyolojik kalp pili üretti",
+      "summary": "Bilim insanları, elektronik kalp pillerinin dezavantajlarını ortadan kaldırmak amacıyla biyolojik kalp pili geliştirdi. Araştırmacılar, ipek fibroini bazlı hidrojel enjeksiyonu ile kalp kası hücrelerini yeniden programladı. Domuz kalplerinde test edilen yöntem, doğal kalp pili hücrelerinin işlevini başarıyla yerine getirdi. Geliştirilen biyolojik kalp pili, fiziksel aktiviteye uyum sağlayarak otonom tepki verme yeteneği sergiledi. Tedavi edilen hayvanlarda kalp atışı duraksamaları ve benzeri olumsuz durumlar gözlenmedi. Doğal kalp pilleri, test süreci boyunca herhangi bir sorun yaşamadan çalışmaya devam etti. Yöntemin gelecekte insanlarda geçici önlem veya yapay pillerin alternatifi olarak kullanılması hedefleniyor.",
+      "detail_summary": "Milyonlarca insanın kalbine takılan elektronik kalp pilleri arızalanabiliyor, enfeksiyon riskine yol açabiliyor ve stres ya da egzersiz gibi biyolojik değişimlere doğal olarak uyum sağlayamıyordu. Bu sınırlamaları aşmak isteyen araştırmacılar, ipek böceklerinde bulunan ve biyolojik olarak parçalanabilen ipek fibroinini kullanarak yeni bir yöntem geliştirdi. Nature Communications dergisinde yayımlanan çalışmada, daha önce sıçanlarda denenen yöntem bu kez domuz kalplerinde başarıyla uygulandı. Hayvanların kalplerindeki normal elektriksel yollar engellendikten sonra ipek fibroini bazlı hidrojel doğrudan kalplere enjekte edildi. Enjekte edilen jel, kalp kası hücrelerini yeniden programlayarak kalp pili benzeri hücrelere dönüştürdü. Uygulama yapılan domuzların hareket halindeyken doğal olarak hızlandığı, gece ise yavaşladığı tespit edildi. Elektronik pillerin aksine fiziksel aktiviteyi destekleyen bu yapı, 28 gün boyunca sorunsuz çalışmayı sürdürdü. Araştırmacılar, yöntemin özellikle damar yolu sorunları, enfeksiyon riski veya yüksek cerrahi risk taşıyan hastalar için umut vadedebileceğini belirtti. Gelecekte yapılacak kapsamlı güvenlik hazırlıkları ve klinik deneylerin ardından yöntemin insanlarda geçici bir çözüm olarak kullanılması planlanıyor.",
+      "source": "TRT Haber – Sağlık",
+      "url": "https://www.trthaber.com/haber/saglik/bilim-insanlari-atan-bir-kalbin-icinde-biyolojik-kalp-pili-uretti-968546.html",
+      "published_at": "2026-12-31T04:57:00+00:00",
+      "created_at": "2026-12-31T06:45:56.515614+00:00"
+    },
     {
       "id": "ad2d7533b4daadce8161",
       "title": "78 yaşındaki kanser hastası yerli CAR-T ile sağlığına kavuştu",
@@ -100,26 +120,6 @@
       "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/kutahyada-otizm-farkindaligi-icin-hazirlanan-proje-tanitildi/1833413",
       "published_at": "2026-12-28T00:00:00+00:00",
       "created_at": "2026-12-28T19:16:09.834879+00:00"
-    },
-    {
-      "id": "855452b4103b5010acad",
-      "title": "Görme engelli Elif Sude Demirci, Kur'an-ı Kerim okuyarak ön yargılara meydan okuyor",
-      "summary": "Doğuştan görme engelli Elif Sude Demirci, katıldığı kurslarda Kur'an-ı Kerim okumayı öğrenerek ön yargılara meydan okuyor. Atatürk Üniversitesi öğrencisi olan Demirci, el sanatları alanındaki çalışmalarıyla da çevresine örnek oluyor. Kur'an-ı Kerim okumayı ilk olarak annesinden öğrendiğini belirten genç kız, çalışmalarına Bayrampaşa Engelliler Fizik Tedavi ve Rehabilitasyon Merkezi'nde devam ediyor. Toplumdaki ön yargılara karşı mücadele eden Demirci, insanların engelleriyle değil başarılarıyla değerlendirilmesi gerektiğini vurguluyor. Yaşadığı olumsuz yaklaşımlara kulak asmadığını ifade eden Demirci, hedeflerine ulaşarak azmini her fırsatta kanıtlıyor. Merkezdeki kurslarda günlerinin verimli geçtiğini belirten Demirci, el sanatları ve diğer faaliyetlerle gelişimini sürdürüyor.",
-      "detail_summary": "Doğuştan görme engelli Elif Sude Demirci, Bayrampaşa Engelliler Fizik Tedavi ve Rehabilitasyon Merkezi'ndeki kurslarda Kur'an-ı Kerim okumayı öğrenerek engelli bireylere yönelik ön yargıları yıkıyor. Atatürk Üniversitesi Açıköğretim Fakültesi Tekstil ve Moda Tasarımı Bölümü'nde eğitimini sürdüren Demirci, Kur'an-ı Kerim okumayı ilk olarak annesinden öğrendiğini ve merkezdeki eğitmeni Arzu hoca ile çalışmalarını ilerlettiğini ifade ediyor. Günlük yaşamında ve eğitim hayatında karşılaştığı ön yargılı yaklaşımlara rağmen hedeflerinden vazgeçmediğini belirten genç kız, insanların laflarına takılmayarak başarılarıyla kendini kanıtladığını anlatıyor. Merkezdeki el sanatları kursuna da katılan Demirci, eğitmenlerinin desteğiyle çeşitli çalışmalar ortaya koyduğunu ve merkezde geçirdiği zamanın çok verimli olduğunu dile getiriyor. Toplumun engelli bireylere yaklaşımını eleştiren Demirci, en ufak hatalarda bireylerin hemen engelleri üzerinden yargılanmasının yanlış olduğunu belirterek kimsenin önyargılı ifadelere maruz kalmaması gerektiğini vurguluyor.",
-      "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-      "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/gorme-engelli-elif-ogrenemez-denilen-kuran-i-kerimi-okuyarak-on-yargilara-meydan-okuyor/1833411",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "created_at": "2026-12-28T19:16:09.834879+00:00"
-    },
-    {
-      "id": "5550b47706762a81e7d6",
-      "title": "Özel gereksinimli aşçı adayları yurt dışı stajıyla farklı mutfakları öğreniyor",
-      "summary": "Kocaeli'deki Gebze Özel Eğitim Meslek Okulu'nda eğitim gören özel gereksinimli aşçı adayları, Erasmus+ programı kapsamında Tayland'da staj yaptı. Öğrenciler, Uzak Doğu mutfağına ait farklı pişirme teknikleri, köri sosları ve deniz ürünleri hazırlama eğitimleri aldı. Restoranda tamamlanan 5 haftalık eğitimin ardından katılımcılara uluslararası geçerliliği olan sertifika verildi. Alan şefi İlker Emrah Kaya, projenin Türkiye'de bir ilk olduğunu belirterek öğrencilerin iş bulma süreçlerinde bu deneyimin avantaj sağlayacağını ifade etti. Stajyer öğrencilerden Abdurrahman Süle, farklı lezzetleri deneyimlemekten ve Tayland'da bulunmaktan büyük mutluluk duyduğunu aktardı. Öğrencilerin İspanya mutfağını öğrenmek amacıyla 17 Ocak'ta yeni bir staj programına gideceği açıklandı.",
-      "detail_summary": "Kocaeli'nin Gebze ilçesinde yiyecek ve içecek hizmetleri alanında öğrenim gören hafif düzeydeki zihinsel engelli öğrenciler, yurt dışı staj projeleriyle uluslararası mutfak kültürlerini öğreniyor. Kocaeli İl Milli Eğitim Müdürlüğü AR-GE Bölümünün desteğiyle hazırlanan projede, Erasmus+ Öğrenci Hareketliliği Programı kapsamında 4 özel gereksinimli öğrenci öğretmenleri eşliğinde Tayland'a gitti. Tayland'daki bir zincir restoranda 20 Haziran-25 Temmuz tarihlerinde 5 hafta boyunca eğitim alan öğrenciler, Uzak Doğu mutfağına özgü pişirme tekniklerini deneyimledi. Öğrenciler program süresince Hindistan cevizi sütü ve köri sosuyla yemek yapma, deniz ürünlerini temizleme ile Türkiye'de bulunmayan sebze ve meyveleri kullanma konularında eğitim aldı. Gebze Özel Eğitim Meslek Okulu Yiyecek İçecek Hizmetleri alan şefi İlker Emrah Kaya, Türkiye'de ilk kez gerçekleştirilen proje için yaklaşık 6 aylık kapsamlı bir hazırlık süreci yürüttüklerini belirtti. Eğitimini başarıyla tamamlayan öğrencilere Erasmus+ tarafından geçerli kabul edilen uluslararası staj sertifikası verildi. Stajyer 12. sınıf öğrencisi Abdurrahman Süle, tatil günlerinde kültürel faaliyetlere katıldıklarını ve farklı tatları öğrenmekten duyduğu memnuniyeti dile getirdi. Öğrencilere şimdiden iş teklifleri gelmeye başladığını belirten yetkililer, grubun İspanya mutfağını öğrenmek üzere 17 Ocak'ta yeni bir staj programına hareket",
-      "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-      "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/ozel-gereksinimli-asci-adaylari-yurt-disi-staj-programlariyla-farkli-kulturlerin-lezzetlerini-ogreniyor/1833409",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "created_at": "2026-12-28T19:16:09.834879+00:00"
     }
   ],
   "pending": [],
@@ -162,6 +162,10 @@
     "https://www.sgk.gov.tr/duyuru/detay/Kpss-20262-Yerlestirme-Sonuclarina-Gore-Kurumumuza-657-Sayili-Kanunun-4B-Maddesine-Gore-Sozlesmeli-Olarak-Yerlesen-Adaylardan-Istenen-Belgelere-2026-12-30-02-42-28": "2026-12-30T12:03:04.354313+00:00",
     "https://www.sgk.gov.tr/duyuru/detay/KPSS-20262-Yerlestirme-Sonuclarina-Gore-Kurumumuz-Kadrolarina-Yerlesen-Adaylardan-Istenen-Belgelere-Iliskin-Duyuru-2026-12-30-09-59-10": "2026-12-30T12:03:04.354313+00:00",
     "https://www.trthaber.com/haber/saglik/78-yasindaki-kanser-hastasi-yerli-car-t-ile-sagligina-kavustu-968477.html": "2026-12-30T19:46:29.430206+00:00",
-    "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202701-2026-12-30-08-53-36": "2026-12-30T19:46:29.430206+00:00"
+    "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202701-2026-12-30-08-53-36": "2026-12-30T19:46:29.430206+00:00",
+    "https://www.trthaber.com/haber/guncel/karsta-sarampole-yuvarlanan-aractaki-3-kisi-oldu-968534.html": "2026-12-31T06:45:56.515614+00:00",
+    "https://www.trthaber.com/haber/saglik/bilim-insanlari-atan-bir-kalbin-icinde-biyolojik-kalp-pili-uretti-968546.html": "2026-12-31T06:45:56.515614+00:00",
+    "https://www.gib.gov.tr/duyuru-arsivi/guncel/19923_12186_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi": "2026-12-31T06:45:56.515614+00:00",
+    "https://www.gib.gov.tr/duyuru-arsivi/guncel/19924_12185_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi": "2026-12-31T06:45:56.515614+00:00"
   }
 }
