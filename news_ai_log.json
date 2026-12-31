@@ -2,217 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-24T00:29:17.346745+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 30,
-          "parsed_items": 2,
-          "keyword_eliminated": 28,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": null,
-          "eliminated_examples": [
-            {
-              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır.",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımla",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı H",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20",
-              "reason": "anahtar kelime eşleşmedi"
-            },
-            {
-              "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yay",
-              "reason": "anahtar kelime eşleşmedi"
-            }
-          ]
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 501,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 12,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 33,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 456,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Felç geçirdi, öğretmenlikten vazgeçmedi"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
-            }
-          ],
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Karlıova'da \"Vefa\" ekipleri kar yağışına rağmen engelli, hasta ve yaşlıların yardımına koşuyor"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-24T00:31:54.978723+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [
@@ -6870,6 +6659,262 @@
           "summary": "",
           "detail_summary": "",
           "decision": "reject"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-31T09:38:27.721330+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 13,
+          "parsed_items": 13,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 4,
+          "keyword_eliminated": 26,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 2,
+          "in_7_day_window": 2,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "2027 Yılı Vergi Takvimi Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Res",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açık",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 503,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 13,
+          "duplicate_in_this_run": 2,
+          "url_seen_within_7_days": 29,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 455,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Konya'daki merkez Down sendromlu bireylerin gelişimine katkı sağlıyor",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/konyadaki-merkez-down-sendromlu-bireylerin-gelisimine-katki-sagliyor-/1833443",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Konya'daki DOSD Meram Merkezi Down sendromlu bireylerin gelişimine katkı sağlıyor",
+          "summary": "Konya'da faaliyet gösteren Meram Down Sendromlu Bireyler Yaşam Destek Merkezi, özel gereksinimli bireylerin gelişimini destekliyor. Kurum, erken yaştan yetişkinliğe kadar farklı yaş gruplarına yönelik eğitim ve terapi programları uyguluyor. Merkez bünyesinde özel eğitim, fizyoterapi, ergoterapi ve mesleki istihdam çalışmaları yürütülüyor. Başkan Mehmet Munlafalıoğlu, ailelerin ekonomik durumuna göre farklı oranlarda burs imkanı sunduklarını belirtti. Kurumdaki öğrencilerin yüzde 80'in üzerinde bursluluk oranından yararlandığı ifade edildi. Öğrencilerin ihtiyaçlarına göre haftalık ders saatleri esnek olarak planlanıyor. Ayrıca uzman akademisyenler tarafından ailelere yönelik düzenli eğitim ve psikolojik destek seminerleri veriliyor.",
+          "detail_summary": "Meram Down Sendromlu Bireyler Yaşam Destek Merkezi, 2023 yılından bu yana Down sendromlu bireylerin eğitim ve sosyal hayata uyum süreçlerine destek oluyor. Meram Belediyesi, Necmettin Erbakan Üniversitesi ve İl Milli Eğitim Müdürlüğü işbirliğiyle kurulan merkezde 0-3 yaş grubundan 25 yaşına kadar bireylere hizmet veriliyor. Erken müdahale, temel eğitim, mesleki istihdam, bağımsız yaşam ve spor kategorilerinde yıllık 22 bin 320 saat bireysel eğitim sağlanıyor. Merkezde ayrıca kurulan spor kulübü ile öğrencilerin lisanslı sporcu olarak ulusal ve uluslararası müsabakalara katılması teşvik ediliyor. Burs komisyonu, destek talep eden aileleri evlerinde ziyaret ederek ekonomik duruma göre tam, yüzde 50 veya yüzde 75 oranında burs imkanı sağlıyor. Kurumun başlangıçta 20 öğrenciyle yola çıktığı ve bugün 200'ü aşkın Down sendromlu bireye ulaştığı kaydedildi. Öğrencilerin ders saatleri standart tutulmayıp uzmanların yönlendirmesiyle haftalık 4, 8 veya 10 saat olacak şekilde bireysel olarak belirleniyor. Üniversitelerden gelen uzman akademisyenler aracılığıyla ailelere mahremiyet, obezite ve çocuklarla iletişim konularında grup terapileri düzenleniyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T09:38:27.721330+00:00"
+        },
+        {
+          "title": "Karatede Türkiye şampiyonu olan serebral palsili Hakan'ın hedefi milli forma",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/karatede-turkiye-sampiyonu-olan-serebral-palsili-hakanin-hedefi-milli-forma/1833440",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Serebral palsili milli sporcu Hakan Sine'nin başarı öyküsü",
+          "summary": "Diyarbakır'da yaşayan 14 yaşındaki serebral palsili Hakan Sine, ailesinin yönlendirmesiyle başladığı para karate sayesinde fiziksel gelişim gösterdi. Geçirdiği zorlu ameliyatlar ve rehabilitasyon süreçlerinin ardından spora yönelen genç sporcu, Ankara'daki Türkiye Karate Şampiyonası'nda birinci oldu. Antrenörü Mehmet Yazar ve ailesinin desteğiyle çalışmalarını sürdüren Sine, milli formayı giymeyi hedefliyor.",
+          "detail_summary": "Diyarbakır'da yaşayan 14 yaşındaki serebral palsili Hakan Sine, kas koordinasyonu bozukluğu nedeniyle küçük yaşlardan itibaren yürümekte ve dengesini sağlamakta zorluklar yaşadı. Birçok ameliyat geçiren ve yoğun fizik tedavi ile rehabilitasyon süreçlerinden geçen Sine, ilk olarak yüzme sporuyla kaslarını güçlendirdi. Daha sonra Türkiye Karate Federasyonu bünyesindeki antrenör Mehmet Yazar eşliğinde para karateye başlayan genç sporcu, fiziksel dayanıklılığını artırarak sık sık düşme sorununu büyük ölçüde geride bıraktı. Ankara'da 4-6 Aralık tarihlerinde düzenlenen Türkiye Karate Şampiyonası'na yoğun bir şekilde hazırlanan Sine, ayakta bedensel engelliler kategorisinde Türkiye şampiyonluğu elde etti. Anne Nurhan Sine, oğlunun spora başlamadan önce defalarca yaralandığını ancak karate sayesinde hem fiziksel hem de mental olarak güçlendiğini belirtti. Önümüzdeki yıl da şampiyon unvanını korumayı amaçlayan Hakan Sine, milli takıma seçilerek Avrupa ve dünya şampiyonalarında ülkemizi temsil etmek için düzenli antrenmanlarına devam ediyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T09:38:27.721330+00:00"
+        },
+        {
+          "title": "31.12.2026 Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK arasında Engelsiz Erişim İş Birliği Protokolü İmzalandı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri",
+          "url": "https://www.aile.gov.tr/eyhgm/haberler/aile-ve-sosyal-hizmetler-bakanligi-ile-rtuk-arasinda-engelsiz-erisim-is-birligi-protokolu-imzalandi/",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK Arasında Engelsiz Erişim Protokolü İmzalandı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK arasında sağır ve işitme engelli vatandaşların yayıncılık hizmetlerine erişimini kolaylaştırmak amacıyla Engelsiz Erişim İş Birliği Protokolü imzalandı. Yapılan anlaşma ile işitme engelli bireyler, radyo, televizyon ve isteğe bağlı yayın hizmetlerine ilişkin görüş, öneri ve şikayetlerini Türk İşaret Dili desteğiyle Üst Kurula iletebilecek. Başvurular, Bakanlık bünyesinde faaliyet gösteren Ailem Engelsiz İletişim Merkezi (AİLEM) aracılığıyla alınacak ve işaret dili tercümanları tarafından yazılı hale getirilerek RTÜK'e aktarılacak. Bu uygulama sayesinde engelli vatandaşlar, üçüncü kişilerin desteğine ihtiyaç duymadan kamu kurumuna ulaşabilecek ve hak arama imkanlarını güçlendirecek. Protokol kapsamında elde edilecek istatistiksel veriler, işitme engelli bireylerin yayın hizmetlerine ilişkin ihtiyaç ve sorunlarının izlenmesine ve erişilebilirlik çalışmalarının geliştirilmesine katkı sağlayacak. Bakanlığın erişilebilir iletişim altyapısı ile RTÜK'ün yayıncılık uzmanlığını birleştiren bu kurumsal iş birliği, vatandaşların süreçlere aktif paydaş olarak katılımını destekleyecek.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Radyo ve Televizyon Üst Kurulu (RTÜK) arasında sağır ve işitme engelli vatandaşların yayıncılık alanındaki hizmetlere erişimini kolaylaştırmak üzere Engelsiz Erişim İş Birliği Protokolü imzalandı. Protokolün yürürlüğe girmesiyle birlikte işitme engelli bireyler, yayınlara ilişkin görüş, öneri, şikayet, talep ve beğenilerini Türk İşaret Dili desteğiyle RTÜK'e iletebilecek. Uygulama kapsamında başvurular, Aile ve Sosyal Hizmetler Bakanlığı bünyesinde hizmet veren Ailem Engelsiz İletişim Merkezi (AİLEM) aracılığıyla alınacak ve işaret dili tercümanları tarafından yazılı hale getirilerek RTÜK İletişim Merkezi'ne aktarılacak. Bakanlık başvuruların işaret diliyle alınması ve iletilmesi sürecini yürütürken, RTÜK ise kendisine ulaşan bildirimleri ilgili mevzuat çerçevesinde inceleyerek sonuçlandıracak. Bu uygulama, sağır ve işitme engelli vatandaşların üçüncü kişilerin desteğine ihtiyaç duymadan kamu kurumuna ulaşabilmesine imkan tanıyarak bağımsızlıklarını ve hak arama imkanlarını güçlendirecek. Protokol kapsamında düzenli olarak kayıt altına alınacak istatistiksel veriler, işitme engelli vatandaşların yayın hizmetlerine ilişkin ihtiyaç ve sorunlarının yakından izlenmesine olanak sağlayacak. Elde edilen bu veriler, başvuru konularının tespit edilmesine, hizmet sunum süreçlerinin değerlendirilmesine ve ihtiyaç halinde erişilebilirlik uygulamalarının geliştirilmesine katkıda bulunacak. Bakanlığın erişilebilir iletişim altyapısı ile RTÜK'ün yayıncılık alanındaki uzmanlığını bir araya getiren iş birliği, vatandaşların medya hizmetlerindeki sorunları dile getiren aktif paydaşlar olarak sürece katılmasını destekleyecek.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T09:38:27.721330+00:00"
+        },
+        {
+          "title": "31.12.2026 Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK arasında Engelsiz Erişim İş Birliği Protokolü İmzalandı Haberin Detayı",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler",
+          "url": "https://www.aile.gov.tr/haberler/aile-ve-sosyal-hizmetler-bakanligi-ile-rtuk-arasinda-engelsiz-erisim-is-birligi-protokolu-imzalandi/",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": true,
+          "duplicate": true,
+          "duplicate_reason": "Bu gelişme, mevcut sitede yer alan 'Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK Arasında Engelsiz Erişim İş Birliği Protokü İmzalandı' başlıklı haberle aynı somut olayı ve protokol",
+          "duplicate_label": "Aynı duyuru",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK Arasında Engelsiz Erişim Protokolü İmzalandı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK arasında sağır ve işitme engelli bireylerin yayıncılık hizmetlerine erişimini kolaylaştırmak amacıyla protokole imza atıldı. Yapılan bu anlaşma ile işitme engelli vatandaşlar, radyo ve televizyon yayınlarına ilişkin görüş ile şikayetlerini Türk İşaret Dili desteğiyle Üst Kurula iletebilecek. Başvurular Bakanlık bünyesindeki Ailem Engelsiz İletişim Merkezi aracılığıyla alınacak ve işaret dili tercümanları tarafından yazılı hale getirilerek RTÜK'e aktarılacak. Bu uygulama sayesinde engelli bireyler, üçüncü kişilerin desteğine ihtiyaç duymadan kamu kurumuna bağımsız bir şekilde ulaşabilecek. Elde edilen istatistiki veriler, işitme engelli vatandaşların yayın hizmetlerindeki ihtiyaçlarının izlenmesine ve erişilebilirlik çalışmalarının geliştirilmesine katkı sağlayacak. Kurumlar arası iş birliği ile hayata geçirilen proje, engelli bireylerin kamu hizmetlerinden eşit ve etkin biçimde yararlanmasını hedefliyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Radyo ve Televizyon Üst Kurulu (RTÜK) arasında sağır ve işitme engelli vatandaşların yayıncılık hizmetlerine erişimini kolaylaştırmak üzere Engelsiz Erişim İş Birliği Protokolü imzalandı. İmzalanan protokolle birlikte işitme engelli bireyler radyo, televizyon ve isteğe bağlı yayın hizmetlerine yönelik görüş, öneri, şikayet ve taleplerini Türk İşaret Dili desteğiyle Üst Kurula ulaştırabilecek. Başvurular Aile ve Sosyal Hizmetler Bakanlığı bünyesinde hizmet veren Ailem Engelsiz İletişim Merkezi (AİLEM) üzerinden alınacak ve işaret dili tercümanları aracılığıyla yazılı hale getirilerek RTÜK İletişim Merkezi'ne aktarılacak. Bakanlık başvuruların alınması ve iletilmesi sürecini yürütürken, RTÜK ise iletilen bildirimleri yayıncılık alanındaki düzenleyici ve denetleyici görevleri kapsamında mevzuat çerçevesinde inceleyip sonuçlandıracak. Uygulama sayesinde sağır ve işitme engelli vatandaşlar üçüncü kişilerin desteğine gerek duymadan kamu kurumuna başvurabilecek, bu da hak arama imkanlarını ve bağımsızlıklarını güçlendirecek. Süreç kapsamında elde edilecek istatistiksel veriler düzenli olarak kayıt altına alınacak ve işitme engelli bireylerin yayın hizmetlerindeki ihtiyaç ve sorunlarının izlenmesine imkan tanıyacak. Elde edilen bu veriler, erişilebilirlik uygulamalarının geliştirilmesine ve hizmet sunum süreçlerinin iyileştirilmesine katkı sağlayacak. Protokol, Bakanlığın işaret dili ve erişilebilir iletişim altyapısı ile RTÜK'ün yayıncılık uzmanlığını bir araya getirerek kurumlar arası iş birliğinin somut bir örneğini oluşturuyor.",
+          "decision": "duplicate"
         }
       ]
     }
