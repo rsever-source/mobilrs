@@ -2,182 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-24T00:31:54.978723+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [
-        {
-          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
-          "error": "page 0: HTTP 400: {\"status\":400,\"errorCode\":\"400\",\"errorMessage\":\"Hata!\",\"apiPath\":\"uri=/api/gibportal/duyuru/listPublish\",\"errorTime\":\"2026-12-24T03:32:26.039534631\",\"messages\":[{\"type\":\"ERROR\",\"text\":\"Beklenmedik Bir Hata Oluştu!\",\"process\":\"DIGER\"}],\"expLevel\":\"ERROR\"}",
-          "kind": "source_fetch_error"
-        }
-      ],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 0,
-          "parsed_items": 0,
-          "keyword_eliminated": 0,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": "page 0: HTTP 400: {\"status\":400,\"errorCode\":\"400\",\"errorMessage\":\"Hata!\",\"apiPath\":\"uri=/api/gibportal/duyuru/listPublish\",\"errorTime\":\"2026-12-24T03:32:26.039534631\",\"messages\":[{\"type\":\"ERROR\",\"text\":\"Beklenmedik Bir Hata Oluştu!\",\"process\":\"DIGER\"}],\"expLevel\":\"ERROR\"}",
-          "eliminated_examples": []
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 499,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 12,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 33,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 454,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Felç geçirdi, öğretmenlikten vazgeçmedi"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
-            }
-          ],
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Karlıova'da \"Vefa\" ekipleri kar yağışına rağmen engelli, hasta ve yaşlıların yardımına koşuyor"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-24T09:01:37.312450+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6915,6 +6739,262 @@
           "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile RTÜK arasında sağır ve işitme engelli bireylerin yayıncılık hizmetlerine erişimini kolaylaştırmak amacıyla protokole imza atıldı. Yapılan bu anlaşma ile işitme engelli vatandaşlar, radyo ve televizyon yayınlarına ilişkin görüş ile şikayetlerini Türk İşaret Dili desteğiyle Üst Kurula iletebilecek. Başvurular Bakanlık bünyesindeki Ailem Engelsiz İletişim Merkezi aracılığıyla alınacak ve işaret dili tercümanları tarafından yazılı hale getirilerek RTÜK'e aktarılacak. Bu uygulama sayesinde engelli bireyler, üçüncü kişilerin desteğine ihtiyaç duymadan kamu kurumuna bağımsız bir şekilde ulaşabilecek. Elde edilen istatistiki veriler, işitme engelli vatandaşların yayın hizmetlerindeki ihtiyaçlarının izlenmesine ve erişilebilirlik çalışmalarının geliştirilmesine katkı sağlayacak. Kurumlar arası iş birliği ile hayata geçirilen proje, engelli bireylerin kamu hizmetlerinden eşit ve etkin biçimde yararlanmasını hedefliyor.",
           "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Radyo ve Televizyon Üst Kurulu (RTÜK) arasında sağır ve işitme engelli vatandaşların yayıncılık hizmetlerine erişimini kolaylaştırmak üzere Engelsiz Erişim İş Birliği Protokolü imzalandı. İmzalanan protokolle birlikte işitme engelli bireyler radyo, televizyon ve isteğe bağlı yayın hizmetlerine yönelik görüş, öneri, şikayet ve taleplerini Türk İşaret Dili desteğiyle Üst Kurula ulaştırabilecek. Başvurular Aile ve Sosyal Hizmetler Bakanlığı bünyesinde hizmet veren Ailem Engelsiz İletişim Merkezi (AİLEM) üzerinden alınacak ve işaret dili tercümanları aracılığıyla yazılı hale getirilerek RTÜK İletişim Merkezi'ne aktarılacak. Bakanlık başvuruların alınması ve iletilmesi sürecini yürütürken, RTÜK ise iletilen bildirimleri yayıncılık alanındaki düzenleyici ve denetleyici görevleri kapsamında mevzuat çerçevesinde inceleyip sonuçlandıracak. Uygulama sayesinde sağır ve işitme engelli vatandaşlar üçüncü kişilerin desteğine gerek duymadan kamu kurumuna başvurabilecek, bu da hak arama imkanlarını ve bağımsızlıklarını güçlendirecek. Süreç kapsamında elde edilecek istatistiksel veriler düzenli olarak kayıt altına alınacak ve işitme engelli bireylerin yayın hizmetlerindeki ihtiyaç ve sorunlarının izlenmesine imkan tanıyacak. Elde edilen bu veriler, erişilebilirlik uygulamalarının geliştirilmesine ve hizmet sunum süreçlerinin iyileştirilmesine katkı sağlayacak. Protokol, Bakanlığın işaret dili ve erişilebilir iletişim altyapısı ile RTÜK'ün yayıncılık uzmanlığını bir araya getirerek kurumlar arası iş birliğinin somut bir örneğini oluşturuyor.",
           "decision": "duplicate"
+        }
+      ]
+    },
+    {
+      "run_at": "2026-12-31T17:57:24.887790+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 14,
+          "parsed_items": 14,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 484,
+          "path_matches": 297,
+          "dated_from_title": 297,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 297,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 4,
+          "keyword_eliminated": 26,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 2,
+          "in_7_day_window": 2,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Sayın Bakanımız Mehmet Şimşek’in Teşrifleriyle Gelir İdaresi Başkanlığı 2026 Yıl Sonu Değerlendirme ve İstişare Toplantı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "KPSS-2026/2 İle Gelir İdaresi Başkanlığı Merkez ve Taşra Teşkilatına Yerleştirilen Adaylara İlişkin Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Res",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açık",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Vergi Takvimi Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 505,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 14,
+          "duplicate_in_this_run": 1,
+          "url_seen_within_7_days": 32,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 454,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Erzurum'da yılda 500 engelli aracı ücretsiz tamir edilip sahiplerine ikame araç veriliyor",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/erzurumda-yilda-500-engelli-araci-ucretsiz-tamir-edilip-sahiplerine-ikame-arac-veriliyor/1833441",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Erzurum'da Engelli Araçlarına Ücretsiz Bakım ve İkame Araç Desteği",
+          "summary": "Erzurum'da engelli bireylerin akülü ve manuel tekerlekli sandalyeleri ücretsiz tamir ediliyor. Büyükşehir Belediyesi bünyesindeki atölye, arıza durumunda vatandaşlara ikame araç veriyor. Tamir süresi boyunca mağduriyet yaşanmaması için araçlar aynı gün içinde onarılıyor. Hizmet Erzurum merkez ile 17 ilçeyi ve komşu illeri kapsıyor. Yeni alınacak mobil araçla onarım hizmetinin evlerde yapılması planlanıyor. Uygulama engelli vatandaşların günlük yaşamını kolaylaştırıyor.",
+          "detail_summary": "Erzurum'da yaşayan engelli bireylerin günlük yaşamlarını kolaylaştırmak amacıyla Büyükşehir Belediyesi Makine İkmal Daire Başkanlığı bünyesinde atölye faaliyet gösteriyor. Atölyede akülü ve manuel tekerlekli sandalyelerin bakım ve onarımı tamamen ücretsiz olarak gerçekleştiriliyor. Büyükşehir Belediyesi Genel Sekreteri Zafer Aynalı, 2015 yılından bu yana sürdürülen bu uygulamanın Türkiye'de bir ilk olduğunu belirtti. İhbar üzerine harekete geçen ekipler, arızalı aracı evden alırken engelli bireye hemen ikame araç teslim ediyor. Tamiratı genellikle aynı gün içinde tamamlanan araçlar sahiplerine ulaştırılırken ikame araç geri alınıyor. Yılda ortalama 500 aracın tamir edildiği hizmet, merkezin yanı sıra 17 taşra ilçesine ve talep eden komşu şehirlere de ulaştırılıyor. Kuzeydoğu Anadolu Kalkınma Ajansı iş birliğiyle yeni bir mobil araç alım süreci yürütülüyor ve bu sayede tamir işlerinin doğrudan evlerde yapılması hedefleniyor. Atölye ustası Adem Sefiloğlu vatandaşların mağduriyet yaşamaması için hızlı çalıştıklarını ifade ediyor. Hizmetten faydalanan Abdulkadir Küleci ise ekiplere teşekkür ederek bu destek sayesinde hayatlarının kolaylaştığını aktarıyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T17:57:24.887790+00:00"
+        },
+        {
+          "title": "2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (31.12.2026)",
+          "source": "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular",
+          "url": "https://www.aile.gov.tr/duyurular/2828-sayili-kanun-kapsaminda-sosyal-hizmet-modellerinden-yararlananlarin-istihdamina-iliskin-yerlestirme-sonuclari-31122026/",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "2828 Sayılı Kanun Kapsamında İstihdam Yerleştirme Sonuçları Açıklandı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı, 2828 sayılı Sosyal Hizmetler Kanunu kapsamındaki istihdam yerleştirme sonuçlarını duyurdu. 31 Aralık 2026 tarihinde gerçekleştirilen kura sonuçları erişime açıldı. Hak sahipleri sonuçları e-Devlet ve e-Ailem Portalı üzerinden sorgulayabiliyor.",
+          "detail_summary": "Aile ve Sosyal Hizmetler Bakanlığı tarafından yapılan açıklamaya göre 2828 sayılı Sosyal Hizmetler Kanunu kapsamında istihdam edilecekler için kura süreci tamamlandı. 31 Aralık 2026 tarihinde gerçekleştirilen kura sonucuna göre yerleştirme işlemleri tamamlanmış oldu. Adaylar sonuçlarını ASHB e-Ailem Portal Sınav Sonuçları ekranı üzerinden öğrenebiliyor. Ayrıca turkiye.gov.tr adresi üzerindeki 2828 Sayılı Sosyal Hizmetler Kanuna Göre Kurayla Yerleşim Sorgulama hizmeti de kullanılabiliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T17:57:24.887790+00:00"
+        },
+        {
+          "title": "31 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Başvuru Fiyat Tarifesine İlişkin Duyuru GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu--Basvuru-Fiyat-Tarifesine-Iliskin-Duyuru-2026-12-31-03-46-45",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Sosyal Güvenlik Kurumu 2027 Yılı Başvuru Fiyat Tarifesini Yayımladı",
+          "summary": "Sosyal Güvenlik Kurumu tarafından 2027 yılı başvuru fiyat tarifesine ilişkin resmi duyuru yayımlandı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından paylaşılan tarife detayları kurumun internet sitesinde erişime açıldı. Vatandaşlar ve ilgili taraflar duyuru metnine PDF ve Excel formatındaki ek dosyalar aracılığıyla ulaşabiliyor. Yapılan düzenlemeler sağlık hizmetleri ve başvuru süreçlerini yakından ilgilendiriyor. Sigortalı bireylerin güncel tarifeye ilişkin bilgileri incelemesi önem taşıyor.",
+          "detail_summary": "Sosyal Güvenlik Kurumu, 2027 yılına ait başvuru fiyat tarifesini resmi web sitesi üzerinden kamuoyuna duyurdu. Genel Sağlık Sigortası Genel Müdürlüğü tarafından hazırlanan bu güncel düzenleme, 31 Aralık 2026 tarihi itibarıyla erişime açıldı. Kurumun duyurular sayfasında paylaşılan bilgilere göre, yeni döneme ait tarife detayları hem PDF belgesi hem de Excel dosyası şeklinde yayımlandı. Sağlık hizmetlerinden yararlanan vatandaşlar ve başvuru yapacak ilgili taraflar bu ek dosyalar üzerinden detaylı inceleme yapabiliyor. Söz konusu fiyat tarifesi, genel sağlık sigortası ve başvuru süreçlerindeki uygulamaları doğrudan etkiliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T17:57:24.887790+00:00"
+        },
+        {
+          "title": "31 Aralık 2026 Sosyal Güvenlik Kurumuna Ödenecek Başvuru, Aidat, İşlem Ve Sözleşme Ücretlerine İlişkin Usul Ve Esaslar Hakkında Duyuru GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+          "source": "Sosyal Güvenlik Kurumu – Duyurular",
+          "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumuna-Odenecek-Basvuru-Aidat-Islem-Ve-Sozlesme-Ucretlerine-Iliskin-Usul-Ve-Esaslar-Hakkinda-Duyuru-2026-12-31-03-43-33",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Kurumun genel başvuru ve işlem ücretlerine ilişkin usul ve esasları içeren teknik bir duyuru olup engelli bireylere yönelik doğrudan bir düzenleme içermemektedir.",
+          "reject_label": "Genel işlem",
+          "generated_title": "SGK'dan Başvuru ve İşlem Ücretlerine İlişkin Usul ve Esaslar Duyurusu",
+          "summary": "Sosyal Güvenlik Kurumu tarafından başvuru ve işlem ücretlerine ilişkin usul ve esaslar yayımlandı. Genel Sağlık Sigortası Genel Müdürlüğü tarafından paylaşılan duyuru resmi internet sitesinde erişime açıldı. İlgili tarifelere ve usullere yönelik detaylı belgeler PDF formatında paylaşıldı. Vatandaşlar ve ilgili taraflar duyuru ekindeki belgelere ulaşabiliyor. Yapılan düzenlemeler genel başvuru ve sözleşme süreçlerini kapsıyor. İlgili tarafların güncel usul ve esasları incelemesi gerekiyor.",
+          "detail_summary": "Sosyal Güvenlik Kurumu Sosyal Güvenlik Kurumuna Ödenecek Başvuru, Aidat, İşlem Ve Sözleşme Ücretlerine İlişkin Usul Ve Esaslar Hakkında Duyuru yayımladı. Duyuru Genel Sağlık Sigortası Genel Müdürlüğü tarafından 31 Aralık 2026 tarihinde paylaşıldı. İlgili düzenlemelere ilişkin DUYURU.pdf ve SOSYAL GUVENLIK KURUMUNA ODENECEK BASVURU METNI VE UCRET TARIFESI.pdf adında iki ek dosya sunuldu. Vatandaşlar ve ilgili kurumlar detaylı bilgilere ve ücret tarifesine bu ek dosyalar aracılığıyla erişebiliyor.",
+          "decision": "reject"
         }
       ]
     }
