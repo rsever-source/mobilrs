@@ -2,182 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-23T19:11:06.337346+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [
-        {
-          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
-          "error": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page",
-          "kind": "source_fetch_error"
-        }
-      ],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 12,
-          "parsed_items": 12,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 18,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 18,
-          "detail_successes": 18,
-          "parsed_items": 18,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 1,
-          "health_probe": false,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 1,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 0,
-          "parsed_items": 0,
-          "keyword_eliminated": 0,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page",
-          "eliminated_examples": []
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 499,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 12,
-          "duplicate_in_this_run": 0,
-          "url_seen_within_7_days": 33,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 454,
-          "accepted_as_candidate": 0
-        },
-        "examples": {
-          "url_seen_within_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Gebze Belediyesi Ampute Futbol Takımı \"iddialı\""
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Üniversite öğrencisinin dersle başlayan \"iyilik yolculuğu\" sürüyor"
-            }
-          ],
-          "older_than_7_days": [
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Felç geçirdi, öğretmenlikten vazgeçmedi"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelli Yaşam",
-              "title": "Özel gereksinimli Alim'in cami imamıyla 40 günlük ayrılığın ardından kavuşması gönülleri ısıttı"
-            }
-          ],
-          "already_published": [
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Karlıova'da \"Vefa\" ekipleri kar yağışına rağmen engelli, hasta ve yaşlıların yardımına koşuyor"
-            },
-            {
-              "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
-              "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
-            }
-          ]
-        },
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": []
-    },
-    {
       "run_at": "2026-12-24T00:29:17.346745+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6793,6 +6617,261 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2026-12-31T06:45:56.515614+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 11,
+          "parsed_items": 11,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 483,
+          "path_matches": 296,
+          "dated_from_title": 296,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 296,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 4,
+          "keyword_eliminated": 26,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 0,
+          "in_7_day_window": 2,
+          "new_candidates_for_gemini": 2,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "2027 Yılı Vergi Takvimi Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Res",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açık",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 501,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 13,
+          "duplicate_in_this_run": 0,
+          "url_seen_within_7_days": 30,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 454,
+          "accepted_as_candidate": 4
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Kars'ta şarampole yuvarlanan araçtaki 3 kişi öldü",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/karsta-sarampole-yuvarlanan-aractaki-3-kisi-oldu-968534.html",
+          "published_at": "2026-12-31T03:45:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel trafik kazasını konu aldığından ve engelli bireylerle doğrudan bir ilgisi bulunmadığından kapsam dışıdır.",
+          "reject_label": "Genel kaza",
+          "generated_title": "Kars'ta şarampole yuvarlanan araçtaki 3 kişi hayatını kaybetti",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        },
+        {
+          "title": "Bilim insanları atan bir kalbin içinde biyolojik kalp pili üretti",
+          "source": "TRT Haber – Sağlık",
+          "url": "https://www.trthaber.com/haber/saglik/bilim-insanlari-atan-bir-kalbin-icinde-biyolojik-kalp-pili-uretti-968546.html",
+          "published_at": "2026-12-31T04:57:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Bilim insanları atan bir kalbin içinde biyolojik kalp pili üretti",
+          "summary": "Bilim insanları, elektronik kalp pillerinin dezavantajlarını ortadan kaldırmak amacıyla biyolojik kalp pili geliştirdi. Araştırmacılar, ipek fibroini bazlı hidrojel enjeksiyonu ile kalp kası hücrelerini yeniden programladı. Domuz kalplerinde test edilen yöntem, doğal kalp pili hücrelerinin işlevini başarıyla yerine getirdi. Geliştirilen biyolojik kalp pili, fiziksel aktiviteye uyum sağlayarak otonom tepki verme yeteneği sergiledi. Tedavi edilen hayvanlarda kalp atışı duraksamaları ve benzeri olumsuz durumlar gözlenmedi. Doğal kalp pilleri, test süreci boyunca herhangi bir sorun yaşamadan çalışmaya devam etti. Yöntemin gelecekte insanlarda geçici önlem veya yapay pillerin alternatifi olarak kullanılması hedefleniyor.",
+          "detail_summary": "Milyonlarca insanın kalbine takılan elektronik kalp pilleri arızalanabiliyor, enfeksiyon riskine yol açabiliyor ve stres ya da egzersiz gibi biyolojik değişimlere doğal olarak uyum sağlayamıyordu. Bu sınırlamaları aşmak isteyen araştırmacılar, ipek böceklerinde bulunan ve biyolojik olarak parçalanabilen ipek fibroinini kullanarak yeni bir yöntem geliştirdi. Nature Communications dergisinde yayımlanan çalışmada, daha önce sıçanlarda denenen yöntem bu kez domuz kalplerinde başarıyla uygulandı. Hayvanların kalplerindeki normal elektriksel yollar engellendikten sonra ipek fibroini bazlı hidrojel doğrudan kalplere enjekte edildi. Enjekte edilen jel, kalp kası hücrelerini yeniden programlayarak kalp pili benzeri hücrelere dönüştürdü. Uygulama yapılan domuzların hareket halindeyken doğal olarak hızlandığı, gece ise yavaşladığı tespit edildi. Elektronik pillerin aksine fiziksel aktiviteyi destekleyen bu yapı, 28 gün boyunca sorunsuz çalışmayı sürdürdü. Araştırmacılar, yöntemin özellikle damar yolu sorunları, enfeksiyon riski veya yüksek cerrahi risk taşıyan hastalar için umut vadedebileceğini belirtti. Gelecekte yapılacak kapsamlı güvenlik hazırlıkları ve klinik deneylerin ardından yöntemin insanlarda geçici bir çözüm olarak kullanılması planlanıyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T06:45:56.515614+00:00"
+        },
+        {
+          "title": "12186 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
+          "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19923_12186_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi",
+          "published_at": "2026-12-31T06:05:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "12186 Sayılı Cumhurbaşkanı Kararı Resmî Gazete'de Yayımlandı",
+          "summary": "Özel Tüketim Vergisi Kanunu kapsamındaki bazı maktu vergi tutarlarına ilişkin düzenleme yapıldı. 12186 Sayılı Cumhurbaşkanı Kararı, Resmi Gazete'nin mükerrer sayısında yayımlandı. Karar, 2027 yılı ocak ve haziran dönemi arasındaki süreci kapsıyor. İlgili hükmün bu dönemde uygulanmamasına karar verildi. Vatandaşlar detaylı bilgilere ve bilgi notuna resmi internet sitesinden ulaşabiliyor.",
+          "detail_summary": "4760 Sayılı Özel Tüketim Vergisi Kanununa ekli (I) sayılı listede yer alan mallar için belirlenen maktu vergi tutarları gündeme geldi. Söz konusu maktu vergi tutarları hakkında kanunun 12 nci maddesinin 5 numaralı fıkra hükmü ele alındı. Alınan karar doğrultusunda bu hükmün 2027 yılı ocak ve haziran döneminde uygulanmaması kararlaştırıldı. 12186 karar sayısı ile yürürlüğe giren bu düzenleme 31 Aralık 2026 tarihli ve 33477 sayılı Resmi Gazete'de yayımlandı. İlgili Cumhurbaşkanı kararına ve konuya ilişkin açıklayıcı bilgi notuna Gelir İdaresi Başkanlığının web sitesinden erişim sağlanabiliyor.",
+          "decision": "publish",
+          "site_published_at": "2026-12-31T06:45:56.515614+00:00"
+        },
+        {
+          "title": "12185 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
+          "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19924_12185_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi",
+          "published_at": "2026-12-31T06:00:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, Özel Tüketim Vergisi oranları ve maktu vergi tutarlarına ilişkin genel bir düzenlemeyi içermekte olup engelli bireylere yönelik haklar, istihdam veya ÖTV muafiyetiyle doğrud",
+          "reject_label": "Genel vergi",
+          "generated_title": "12185 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        }
+      ]
     }
   ],
   "system_incidents": [
