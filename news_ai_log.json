@@ -7936,6 +7936,14 @@
       "reported_at": "2026-12-31T17:57:12.080457+00:00",
       "resolved_at": "2026-12-31T17:58:24.323974+00:00",
       "recovery_details": "Engelli Haberleri Otomatik Güncelle başarıyla tamamlandı; haber akışı durdu uyarısı kapatıldı. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53012587938"
+    },
+    {
+      "component": "rdv-health",
+      "first_seen": "2027-01-01T00:03:39.911319+00:00",
+      "last_seen": "2027-01-01T00:03:39.911319+00:00",
+      "occurrences": 1,
+      "status": "pending_24h",
+      "details": "- ÖTV verisi bozuk, Bakanlık kaynağı doğrulanamıyor veya veri 30 saatten eski. | Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53059368395\nBaşarısız adımlar: health: Check RDV Asistan on Cloud Run"
     }
   ]
 }
