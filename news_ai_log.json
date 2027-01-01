@@ -7953,10 +7953,10 @@
     {
       "component": "workflow:349468309",
       "first_seen": "2027-01-01T12:47:01.126659+00:00",
-      "last_seen": "2027-01-01T12:47:01.126659+00:00",
-      "occurrences": 1,
+      "last_seen": "2027-01-01T13:30:23.884076+00:00",
+      "occurrences": 2,
       "status": "reported",
-      "details": "Workflow: RDV OTV Daily Update; sonuç: failure; dal: fix/2027-otv-monitor-checks; çalışma no: 188; run ID: 53140469609; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53140469609",
+      "details": "Workflow: RDV OTV Daily Update; sonuç: failure; dal: main; çalışma no: 189; run ID: 53145182715; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53145182715",
       "reported_at": "2027-01-01T12:47:01.126659+00:00"
     }
   ]
