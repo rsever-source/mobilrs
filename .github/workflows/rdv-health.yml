@@ -60,8 +60,13 @@ jobs:
           from zoneinfo import ZoneInfo
           with open('/tmp/otv.json', encoding='utf-8') as f:
               d=json.load(f)
-          assert d.get('limit') == 2873900, d.get('limit')
+          year=datetime.now(ZoneInfo('Europe/Istanbul')).year
+          official_limits={2026: 2_873_900, 2027: 3_673_700}
+          assert year in official_limits, f'No official OTV limit configured for {year}'
+          assert d.get('limit_year') == year, d.get('limit_year')
+          assert d.get('limit') == official_limits[year], d.get('limit')
           assert d.get('source_mode') == 'ministry_package_live', d.get('source_mode')
+          assert d.get('ministry_source_year') in {year, year - 1}, d.get('ministry_source_year')
           assert not d.get('refresh_error'), d.get('refresh_error')
           assert 'sanayi.gov.tr' in str(d.get('ministry_source','')), d.get('ministry_source')
           assert int(d.get('candidate_count') or 0) > 0, 'no ministry packages'
