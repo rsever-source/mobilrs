@@ -76,10 +76,17 @@ jobs:
           echo "$response" > /tmp/otv.json
           python - <<'PY'
           import json
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
           with open('/tmp/otv.json', encoding='utf-8') as f:
               data=json.load(f)
-          assert data.get('limit') == 2873900, data
+          year=datetime.now(ZoneInfo('Europe/Istanbul')).year
+          official_limits={2026: 2_873_900, 2027: 3_673_700}
+          assert year in official_limits, f'No official OTV limit configured for {year}'
+          assert data.get('limit_year') == year, data.get('limit_year')
+          assert data.get('limit') == official_limits[year], data.get('limit')
           assert data.get('source_mode') == 'ministry_package_live', data
+          assert data.get('ministry_source_year') in {year, year - 1}, data.get('ministry_source_year')
           assert not data.get('refresh_error'), data.get('refresh_error')
           assert data.get('ministry_source'), data
           vehicles=data.get('vehicles') or []
