@@ -82,10 +82,11 @@ class OfficialOtvLimitTest(unittest.TestCase):
 
     def test_refresh_continues_vehicle_update_with_cached_same_year_limit_when_gib_fails(self):
         year = otv.datetime.now(otv.TZ).year
+        current_limit = 3_673_700 if year == 2027 else otv.LIMIT_2026
         old_cache = {
             "cache_version": otv.CACHE_VERSION,
             "vehicles": [{"brand": "Old", "model": "Vehicle"}],
-            "limit": 2_873_900,
+            "limit": current_limit,
             "limit_year": year,
             "limit_source": otv.OTV_LIMIT_SOURCE_URL,
             "limit_checked_at": "12.12.2026 23:32",
@@ -117,7 +118,7 @@ class OfficialOtvLimitTest(unittest.TestCase):
             refreshed = otv.refresh_otv_data(force=True)
 
         ministry_pdf.assert_called_once_with(year)
-        self.assertEqual(2_873_900, refreshed["limit"])
+        self.assertEqual(current_limit, refreshed["limit"])
         self.assertEqual("cached_same_year", refreshed["limit_status"])
         self.assertEqual("12.12.2026 23:32", refreshed["limit_checked_at"])
         self.assertEqual("GİB erişilemiyor", refreshed["limit_fetch_error"])
