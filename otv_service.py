@@ -137,6 +137,33 @@ def _money(v):
 
 
 OTV_LIMIT_SOURCE_URL = "https://gib.gov.tr/vergi-konulari/1_bireysel/8_engelliler_icin_vergi_avantajlari/8"
+OTV_LIMIT_AMENDMENT_URLS = {
+    2027: "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-11.pdf",
+}
+
+def _parse_official_otv_limit_amendment_text(text, target_year):
+    """Resmî Gazete'deki yıl değişikliği tebliğinden doğrulanmış limiti al."""
+    if int(target_year) != 2027:
+        raise RuntimeError(f"{target_year} yılı için tanımlı ÖTV limit değişiklik tebliği yok")
+    normalized = _clean(text).replace("’", "'").replace("“", '"').replace("”", '"')
+    replacement = re.search(
+        r"2\.873\.900\s*TL.{0,250}?3\.673\.700\s*TL",
+        normalized,
+        re.IGNORECASE,
+    )
+    effective = re.search(r"1\s*/\s*1\s*/\s*2027", normalized)
+    if not replacement or not effective or "ÖZEL TÜKETİM VERGİSİ" not in normalized.upper():
+        raise RuntimeError("2027 ÖTV limiti Resmî Gazete tebliğinde doğrulanamadı")
+    return 3_673_700
+
+
+def _parse_official_otv_limit_amendment(pdf_bytes, target_year):
+    if not bytes(pdf_bytes).startswith(b"%PDF"):
+        raise RuntimeError("ÖTV limit değişiklik kaynağı geçerli PDF değil")
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        text = " ".join(page.extract_text() or "" for page in pdf.pages)
+    return _parse_official_otv_limit_amendment_text(text, target_year)
+
 
 def _parse_official_otv_limit(html, target_year):
     """GİB sayfasından ilgili yılın resmî ÖTV muafiyet üst limitini okur."""
@@ -176,17 +203,25 @@ OTV_LIMIT_FALLBACK_URLS = (
 
 def _fetch_official_otv_limit(target_year):
     errors = []
-    # GİB ana alan adı zaman zaman uygulama/önbellek sayfası döndürebiliyor.
-    # Aynı resmî içeriğin GİB taşra alan adını da sırayla dene; yalnızca
-    # hedef yıl ve 87.03 bağlamı doğrulanırsa limiti kabul et.
+    # GİB sayfası önce denenir; yıl sayfası güncellenmemişse ilgili Resmî
+    # Gazete değişiklik tebliği ikinci doğrulama kaynağıdır.
     for url in (OTV_LIMIT_SOURCE_URL, *OTV_LIMIT_FALLBACK_URLS):
         try:
             response = _get(url, timeout=25)
             return _parse_official_otv_limit(response.text, target_year)
         except Exception as exc:
             errors.append(f"{url}: {exc}")
+
+    amendment_url = OTV_LIMIT_AMENDMENT_URLS.get(int(target_year))
+    if amendment_url:
+        try:
+            response = _get(amendment_url, timeout=25)
+            return _parse_official_otv_limit_amendment(response.content, target_year)
+        except Exception as exc:
+            errors.append(f"{amendment_url}: {exc}")
+
     raise RuntimeError(
-        f"GİB resmî kaynaklarından {target_year} yılı ÖTV limiti okunamadı: "
+        f"GİB/Resmî Gazete resmî kaynaklarından {target_year} yılı ÖTV limiti okunamadı: "
         + " | ".join(errors)
     )
 
@@ -224,26 +259,99 @@ def _page(url):
 
 
 def _find_ministry_pdf(target_year=None):
+    """Hedef yılın PDF'i yoksa en yeni önceki resmî listeyi bul."""
     target_year = int(target_year or datetime.now(TZ).year)
-    direct_url = f"https://www.sanayi.gov.tr/assets/pdf/birimler/{target_year}YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf"
-    try:
-        r = _get(direct_url)
-        if r.content[:4] == b"%PDF":
-            return direct_url, r.content
-    except Exception:
-        pass
+    direct_url = (
+        "https://www.sanayi.gov.tr/assets/pdf/birimler/"
+        f"{target_year}YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf"
+    )
+    attempted = set()
+    errors = []
 
-    soup = BeautifulSoup(_get(MINISTRY_PAGE).text, "html.parser")
-    for a in soup.find_all("a", href=True):
-        label = _norm(a.get_text(" ", strip=True))
-        href = urljoin(MINISTRY_PAGE, a["href"])
-        candidate = _norm(label + " " + href)
-        if str(target_year) not in candidate or "MOTORLU" not in candidate or "YERLI" not in candidate:
+    try:
+        response = _get(direct_url)
+        attempted.add(direct_url)
+        if response.content[:4] == b"%PDF":
+            return direct_url, response.content
+        errors.append(f"{direct_url}: yanıt PDF değil")
+    except Exception as exc:
+        attempted.add(direct_url)
+        errors.append(f"{direct_url}: {exc}")
+
+    available = {}
+    try:
+        soup = BeautifulSoup(_get(MINISTRY_PAGE).text, "html.parser")
+        for anchor in soup.find_all("a", href=True):
+            label = _norm(anchor.get_text(" ", strip=True))
+            href = urljoin(MINISTRY_PAGE, anchor["href"])
+            candidate = _norm(label + " " + href)
+            year_match = re.search(r"20\d{2}", candidate)
+            if (
+                not year_match
+                or "MOTORLU" not in candidate
+                or "YERLI" not in candidate
+            ):
+                continue
+            year = int(year_match.group(0))
+            if year <= target_year:
+                available[year] = href
+    except Exception as exc:
+        errors.append(f"{MINISTRY_PAGE}: {exc}")
+
+    # Sayfadaki bağlantılar önceliklidir. Bağlantı listesi eksikse yıllık PDF
+    # adlandırmasının önceki 3 yılını da sırayla dene.
+    for year in range(target_year - 1, max(2019, target_year - 4) - 1, -1):
+        available.setdefault(
+            year,
+            "https://www.sanayi.gov.tr/assets/pdf/birimler/"
+            f"{year}YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf",
+        )
+
+    for year in sorted(available, reverse=True):
+        url = available[year]
+        if url in attempted:
             continue
-        rr = _get(href)
-        if rr.content[:4] == b"%PDF":
-            return href, rr.content
-    raise RuntimeError(f"Bakanlık {target_year} yılı yerli katkı PDF dosyası indirilemedi")
+        attempted.add(url)
+        try:
+            response = _get(url)
+            if response.content[:4] == b"%PDF":
+                return url, response.content
+            errors.append(f"{url}: yanıt PDF değil")
+        except Exception as exc:
+            errors.append(f"{url}: {exc}")
+
+    raise RuntimeError(
+        f"Bakanlık {target_year} yılı veya hâlen geçerli en yeni önceki yıl "
+        "yerli katkı PDF dosyası indirilemedi: " + " | ".join(errors)
+    )
+
+def _parse_ministry_valid_until(value):
+    """Bakanlık listesindeki tekil son geçerlilik tarihini gün olarak ayrıştır."""
+    matches = re.findall(
+        r"(?<!\d)([0-3]?\d)[./-]([01]?\d)[./-](20\d{2})(?!\d)",
+        _clean(value),
+    )
+    if len(matches) != 1:
+        return None
+    day, month, year = map(int, matches[0])
+    try:
+        return datetime(year, month, day).date()
+    except ValueError:
+        return None
+
+
+def _filter_ministry_rows_by_validity(rows, as_of, require_known=False):
+    """Eski yıl PDF'inde yalnız tarihi hâlâ geçerli beyanları tut."""
+    filtered = []
+    for row in rows or []:
+        valid_until = row.get("valid_until")
+        if valid_until is None:
+            if require_known:
+                continue
+        elif valid_until < as_of:
+            continue
+        filtered.append(row)
+    return filtered
 
 
 def _ministry_rows_from_tables(tables):
@@ -274,6 +382,7 @@ def _ministry_rows_from_tables(tables):
                 )
                 fuel, transmission = c[4], c[5]
                 motor = c[3]
+                validity_value = c[8] if len(c) > 8 else None
             elif len(c) >= 11:
                 # Mevcut diğer marka tablolarının 11+ sütunlu düzeni:
                 # Sıra, Firma, Marka, Model, Kategori, Motor, Yakıt, Şanzıman,
@@ -282,6 +391,7 @@ def _ministry_rows_from_tables(tables):
                 fuel, transmission = c[6], c[7]
                 motor = c[5]
                 locality = _ratio(c[-2])
+                validity_value = c[-1]
             else:
                 continue
 
@@ -299,6 +409,7 @@ def _ministry_rows_from_tables(tables):
                 "fuel": fuel,
                 "transmission": transmission,
                 "motor": motor,
+                "valid_until": _parse_ministry_valid_until(validity_value),
             })
     return rows
 
@@ -1435,6 +1546,8 @@ def refresh_otv_data(force=False):
         # araç/fiyat yenilemesi normal akışında devam eder.
         try:
             limit = _fetch_official_otv_limit(now.year)
+            if now.year in OTV_LIMIT_AMENDMENT_URLS:
+                limit_source = OTV_LIMIT_AMENDMENT_URLS[now.year]
         except Exception as exc:
             limit_fetch_error = str(exc)
             cached_year = _cached_limit_year(old) if isinstance(old, dict) else 0
@@ -1461,7 +1574,21 @@ def refresh_otv_data(force=False):
                 now.year, limit, limit_status, repr(exc),
             )
         ministry_url, pdf_bytes = _find_ministry_pdf(now.year)
+        source_year_match = re.search(
+            r"(20\d{2})YiliMotorlu", unquote(ministry_url), re.IGNORECASE
+        )
+        ministry_source_year = int(source_year_match.group(1)) if source_year_match else now.year
         parsed_rows = _parse_ministry_pdf(pdf_bytes)
+        parsed_rows = _filter_ministry_rows_by_validity(
+            parsed_rows,
+            now.date(),
+            require_known=ministry_source_year < now.year,
+        )
+        if not parsed_rows:
+            raise RuntimeError(
+                f"Bakanlık {ministry_source_year} listesinde {now.date()} tarihinde "
+                "geçerli M1 beyanı bulunamadı"
+            )
 
         # Tüm markalarda yerlilik oranı yalnız Bakanlığın resmi PDF'sinden gelir.
         # Arama motoru / Gemini / üçüncü taraf web keşfi kullanılmaz.
@@ -1556,6 +1683,7 @@ def refresh_otv_data(force=False):
             "updated_time": now.strftime("%H:%M"),
             "source_mode": "ministry_package_live",
             "ministry_source": ministry_url,
+            "ministry_source_year": ministry_source_year,
             "candidate_count": len(candidates),
             "unresolved": unresolved,
             "over_limit": over_limit,

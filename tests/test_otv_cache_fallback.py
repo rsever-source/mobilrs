@@ -8,10 +8,12 @@ import otv_service as otv
 
 class PreviousOtvCacheTest(unittest.TestCase):
     def previous_cache(self, **overrides):
+        year = otv.datetime.now(otv.TZ).year
+        limit = 3_673_700 if year == 2027 else otv.LIMIT_2026
         data = {
             "cache_version": otv.CACHE_VERSION - 1,
-            "limit": otv.LIMIT_2026,
-            "limit_year": 2026,
+            "limit": limit,
+            "limit_year": year,
             "vehicles": [
                 {
                     "brand": "Fiat",
@@ -32,7 +34,7 @@ class PreviousOtvCacheTest(unittest.TestCase):
         self.assertEqual(otv.CACHE_VERSION - 1, result["cache_version"])
 
     def test_rejects_previous_year_cache(self):
-        previous = self.previous_cache(limit_year=2025)
+        previous = self.previous_cache(limit_year=otv.datetime.now(otv.TZ).year - 1)
         with mock.patch.object(otv, "gcs_load_json", return_value=previous):
             self.assertIsNone(otv._load_previous_cache())
 

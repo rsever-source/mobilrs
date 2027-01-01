@@ -82,10 +82,11 @@ class OfficialOtvLimitTest(unittest.TestCase):
 
     def test_refresh_continues_vehicle_update_with_cached_same_year_limit_when_gib_fails(self):
         year = otv.datetime.now(otv.TZ).year
+        current_limit = 3_673_700 if year == 2027 else otv.LIMIT_2026
         old_cache = {
             "cache_version": otv.CACHE_VERSION,
             "vehicles": [{"brand": "Old", "model": "Vehicle"}],
-            "limit": 2_873_900,
+            "limit": current_limit,
             "limit_year": year,
             "limit_source": otv.OTV_LIMIT_SOURCE_URL,
             "limit_checked_at": "12.12.2026 23:32",
@@ -117,7 +118,7 @@ class OfficialOtvLimitTest(unittest.TestCase):
             refreshed = otv.refresh_otv_data(force=True)
 
         ministry_pdf.assert_called_once_with(year)
-        self.assertEqual(2_873_900, refreshed["limit"])
+        self.assertEqual(current_limit, refreshed["limit"])
         self.assertEqual("cached_same_year", refreshed["limit_status"])
         self.assertEqual("12.12.2026 23:32", refreshed["limit_checked_at"])
         self.assertEqual("GİB erişilemiyor", refreshed["limit_fetch_error"])
@@ -234,6 +235,95 @@ class OfficialOtvLimitTest(unittest.TestCase):
             [vehicle["trim"] for vehicle in refreshed["vehicles"]],
         )
         self.assertIn("refresh_error", refreshed)
+
+
+    def test_parses_2027_limit_from_official_gazette_amendment(self):
+        text = (
+            "ÖZEL TÜKETİM VERGİSİ (II) SAYILI LİSTE UYGULAMA GENEL TEBLİĞİ "
+            "2.873.900 TL ibareleri 3.673.700 TL'nin şeklinde değiştirilmiştir. "
+            "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer."
+        )
+        self.assertEqual(
+            3_673_700,
+            otv._parse_official_otv_limit_amendment_text(text, 2027),
+        )
+
+    def test_gib_stale_pages_fall_back_to_official_2027_gazette(self):
+        primary = SimpleNamespace(
+            text="<p>87.03 2026 yılı için 2.873.900 TL</p>",
+            content=b"html",
+        )
+        mirror = SimpleNamespace(
+            text="<p>87.03 2026 yılı için 2.873.900 TL</p>",
+            content=b"html",
+        )
+        gazette = SimpleNamespace(content=b"%PDF-1.7")
+        with (
+            mock.patch.object(otv, "_get", side_effect=[primary, mirror, gazette]) as get,
+            mock.patch.object(
+                otv, "_parse_official_otv_limit_amendment", return_value=3_673_700
+            ),
+        ):
+            self.assertEqual(3_673_700, otv._fetch_official_otv_limit(2027))
+        self.assertEqual(3, get.call_count)
+        self.assertEqual(
+            otv.OTV_LIMIT_AMENDMENT_URLS[2027],
+            get.call_args_list[2].args[0],
+        )
+
+    def test_finds_latest_available_ministry_pdf_when_2027_file_is_not_published(self):
+        target_url = (
+            "https://www.sanayi.gov.tr/assets/pdf/birimler/"
+            "2027YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf"
+        )
+        old_url = (
+            "https://www.sanayi.gov.tr/assets/pdf/birimler/"
+            "2026YiliMotorluAraclarYerliKatkiOraniBeyanlari.pdf"
+        )
+        page = SimpleNamespace(
+            text=(
+                f'<a href="{old_url}">'
+                "2026 Yılı Motorlu Araçlar Yerli Katkı Oranı Beyanları</a>"
+            )
+        )
+        pdf = SimpleNamespace(content=b"%PDF-1.7")
+
+        def fake_get(url, timeout=35):
+            if url == target_url:
+                raise RuntimeError("2027 PDF henüz yayımlanmadı")
+            if url == otv.MINISTRY_PAGE:
+                return page
+            if url == old_url:
+                return pdf
+            raise RuntimeError(f"Unexpected URL: {url}")
+
+        with mock.patch.object(otv, "_get", side_effect=fake_get):
+            url, content = otv._find_ministry_pdf(2027)
+        self.assertEqual(old_url, url)
+        self.assertEqual(b"%PDF-1.7", content)
+
+    def test_ministry_rows_keep_expiry_date_and_filter_expired_entries(self):
+        rows = otv._ministry_rows_from_tables([[
+            ["118", "Oyak Renault", "DACIA", "STRIKER", "M1", "1.789 cm3",
+             "HIBRIT", "OTOMATIK", "JOURNEY", "44,06", "4.12.2027"],
+            ["117", "Oyak Renault", "DACIA", "DUSTER", "M1", "1.789 cm3",
+             "BENZIN", "OTOMATIK", "JOURNEY", "41,00", "31.12.2026"],
+        ]])
+        self.assertEqual(2, len(rows))
+        self.assertEqual(otv.datetime(2027, 12, 4).date(), rows[0]["valid_until"])
+        filtered = otv._filter_ministry_rows_by_validity(
+            rows, otv.datetime(2027, 1, 1).date(), require_known=True
+        )
+        self.assertEqual(["STRIKER"], [row["model"] for row in filtered])
+
+    def test_previous_year_ministry_rows_without_expiry_are_not_accepted(self):
+        rows = [{"brand": "Renault", "model": "Clio", "valid_until": None}]
+        self.assertEqual(
+            [],
+            otv._filter_ministry_rows_by_validity(
+                rows, otv.datetime(2027, 1, 1).date(), require_known=True
+            ),
+        )
 
 
 if __name__ == "__main__":

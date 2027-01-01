@@ -310,10 +310,14 @@ class DaciaEligibilityRuleTest(unittest.TestCase):
 
 class DaciaCacheFallbackTest(unittest.TestCase):
     def test_source_failure_keeps_previous_cache(self):
+        now = otv.datetime.now(otv.TZ)
+        year = now.year
+        limit = 3_673_700 if year == 2027 else otv.LIMIT_2026
         old = {
             "cache_version": otv.CACHE_VERSION,
-            "limit": otv.LIMIT_2026,
-            "updated_at": "01.01.2026 08:00",
+            "limit": limit,
+            "limit_year": year,
+            "updated_at": now.strftime("%d.%m.%Y %H:%M"),
             "vehicles": [
                 {"brand": "Fiat", "model": "Egea Sedan", "trim": "Standart Donanım", "price": 1_100_000},
             ],
