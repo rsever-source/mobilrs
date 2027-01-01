@@ -7941,6 +7941,14 @@
       "status": "reported",
       "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: main; çalışma no: 475; run ID: 53109722240; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53109722240",
       "reported_at": "2027-01-01T00:03:50.794543+00:00"
+    },
+    {
+      "component": "otv-daily",
+      "first_seen": "2027-01-01T12:46:33.376233+00:00",
+      "last_seen": "2027-01-01T12:46:33.376233+00:00",
+      "occurrences": 1,
+      "status": "pending_24h",
+      "details": "Günlük ÖTV yenileme ve doğrulama kontrolü. Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53140469609"
     }
   ]
 }
