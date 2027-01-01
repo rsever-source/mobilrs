@@ -147,11 +147,11 @@ def _parse_official_otv_limit_amendment_text(text, target_year):
         raise RuntimeError(f"{target_year} yılı için tanımlı ÖTV limit değişiklik tebliği yok")
     normalized = _clean(text).replace("’", "'").replace("“", '"').replace("”", '"')
     replacement = re.search(
-        r"2\\.873\\.900\\s*TL.{0,250}?3\\.673\\.700\\s*TL",
+        r"2\.873\.900\s*TL.{0,250}?3\.673\.700\s*TL",
         normalized,
         re.IGNORECASE,
     )
-    effective = re.search(r"1\\s*/\\s*1\\s*/\\s*2027", normalized)
+    effective = re.search(r"1\s*/\s*1\s*/\s*2027", normalized)
     if not replacement or not effective or "ÖZEL TÜKETİM VERGİSİ" not in normalized.upper():
         raise RuntimeError("2027 ÖTV limiti Resmî Gazete tebliğinde doğrulanamadı")
     return 3_673_700
@@ -285,7 +285,7 @@ def _find_ministry_pdf(target_year=None):
             label = _norm(anchor.get_text(" ", strip=True))
             href = urljoin(MINISTRY_PAGE, anchor["href"])
             candidate = _norm(label + " " + href)
-            year_match = re.search(r"20\\d{2}", candidate)
+            year_match = re.search(r"20\d{2}", candidate)
             if (
                 not year_match
                 or "MOTORLU" not in candidate
@@ -328,7 +328,7 @@ def _find_ministry_pdf(target_year=None):
 def _parse_ministry_valid_until(value):
     """Bakanlık listesindeki tekil son geçerlilik tarihini gün olarak ayrıştır."""
     matches = re.findall(
-        r"(?<!\\d)([0-3]?\\d)[./-]([01]?\\d)[./-](20\\d{2})(?!\\d)",
+        r"(?<!\d)([0-3]?\d)[./-]([01]?\d)[./-](20\d{2})(?!\d)",
         _clean(value),
     )
     if len(matches) != 1:
@@ -1575,7 +1575,7 @@ def refresh_otv_data(force=False):
             )
         ministry_url, pdf_bytes = _find_ministry_pdf(now.year)
         source_year_match = re.search(
-            r"(20\\d{2})YiliMotorlu", unquote(ministry_url), re.IGNORECASE
+            r"(20\d{2})YiliMotorlu", unquote(ministry_url), re.IGNORECASE
         )
         ministry_source_year = int(source_year_match.group(1)) if source_year_match else now.year
         parsed_rows = _parse_ministry_pdf(pdf_bytes)
