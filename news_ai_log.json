@@ -7936,10 +7936,10 @@
     {
       "component": "workflow:349484409",
       "first_seen": "2027-01-01T00:03:50.794543+00:00",
-      "last_seen": "2027-01-01T07:55:59.518090+00:00",
-      "occurrences": 2,
+      "last_seen": "2027-01-01T12:47:12.893572+00:00",
+      "occurrences": 3,
       "status": "reported",
-      "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: main; çalışma no: 475; run ID: 53109722240; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53109722240",
+      "details": "Workflow: RDV Asistan Health Monitor; sonuç: failure; dal: fix/2027-otv-monitor-checks; çalışma no: 476; run ID: 53140473610; çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53140473610",
       "reported_at": "2027-01-01T00:03:50.794543+00:00"
     },
     {
