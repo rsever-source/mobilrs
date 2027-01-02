@@ -2,245 +2,6 @@
   "schema_version": 2,
   "news_runs": [
     {
-      "run_at": "2026-12-26T11:09:12.689343+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_errors": [
-        {
-          "source": "Gelir İdaresi Başkanlığı – Güncel Duyurular",
-          "error": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page",
-          "kind": "source_fetch_error"
-        }
-      ],
-      "source_diagnostics": {
-        "Anadolu Ajansı – Engelli Yaşam": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 15,
-          "parsed_items": 15,
-          "errors": []
-        },
-        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
-          "stage": "html_list",
-          "anchors": 72,
-          "path_matches": 19,
-          "dated_from_title": 0,
-          "dated_from_context": 0,
-          "detail_attempts": 19,
-          "detail_successes": 19,
-          "parsed_items": 19,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "TRT Haber": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "TRT Haber – Sağlık": {
-          "stage": "rss",
-          "root_tag": "rss",
-          "item_or_entry_nodes": 60,
-          "parsed_items": 60,
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
-          "stage": "html_list",
-          "anchors": 201,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
-          "stage": "html_list",
-          "anchors": 187,
-          "path_matches": 21,
-          "dated_from_title": 21,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 21,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
-          "stage": "html_list",
-          "anchors": 483,
-          "path_matches": 296,
-          "dated_from_title": 296,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 296,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Sosyal Güvenlik Kurumu – Duyurular": {
-          "stage": "html_list",
-          "anchors": 94,
-          "path_matches": 10,
-          "dated_from_title": 10,
-          "dated_from_context": 0,
-          "detail_attempts": 0,
-          "detail_successes": 0,
-          "parsed_items": 10,
-          "missing_date_items": [],
-          "errors": []
-        },
-        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
-          "stage": "tbb_mevzuat",
-          "tls_verified": true,
-          "list_read": true,
-          "anchors": 88,
-          "article_links": 12,
-          "keyword_matches": 0,
-          "health_probe": true,
-          "detail_attempts": 1,
-          "detail_successes": 1,
-          "parsed_items": 0,
-          "validated": true,
-          "errors": []
-        },
-        "Resmî Gazete – TBB Mevzuat Yedeği": {
-          "stage": "skipped",
-          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
-          "errors": []
-        },
-        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
-          "stage": "gib_api",
-          "scanned": 0,
-          "parsed_items": 0,
-          "keyword_eliminated": 0,
-          "invalid_date": 0,
-          "invalid_rows": 0,
-          "duplicate_in_scan": 0,
-          "already_processed": 0,
-          "in_7_day_window": 0,
-          "new_candidates_for_gemini": 0,
-          "lookback_hours": 168,
-          "error": "page 0: HTTPError: 502 Server Error: Bad Gateway for url: https://engelli.me/internal/news/gib-page",
-          "eliminated_examples": []
-        }
-      },
-      "filter_diagnostics": {
-        "parsed_total": 502,
-        "pending_total": 0,
-        "counts": {
-          "pending_unknown_or_expired_date": 0,
-          "already_published": 12,
-          "duplicate_in_this_run": 3,
-          "url_seen_within_7_days": 29,
-          "missing_date": 0,
-          "future_date": 0,
-          "older_than_7_days": 453,
-          "accepted_as_candidate": 5
-        },
-        "examples": {},
-        "zero_candidates_is_not_an_error": true
-      },
-      "candidates": [
-        {
-          "title": "Gözlerindeki rahatsızlığına rağmen resim tutkusundan vazgeçmiyor",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gozlerindeki-rahatsizligina-ragmen-resim-tutkusundan-vazgecmiyor/1833393",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Göz kası felcine rağmen resim tutkusundan vazgeçmedi",
-          "summary": "Burdur'da yaşayan 25 yaşındaki Eray Altan, doğuştan göz kası felcine rağmen resim sanatıyla ilgileniyor. Yeteneği öğretmenleri tarafından fark edilen Altan, güzel sanatlar lisesi ve üniversite eğitimini başarıyla tamamladı. Özel gereksinimli bireylerle çalışan ve çeşitli sergiler açan genç sanatçı, akademik kariyer hedefliyor. Gözlerindeki ağrılara ve zorluklara rağmen resim yapmaktan vazgeçmeyen Altan, azmiyle çevresindekilere örnek oluyor. Engelli bireylere pes etmeme çağrısında bulunan Altan, hedefleri için diğer insanlardan daha çok çalışılması gerektiğini belirtiyor.",
-          "detail_summary": "Burdur'un Bucak ilçesinde hayatını sürdüren 25 yaşındaki Eray Altan, tıpta oftalmopleji olarak bilinen doğuştan göz kası felciyle yaşıyor. Gözlerini farklı yönlere hareket ettiremeyen Altan'ın resim yeteneği ilkokul ve ortaokul yıllarında öğretmenleri tarafından keşfedildi. Burdur Güzel Sanatlar Lisesi'ni bitiren Altan, 2024 yılında Çorum Hitit Üniversitesi Resim Bölümü'nden mezun olarak formasyon aldı. Özel bir eğitim kurumunda öğretmenlik deneyimi yaşayan sanatçı, Kocaaliler beldesindeki İncir Festivali'nde kişisel sergi açtı. Şimdilerde yüksek lisans sınavlarına hazırlanan Altan, aynı zamanda özel sektörde garsonluk yaparak geçimini sağlamaya çalışıyor. Çalışma sürecinde yaşadığı yoğun göz ağrılarına rağmen resim tutkusundan asla vazgeçmediğini vurguluyor. Diğer engelli bireylere hedefleri doğrultusunda daha fazla çalışmaları gerektiğini tavsiye eden Altan, eğitim hayatı boyunca akranlarından çok daha fazla eskiz defteri bitirdiğini ifade ediyor.",
-          "decision": "publish",
-          "site_published_at": "2026-12-26T11:09:12.689343+00:00"
-        },
-        {
-          "title": "Görme engelli milli sporcu başarılarıyla yolunu aydınlatıyor",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/gorme-engelli-milli-sporcu-basarilariyla-yolunu-aydinlatiyor-/1833392",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Görme engelli milli sporcu Burak Can Gökçe'nin başarı hikayesi",
-          "summary": "Golbol Erkek Milli Takımı'nda forma giyen yüzde 60 görme engelli Burak Can Gökçe, kariyerindeki şampiyonlukların ardından milli takım kampına seçilmenin mutluluğunu yaşıyor. Pamukkale Üniversitesi mezunu olan 23 yaşındaki sporcu, Aksaray Paralimpik Oyunları Hazırlık Merkezi'nde günde çift antrenmanla hazırlıklarını sürdürüyor. Özbekistan'ın başkenti Taşkent'te düzenlenecek Dünya Oyunları Goalball Şampiyonası'nda altın madalya hedeflediklerini belirten Gökçe, bu turnuvanın 2028 Los Angeles Paralimpik Oyunları için kota taşıdığını vurguladı. Sporun hayatındaki önemine dikkat çeken milli sporcu, diğer engelli bireylere de golbol yapmaları yönünde çağrıda bulundu.",
-          "detail_summary": "Uşak'ta yüzde 60 görme engelli olarak dünyaya gelen 23 yaşındaki Burak Can Gökçe, ortaokul döneminde beden eğitimi öğretmeninin yönlendirmesiyle golbol branşıyla tanıştı. Gökçe, 2018 yılından bu yana farklı kulüplerle lig şampiyonlukları ve Deprem Kupası şampiyonluğu gibi birçok başarı elde etti. Özbekistan'ın başkenti Taşkent'te 26 Mayıs-6 Haziran 2027 tarihlerinde düzenlenecek Dünya Oyunları Goalball Şampiyonası'na hazırlanan milli takım kadrosuna ilk kez seçildi. Milli takım, organizasyon öncesinde Aksaray Paralimpik Oyunları Hazırlık Merkezi'nde günde çift antrenmanla yoğun bir kamp dönemi geçiriyor. Şampiyon olacak takımın 2028 Los Angeles Paralimpik Oyunları'na kota alacağını belirten Gökçe, ülkelerini en iyi şekilde temsil etmek istediklerini ifade etti. Pamukkale Üniversitesi Beden Eğitimi ve Spor Öğretmenliği Bölümü mezunu olan sporcu, sahanın kendilerini güçlü ve bağımsız hissettirdiğini belirterek engelli bireylere golbol yapmalarını tavsiye etti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-26T11:09:12.689343+00:00"
-        },
-        {
-          "title": "Cam kemik hastası doktor, başarı hikayesiyle \"İlham Veren Mezun\" ödülü aldı",
-          "source": "Anadolu Ajansı – Engelli Yaşam",
-          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/cam-kemik-hastasi-doktor-basari-hikayesiyle-ilham-veren-mezun-odulu-aldi/1833391",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "content_origin": null,
-          "status": "published",
-          "publish": true,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "",
-          "reject_label": "",
-          "generated_title": "Cam kemik hastası doktor Hamza Mesut Ağır'a \"İlham Veren Mezun\" ödülü",
-          "summary": "Doğuştan cam kemik hastası olan Dr. Hamza Mesut Ağır, başarı hikayesiyle mezun olduğu üniversite tarafından \"İlham Veren Mezun\" ödülüne layık görüldü. Çankırı Devlet Hastanesi acil servisinde yaklaşık 4 aydır görev yapan Ağır, hastalarından genellikle çok pozitif tepkiler alıyor. Annesinin desteğiyle tıp eğitimini tamamlayan genç doktor, uzmanlık eğitimini psikiyatri alanında sürdürmeyi hedefliyor. Ödül törenine katılan anne Hatice Ağır ise oğlunun desteğiyle açıköğretimde eğitime başlayarak engelli bakım ve rehabilitasyon bölümünde öğrenci oldu. Anne Ağır, özel gereksinimli çocuğu bulunan annelere örnek olmak istediğini belirtti.",
-          "detail_summary": "Doğuştan osteogenesis imperfecta yani cam kemik hastalığı bulunan Dr. Hamza Mesut Ağır, tıp eğitimini aldığı Lokman Hekim Üniversitesi tarafından \"İlham Veren Mezun\" ödülü ile ödüllendirildi. Üniversitenin 9. kuruluş yıl dönümünde düzenlenen programda ödülünü alan Ağır, Çankırı Devlet Hastanesine atandığını ve yaklaşık 4 aydır acil serviste görev yaptığını belirtti. Günlük acil hasta sayısının zaman zaman 130'u geçtiğini ifade eden genç doktor, hastaların kendisini gördüğünde şaşırdığını ancak sonrasında çok olumlu ve tebrik edici tepkiler aldığını kaydetti. 6 yıllık tıp eğitimi boyunca üniversitesinden önemli destekler gördüğünü vurgulayan Ağır, dünyada tekerlekli sandalye kullanan hekimlerin başarı hikayelerinden cesaret aldığını dile getirdi. İlerleyen kariyerinde uzmanlık eğitimini psikiyatri alanında tamamlamayı hedefleyen Hamza Mesut Ağır, doğrudan hasta bakmasının sözlü bir mesajdan ziyade başlı başına bir mesaj olduğunu ifade etti. Törende oğlunu yalnız bırakmayan anne Hatice Ağır, bu süreci hiçbir zaman zorluk olarak görmediğini ve oğlunu vatanına milletine hayırlı bir birey olarak yetiştirmeye çalıştığını söyledi. Hamza'nın üniversiteye başlamasının ardından okumaya karar veren anne Ağır, açıköğretimde engelli bakım ve rehabilitasyon ikinci sınıf öğrencisi olduğunu ve oğlunun artık kendi velisi konumuna geldiğini belirtti.",
-          "decision": "publish",
-          "site_published_at": "2026-12-26T11:09:12.689343+00:00"
-        },
-        {
-          "title": "Erken başlayan grip dalgasına karşı el hijyeni, maske ve aşı uyarısı",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/erken-baslayan-grip-dalgasina-karsi-el-hijyeni-maske-ve-asi-uyarisi-967968.html",
-          "published_at": "2026-12-26T09:17:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber genel sağlık ve grip dalgasına ilişkin önlemleri konu almakta olup, engelli bireylere yönelik özel ve doğrudan bir politika veya düzenleme içermemektedir.",
-          "reject_label": "Genel sağlık",
-          "generated_title": "Erken Başlayan Grip Dalgasına Karşı Maske ve Aşı Uyarısı",
-          "summary": "Sağlık uzmanları, bu sezon erken başlayan grip dalgasına karşı el hijyeni, maske kullanımı ve aşılanma çağrısında bulundu. Halk Sağlığı verilerine göre, solunum yolu virüslerindeki pozitiflik oranları geçen yıla kıyasla artış gösterdi. Uzmanlar, 'Süper K' olarak bilinen varyantın yeni bir hastalık olmadığını ve güncellenen aşıların bu türe karşı etkili olduğunu belirtti. Bağışıklık sisteminin korunması için düzenli uyku, dengeli beslenme ve sıvı tüketimine dikkat edilmesi önerildi. Özellikle yaşlılar, kronik rahatsızlığı bulunanlar ve bağışıklığı baskılanmış gruplar için gribin ağır seyredebileceği vurgulandı. Kapalı alanların sık sık havalandırılması ve belirti gösteren kişilerin teması sınırlandırması istendi.",
-          "detail_summary": "Sağlık Bilimleri Üniversitesi Öğretim Üyesi Prof. Dr. Ümit Savaşçı, erken başlayan grip dalgasına karşı korunma önlemlerini paylaştı. Sağlık Bakanlığı verilerine göre, bu yılın 49. haftasında influenza pozitiflik oranı yüzde 22 olarak kaydedildi. Avrupa ve dünya genelinde de benzer şekilde solunum yolu virüslerinde artış görüldüğü bildirildi. Kamuoyunda 'Süper K' olarak adlandırılan varyantın, influenza A virüsünün H3N2 alt tipi olduğu ve güncellenen aşılarca kapsandığı açıklandı. Uzmanlar, bağışıklığı güçlü tutmak için uyku düzenine, sıvı tüketimine ve bağırsak sağlığına dikkat edilmesini tavsiye etti. Gribin yaşlılar, çocuklar ve kronik hastalar gibi riskli gruplarda ölümcül olabileceği konusunda uyarıda bulunuldu.",
-          "decision": "reject"
-        },
-        {
-          "title": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
-          "source": "TRT Haber – Sağlık",
-          "url": "https://www.trthaber.com/haber/saglik/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi-967966.html",
-          "published_at": "2026-12-26T08:49:00+00:00",
-          "content_origin": null,
-          "status": "gemini_decision",
-          "publish": false,
-          "duplicate": false,
-          "duplicate_reason": "",
-          "duplicate_label": "",
-          "reject_reason": "Haber genel sağlık istatistikleri ve Ankara'daki sağlık yatırımlarıyla ilgilidir.",
-          "reject_label": "Genel sağlık",
-          "generated_title": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
-          "summary": "",
-          "detail_summary": "",
-          "decision": "reject"
-        }
-      ]
-    },
-    {
       "run_at": "2026-12-26T16:28:52.123897+00:00",
       "model": "gemini-3.5-flash-lite",
       "source_errors": [],
@@ -6902,6 +6663,299 @@
         "zero_candidates_is_not_an_error": true
       },
       "candidates": []
+    },
+    {
+      "run_at": "2027-01-02T15:34:38.704217+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "source_errors": [],
+      "source_diagnostics": {
+        "Anadolu Ajansı – Engelli Yaşam": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 13,
+          "parsed_items": 13,
+          "errors": []
+        },
+        "Anadolu Ajansı – Engelsiz Yaşam (yedek)": {
+          "stage": "html_list",
+          "anchors": 72,
+          "path_matches": 18,
+          "dated_from_title": 0,
+          "dated_from_context": 0,
+          "detail_attempts": 18,
+          "detail_successes": 18,
+          "parsed_items": 18,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "TRT Haber": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "TRT Haber – Sağlık": {
+          "stage": "rss",
+          "root_tag": "rss",
+          "item_or_entry_nodes": 60,
+          "parsed_items": 60,
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Engelli ve Yaşlı Hizmetleri": {
+          "stage": "html_list",
+          "anchors": 201,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Genel Haberler": {
+          "stage": "html_list",
+          "anchors": 187,
+          "path_matches": 21,
+          "dated_from_title": 21,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 21,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Aile ve Sosyal Hizmetler Bakanlığı – Duyurular": {
+          "stage": "html_list",
+          "anchors": 484,
+          "path_matches": 297,
+          "dated_from_title": 297,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 297,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Sosyal Güvenlik Kurumu – Duyurular": {
+          "stage": "html_list",
+          "anchors": 94,
+          "path_matches": 10,
+          "dated_from_title": 10,
+          "dated_from_context": 0,
+          "detail_attempts": 0,
+          "detail_successes": 0,
+          "parsed_items": 10,
+          "missing_date_items": [],
+          "errors": []
+        },
+        "Türkiye Belediyeler Birliği – Mevzuat Duyuruları": {
+          "stage": "tbb_mevzuat",
+          "tls_verified": true,
+          "list_read": true,
+          "anchors": 88,
+          "article_links": 12,
+          "keyword_matches": 0,
+          "health_probe": true,
+          "detail_attempts": 1,
+          "detail_successes": 1,
+          "parsed_items": 0,
+          "validated": true,
+          "errors": []
+        },
+        "Resmî Gazete – TBB Mevzuat Yedeği": {
+          "stage": "skipped",
+          "reason": "TBB birincil kaynağıdır. Resmî Gazete yedeği normal haber toplama akışında otomatik çalıştırılmaz; yalnızca gerektiğinde ayrı tanılama/yedek kontrolü için kullanılır.",
+          "errors": []
+        },
+        "Gelir İdaresi Başkanlığı – Güncel Duyurular": {
+          "stage": "gib_api",
+          "scanned": 30,
+          "parsed_items": 5,
+          "keyword_eliminated": 25,
+          "invalid_date": 0,
+          "invalid_rows": 0,
+          "duplicate_in_scan": 0,
+          "already_processed": 3,
+          "in_7_day_window": 3,
+          "new_candidates_for_gemini": 0,
+          "lookback_hours": 168,
+          "error": null,
+          "eliminated_examples": [
+            {
+              "title": "Motorlu Taşıtlar Vergisi 1. Taksit Ödeme Dönemi Başladı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu Genel Tebliği (Sıra No: 49)’nde Değişiklik Yapılmas",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "Sayın Bakanımız Mehmet Şimşek’in Teşrifleriyle Gelir İdaresi Başkanlığı 2026 Yıl Sonu Değerlendirme ve İstişare Toplantı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "KPSS-2026/2 İle Gelir İdaresi Başkanlığı Merkez ve Taşra Teşkilatına Yerleştirilen Adaylara İlişkin Duyuru",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "12189 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Res",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açık",
+              "reason": "anahtar kelime eşleşmedi"
+            },
+            {
+              "title": "2027 Yılı Vergi Takvimi Yayımlandı",
+              "reason": "anahtar kelime eşleşmedi"
+            }
+          ]
+        }
+      },
+      "filter_diagnostics": {
+        "parsed_total": 505,
+        "pending_total": 0,
+        "counts": {
+          "pending_unknown_or_expired_date": 0,
+          "already_published": 15,
+          "duplicate_in_this_run": 3,
+          "url_seen_within_7_days": 28,
+          "missing_date": 0,
+          "future_date": 0,
+          "older_than_7_days": 453,
+          "accepted_as_candidate": 6
+        },
+        "examples": {},
+        "zero_candidates_is_not_an_error": true
+      },
+      "candidates": [
+        {
+          "title": "Omurilik felciyle yıllarca mücadele eden Merdan Rozıyev, İstanbul'dan başlattığı yürüyüşünü İzmir'de tamamladı",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/omurilik-felciyle-yillarca-mucadele-eden-merdan-roziyev-istanbuldan-baslattigi-yuruyusunu-izmirde-tamamladi/1833453",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Omurilik felcinden kurtulan Merdan Rozıyev, 500 kilometrelik yürüyüşünü İzmir'de tamamladı",
+          "summary": "Geçirdiği kaza sonucu omurilik felci olan Merdan Rozıyev, yeniden yürümeye başladıktan sonra farkındalık yaratmak için yürüyüş düzenledi. Türkmenistan'da 2014 yılında ağır yaralanan Rozıyev, 12 yıllık fizik tedavi ve rehabilitasyon sürecinin ardından ayağa kalktı. Omurilik felçlilerine umut olmak amacıyla İstanbul'dan yola çıkan Rozıyev, yaklaşık 500 kilometrelik yürüyüşü 50 günde tamamladı. Üsküdar Salacak Sahili'nden 14 Kasım'da başlayan yürüyüş İzmir Konak Meydanı'ndaki Saat Kulesi'nde sona erdi. Proje kapsamında Kocaeli, Bursa, Balıkesir ve Manisa güzergahını takip eden Rozıyev, yol boyunca birçok hastaya ulaştı. Rozıyev, dünya turu hedefini gerçekleştirmek için sponsor ve destek arayışını sürdürüyor.",
+          "detail_summary": "Geçirdiği kaza sonucu omurilik felci olan Merdan Rozıyev, uzun süren mücadelenin ardından yeniden yürümeyi başardı. Hastalığa dikkati çekmek ve umut olmak amacıyla İstanbul'dan İzmir'e uzanan yaklaşık 500 kilometrelik yürüyüşünü tamamladı. Türkmenistan'da 2014 yılında bir gemiden suya atlarken yaralanan Rozıyev, C5 seviyesinde omurilik felci tanısı aldı. Doktorların yürümesine imkansız gözüyle baktığı 12 yıllık süreçte yoğun fizik tedavi ve rehabilitasyon çalışmaları yürüttü. Hayata geçirdiği Mucizevi Adımlar projesi kapsamında 14 Kasım'da Üsküdar Salacak Sahili'nden hareket etti. Kocaeli, Bursa, Balıkesir ve Manisa güzergahını izleyerek 50. günde İzmir Konak Meydanı'ndaki tarihi Saat Kulesi'ne ulaştı. Yolculuk sırasında soğuk hava ve kas yorulmaları gibi bazı zorluklar yaşadığını ancak yürüyüşü başarıyla bitirdiğini ifade etti. İçişleri Bakanlığı ve valilik izinleriyle gerçekleştirilen yürüyüşte emniyet mensupları güvenliği sağladı. Türkiye'yi ikinci vatanı olarak gördüğünü belirten Rozıyev, omurilik felci yaşayan bireylere asla pes etmemeleri çağrısında bulundu. Dünya turu hedefi için sponsorluk arayan Rozıyev, yürüyüş boyunca birçok hastaya ulaştığını ve onlara moral verdiğini kaydetti.",
+          "decision": "publish",
+          "site_published_at": "2027-01-02T15:34:38.704217+00:00"
+        },
+        {
+          "title": "Muğla'da engelli nakil aracı gelin arabası oldu",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/muglada-engelli-nakil-araci-gelin-arabasi-oldu/1833449",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Muğla'da engelli nakil aracı gelin arabası oldu",
+          "summary": "Muğla Büyükşehir Belediyesinin engelli nakil aracı gelin arabasına dönüştürüldü. Yatağan'da yaşayan Umut Savran ve Mavlıanova Hamide çifti bu araçla nikah salonuna gitti. Normalde hastane ve banka gibi yerlere ulaşımda kullanılan araç mutlu günde de hizmet verdi. Damat Umut Savran belediyenin sunduğu bu özel destekten dolayı memnuniyetini ifade etti. Muğla Büyükşehir Belediye Başkanı Ahmet Aras genç çifte mutluluk diledi. Başkan Aras belediye olarak engelli vatandaşların hayatlarının her anında yanlarında olduklarını belirtti.",
+          "detail_summary": "Muğla Büyükşehir Belediyesinin engelli bireylerin ulaşımını kolaylaştırmak için tahsis ettiği nakil aracı özel bir tören için süslendi. Yatağan'da yaşayan Umut Savran ile Mavlıanova Hamide çiftinin nikah törenine katılması amacıyla araç gelin arabasına dönüştürüldü. Süslenen engelli nakil aracıyla Menteşe ilçesindeki Konakaltı Kültür Merkezi nikah salonuna götürülen çift unutulmaz bir gün yaşadı. Daha önce de hastane ve banka gibi kurumlara ulaşımında bu hizmetten yararlandığını belirten damat Umut Savran en mutlu gününde de yanında olunduğu için teşekkür etti. Belediye Başkanı Ahmet Aras engelli nakil hizmetiyle vatandaşların yalnızca günlük ihtiyaçlarına değil en özel anlarına da eşlik ettiklerini vurguladı. Başkan Aras engelli bireylerin yaşamın her alanına eşit ve özgür katılması için çalıştıklarını belirterek genç çifte ömür boyu mutluluk diledi.",
+          "decision": "publish",
+          "site_published_at": "2027-01-02T15:34:38.704217+00:00"
+        },
+        {
+          "title": "Avrupa şampiyonu işitme engelli güreşçinin hedefi dünya şampiyonluğu",
+          "source": "Anadolu Ajansı – Engelli Yaşam",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/engelsiz-yasam/avrupa-sampiyonu-isitme-engelli-gurescinin-hedefi-dunya-sampiyonlugu/1833447",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "Avrupa Şampiyonu İşitme Engelli Güreşçinin Hedefi Dünya Şampiyonluğu",
+          "summary": "Isparta'da amcasının yönlendirmesiyle güreşe başlayan Can Polat Akbay, uluslararası arenada önemli başarılara imza attı. Geçirdiği ciddi sakatlığa rağmen çalışmalarını sürdüren genç sporcu, Avrupa şampiyonu olmayı başardı. Milli güreşçi, Ermenistan'da düzenlenen 2026 Avrupa İşitme Engelliler Güreş Şampiyonluğu'nda iki altın madalya kazandı. Süleyman Demirel Üniversitesi öğrencisi olan 18 yaşındaki sporcu, kariyerinin ilk uluslararası turnuvasında zirveye çıktı. Can Polat, yaşadığı zorlu sürecin ardından ay yıldızlı mayo ile gurur dolu anlar yaşadı. Başarılı sporcu, temmuz ayında Ankara'da düzenlenecek dünya şampiyonasında altın madalya hedefliyor.",
+          "detail_summary": "Isparta'da yaşayan 14 yaşındaki Can Polat Akbay, amcasının yönlendirmesiyle 10 yıl önce güreş sporuyla tanıştı. Süleyman Demirel Üniversitesi Beden Eğitimi Öğretmenliği Bölümü 1. sınıf öğrencisi olan milli sporcu, Sivas ve Çorum'daki Türkiye şampiyonalarında madalyalar kazandı. Hazırlık sürecinde yaşadığı ciddi sakatlık nedeniyle sezonu kapatma tehlikesi atlatan sporcu, doktorların onayıyla kamplara katıldı. Ermenistan'daki 2026 Avrupa İşitme Engelliler Güreş Şampiyonası'nda mindere çıkan Can Polat, 86 kilo serbest stil ve 87 kilo grekoromen kategorilerinde iki altın madalya elde etti. Kariyerinin ilk uluslararası turnuvasında büyük bir başarı yakalayan genç güreşçi, madalya töreninde duygusal anlar yaşadı. Şampiyonluğun ardından ülkesine ve memleketine bu gururu yaşattığı için mutlu olduğunu belirten milli sporcu, çalışmalarına aralıksız devam ediyor. Can Polat Akbay'ın sıradaki en büyük hedefi, temmuz ayında Ankara'da gerçekleştirilecek olan İşitme Engelliler Dünya Güreş Şampiyonası'nda şampiyonluk kemerini kazanmak.",
+          "decision": "publish",
+          "site_published_at": "2027-01-02T15:34:38.704217+00:00"
+        },
+        {
+          "title": "İŞKUR'dan engelli ve eski hükümlülerin projelerine 139 milyon lirayı aşkın hibe desteği",
+          "source": "Anadolu Ajansı – Engelsiz Yaşam (yedek)",
+          "url": "https://www.aa.com.tr/tr/ayrimcilikhatti/aktuel/iskurdan-engelli-ve-eski-hukumlulerin-projelerine-139-milyon-lirayi-askin-hibe-destegi/1833450",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "content_origin": null,
+          "status": "published",
+          "publish": true,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "",
+          "reject_label": "",
+          "generated_title": "İŞKUR'dan Engelli ve Eski Hükümlü Projelerine 139 Milyon Liradan Fazla Hibe",
+          "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, İŞKUR aracılığıyla engelli ve eski hükümlü projelerine geçen yılın son iki ayında 139,3 milyon lira hibe desteği sağlandığını duyurdu. Kendi işini kurma hibe desteği, mesleki eğitim, destekli istihdam ve korumalı iş yerleri gibi programlar kesintisiz sürdürülüyor. Kasım ve aralık aylarında toplam 268 proje için finansman kaynağı tahsis edildi. Bakan Işıkhan, dezavantajlı bireylerin üretime ve istihdama katılmalarını desteklemeye devam edeceklerini belirtti.",
+          "detail_summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumunun (İŞKUR) engelli ve eski hükümlü vatandaşlara yönelik yürüttüğü destek programlarıyla ilgili önemli açıklamalarda bulundu. Bakan Işıkhan sosyal medya hesabı üzerinden yaptığı paylaşımda, 2026 yılının kasım ve aralık aylarında toplam 268 proje için 139,3 milyon lira kaynak sağlandığını bildirdi. Kendi işini kurma hibe desteğinin yanı sıra mesleki eğitim, destekli istihdam, destek teknolojileri ve korumalı iş yerlerinin desteklenmesi programları kararlılıkla uygulanıyor. Devlet yetkilileri, engelli bireylerin iş gücüne ve sosyal hayata katılımını artırmaya yönelik bu tür finansal desteklerin önümüzdeki dönemde de artarak devam edeceğini vurguluyor.",
+          "decision": "publish",
+          "site_published_at": "2027-01-02T15:34:38.704217+00:00"
+        },
+        {
+          "title": "İsrail ordusu, DMM'nin açıklamasının ardından İran'a saldırılarla ilgili paylaşımını kaldırdı",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/israil-ordusu-dmmnin-aciklamasinin-ardindan-irana-saldirilarla-ilgili-paylasimini-kaldirdi-969019.html",
+          "published_at": "2027-01-02T13:44:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber, genel dış politika ve uluslararası askeri gelişmelerle ilgili olup engelli bireylerin hakları veya yaşam koşullarıyla doğrudan bir bağı bulunmamaktadır.",
+          "reject_label": "Genel siyaset",
+          "generated_title": "İsrail ordusu, DMM açıklamasının ardından İran paylaşımlarını kaldırdı",
+          "summary": "İsrail ordusu, Türkiye'nin hava sahası iddialarını yalanlayan DMM açıklamasının ardından İran'a yönelik saldırı çiziminin yer aldığı paylaşımı sildi. Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi, Türkiye hava sahasının kullanılmadığını duyurdu. Merkez ayrıca İran sınır hudut kapılarında yoğun hareketlilik yaşandığı yönündeki iddiaların da gerçeği yansıtmadığını bildirdi. Sınır güvenliğinin ilgili kurumlarca kesintisiz takip edildiği vurgulandı. Vatandaşların spekülatif içeriklere itibar etmemesi istendi. İsrail ordusunun resmi hesabı söz konusu tartışmalı çizimi yayından kaldırdı.",
+          "detail_summary": "İsrail ordusu, Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezinin açıklamasının sonrasında İran'a yönelik hava saldırılarını gösteren çizimi kaldırdı. İsrail ordusunun sosyal medya hesabındaki paylaşımda İran sınırı ve bombalanan bölgeler işaretlenmişti. DMM tarafından yapılan açıklamada, İsrail ve ABD'nin saldırılarında Türkiye hava sahasının kullanıldığı iddialarının asılsız olduğu belirtildi. Ayrıca Türkiye'nin İran hudut kapılarında yoğun hareketlilik yaşandığı yönündeki dezenformasyonlar da resmi makamlarca yalanlandı. Sınır hattındaki gümrük ve geçiş işlemlerinin ilgili kurumlarca planlı şekilde takip edildiği ifade edildi. Türkiye'nin bölgesel istikrarın korunması yönündeki ilkeli politikasını sürdürdüğü kaydedildi. Kamuoyundan manipülatif içeriklere itibar etmemesi ve yalnızca resmi açıklamaları dikkate alması istendi. İsrail ordusu, yapılan bu resmi uyarıların ardından tartışmalı paylaşımı hesabından sildi.",
+          "decision": "reject"
+        },
+        {
+          "title": "ABD ve İsrail'in İran'a saldırılarında en az 60 kişi öldü, onlarca kişi yaralandı",
+          "source": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/abd-ve-israilin-irana-saldirilarinda-en-az-60-kisi-oldu-onlarca-kisi-yaralandi-968967.html",
+          "published_at": "2027-01-02T11:06:00+00:00",
+          "content_origin": null,
+          "status": "gemini_decision",
+          "publish": false,
+          "duplicate": false,
+          "duplicate_reason": "",
+          "duplicate_label": "",
+          "reject_reason": "Haber genel dış politika ve savaş gelişmeleriyle ilgili olup engelli bireylerin hakları, bakımı veya hizmetleriyle doğrudan bir bağı bulunmamaktadır.",
+          "reject_label": "Genel siyaset",
+          "generated_title": "",
+          "summary": "",
+          "detail_summary": "",
+          "decision": "reject"
+        }
+      ]
     }
   ],
   "system_incidents": [
