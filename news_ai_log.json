@@ -7944,8 +7944,8 @@
     {
       "component": "rdv-health",
       "first_seen": "2027-01-01T00:03:39.911319+00:00",
-      "last_seen": "2027-01-02T11:09:49.825911+00:00",
-      "occurrences": 7,
+      "last_seen": "2027-01-02T17:58:29.137014+00:00",
+      "occurrences": 8,
       "status": "reported",
       "details": "- ÖTV verisi bozuk, Bakanlık kaynağı doğrulanamıyor veya veri 30 saatten eski. | Çalışma: https://github.com/rsever-source/mobilrs/actions/runs/53059368395\nBaşarısız adımlar: health: Check RDV Asistan on Cloud Run",
       "reported_at": "2027-01-02T03:09:29.557212+00:00"
